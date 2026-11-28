@@ -222,7 +222,7 @@ export function EmbudoForm({ embudo: e, whatsappBase, telefono }: Props) {
             <button type="button" className="btn" aria-pressed={tipo === 'presupuesto'} onClick={() => elegir('presupuesto')}>
               {t.presupuesto}
             </button>
-            <a className="btn cta__ghost" href={wa}>
+            <a className="btn btn--ghost" href={wa}>
               {t.whatsapp}
             </a>
           </div>

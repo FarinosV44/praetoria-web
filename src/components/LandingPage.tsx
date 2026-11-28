@@ -79,9 +79,9 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
               <figure className="area-head__media">
                 <Foto img={foto} sizes="(min-width: 960px) 44vw, 92vw" prioridad />
               </figure>
-            ) : (
+            ) : es ? (
               <Composicion icono={iconoArea[l.area]} etiqueta="El objetivo" titulo={objetivoArea[l.area]} />
-            )}
+            ) : null}
           </div>
         </div>
       </section>
