@@ -22,6 +22,8 @@ type MetaInput = {
   published?: Date;
   modified?: Date;
   locale?: string;
+  /** Versiones por idioma (hreflang): código → ruta. La española hace también de x-default. */
+  languages?: Partial<Record<'es' | 'en' | 'fr', string>>;
 };
 
 export function pageTitle(title: string) {
@@ -29,13 +31,23 @@ export function pageTitle(title: string) {
   return title.includes('Praetoria') ? title : `${title} | Praetoria Abogados`;
 }
 
-export function buildMetadata({ title, description, path, image: imagenOg,  type = 'website', noindex, revisionPendiente, published, modified, locale = 'es_ES' }: MetaInput): Metadata {
+export function buildMetadata({ title, description, path, image: imagenOg,  type = 'website', noindex, revisionPendiente, published, modified, locale = 'es_ES', languages }: MetaInput): Metadata {
   const url = new URL(path, site.url).href;
   const image = imagenOg ?? '/media/og-praetoria.jpg';
   return {
     title: { absolute: pageTitle(title) },
     description,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      ...(languages && Object.keys(languages).length > 1
+        ? {
+            languages: {
+              ...Object.fromEntries(Object.entries(languages).map(([k, v]) => [k, new URL(v!, site.url).href])),
+              ...(languages.es ? { 'x-default': new URL(languages.es, site.url).href } : {}),
+            },
+          }
+        : {}),
+    },
     robots: noindex ? { index: false, follow: true } : undefined,
     ...(revisionPendiente ? { other: { 'revision-juridica': noindex ? 'pendiente-noindex' : 'pendiente' } } : {}),
     openGraph: {

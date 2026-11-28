@@ -40,6 +40,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
       image: ogDe(landing.imagen),
       noindex: landing.revision === 'pendiente',
       revisionPendiente: landing.revision === 'pendiente',
+      locale: { es: 'es_ES', en: 'en_GB', fr: 'fr_FR' }[landing.lang],
+      languages: landing.alternates,
     });
   const post = getPost(slug);
   if (!post) return {};
@@ -53,6 +55,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
     published: post.date,
     modified: post.updated,
     image: ogDe(post.imagen),
+    locale: { es: 'es_ES', en: 'en_GB', fr: 'fr_FR', ar: 'ar_AR' }[post.lang],
+    languages: post.alternates,
   });
 }
 

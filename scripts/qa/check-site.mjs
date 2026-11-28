@@ -118,7 +118,8 @@ for (const f of pages) {
 
   // 5. Idioma
   const docLang = (html.match(/<html[^>]* lang="([^"]+)"/) || [])[1];
-  const artLang = (vis.match(/<article lang="([^"]+)"/) || [])[1] ?? 'es';
+  // Idioma del contenido: el del <article> (artículos) o el del contenedor de una landing de embudo
+  const artLang = (vis.match(/<article\b[^>]*\slang="([^"]+)"/) || vis.match(/<div class="service-page landing-page" lang="([^"]+)"/) || [])[1] ?? 'es';
   if (docLang !== artLang) err(page, `<html lang="${docLang}"> no coincide con el contenido (${artLang})`);
   const locale = (html.match(/<meta property="og:locale" content="([^"]+)"/) || [])[1];
   if (locale && !locale.startsWith(artLang + '_')) err(page, `og:locale ${locale} no coincide con el idioma ${artLang}`);

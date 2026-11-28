@@ -4,8 +4,8 @@ import { JsonLd } from './JsonLd';
 
 type Item = { label: string; href?: string };
 
-export function Breadcrumbs({ items }: { items: Item[] }) {
-  const all: Item[] = [{ label: 'Inicio', href: '/' }, ...items];
+export function Breadcrumbs({ items, inicio = 'Inicio', etiqueta = 'Ruta de navegación' }: { items: Item[]; inicio?: string; etiqueta?: string }) {
+  const all: Item[] = [{ label: inicio, href: '/' }, ...items];
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -18,7 +18,7 @@ export function Breadcrumbs({ items }: { items: Item[] }) {
   };
   return (
     <>
-      <nav className="crumbs" aria-label="Ruta de navegación">
+      <nav className="crumbs" aria-label={etiqueta}>
         <ol>
           {all.map((it) => (
             <li key={it.label}>{it.href ? <Link href={it.href}>{it.label}</Link> : <span aria-current="page">{it.label}</span>}</li>
