@@ -7,7 +7,8 @@ category: transporte
 tags: ["factura electrónica obligatoria transporte", "Ley Crea y Crece", "Real Decreto 238/2026", "Orden HAC/1028/2026", "TMS factura electrónica"]
 intencion: "Saber desde cuándo una empresa de transporte tiene que emitir factura electrónica B2B"
 imagenPendiente: "Camión en un muelle de carga con un operario escaneando un albarán; sin datos legibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Si vuestra empresa de transporte superó los 8 millones de euros de volumen de operaciones el año anterior, la factura electrónica a empresas y autónomos es obligatoria desde el 6 de octubre de 2027. Si no, desde el 6 de octubre de 2028. En las dos fechas, la factura tiene que emitirse en formato estructurado, no en PDF, y habrá que comunicar su estado, incluido el pago.

@@ -9,7 +9,8 @@ alternates: { es: "/necesita-mi-empresa-representante-autorizado-envases/", en: 
 tags: ["packaging EPR Spain", "authorised representative Spain", "Royal Decree 1055/2022", "PPWR", "Spanish Producer Register"]
 intencion: "Find out whether a company not established in Spain needs a packaging authorised representative"
 imagenPendiente: "Stacked shipping boxes on a loading dock; no visible brands"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Yes, if your company is not established in Spain and is the first to place its packaged goods on the Spanish market. It must appoint an authorised representative established in Spain, who registers it in the Spanish Producer Register and files the packaging data every year. If you have a Spanish subsidiary, or if another operator in your chain holds the obligation, you do not.

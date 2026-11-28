@@ -7,7 +7,8 @@ category: laboral
 tags: ["salario oferta de empleo", "informe brecha retributiva 2027", "Real Decreto-ley 39/2026", "transparencia retributiva empresas", "registro retributivo"]
 intencion: "Saber qué salario hay que indicar en una oferta de empleo y qué empresas deben presentar el informe de brecha en 2027"
 imagenPendiente: "Pantalla de un portal de empleo con una oferta en la que se ve un rango salarial; sin marcas reconocibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Toda oferta de empleo publicada desde el 19 de noviembre de 2026 tiene que indicar la retribución inicial del puesto y el convenio colectivo aplicable. Da igual el tamaño de la empresa o si la publica una agencia. El informe de brecha retributiva es otra cosa: lo presentan solo las empresas de 50 o más personas, y el primero llega antes del 8 de junio de 2027 para las de 150 o más.

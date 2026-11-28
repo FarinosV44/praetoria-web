@@ -33,7 +33,8 @@ fuentes:
   - label: "Parlement européen, procédure 2025/0395(COD) (consulté le 28/11/2026)"
     href: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)"
 imagenPendiente: "Entrepôt avec cartons étiquetés prêts à partir vers l'Espagne ; aucune marque visible"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 ## Où en êtes-vous ?

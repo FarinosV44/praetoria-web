@@ -9,7 +9,8 @@ alternates: { es: "/amazon-numero-env-envases-espana/", en: "/amazon-spain-env-n
 tags: ["ENV number Spain", "Amazon Spain EPR", "packaging EPR marketplace", "Spanish Producer Register", "authorised representative Spain"]
 intencion: "Understand the ENV number Amazon Spain asks for and how to obtain it"
 imagenPendiente: "Person checking a seller dashboard on a laptop next to parcels ready to ship; screen with no recognisable brands"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 The ENV number is your company's registration number in the packaging section of the Spanish Producer Register, kept by the Ministry for the Ecological Transition. It looks like ENV/year/nine-digit number. Amazon asks for it because platforms must check that a seller is registered before letting it sell. If your company is not established in Spain, you get it through an authorised representative.

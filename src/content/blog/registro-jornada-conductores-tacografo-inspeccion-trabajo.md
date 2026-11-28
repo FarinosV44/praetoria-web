@@ -7,7 +7,8 @@ category: transporte
 tags: ["registro de jornada transporte", "tacógrafo registro jornada", "inspección de trabajo transporte", "trabajadores móviles", "horas extraordinarias conductores"]
 intencion: "Saber si el tacógrafo sirve como registro de jornada y cómo preparar una inspección en transporte"
 imagenPendiente: "Conductor revisando la pantalla del tacógrafo en la cabina antes de salir; sin datos legibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 No siempre. El tacógrafo registra la conducción, otros trabajos, la disponibilidad y los descansos, y es la base del control del tiempo de los conductores. Pero el registro de jornada que exige el Estatuto de los Trabajadores tiene que reflejar el inicio y el fin de la jornada de cada día, y hay tiempo de trabajo que el tacógrafo no recoge bien. Además, el personal de almacén y oficina necesita su propio registro.

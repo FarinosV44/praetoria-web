@@ -7,7 +7,8 @@ category: mercantil
 tags: ["coste RAP envases", "precio representante autorizado envases", "Ecoembes tarifas", "sistema colectivo envases", "impuesto envases plástico"]
 intencion: "Saber qué costes tiene cumplir la RAP de envases en España y cómo se calculan"
 imagenPendiente: "Calculadora y facturas sobre una mesa junto a envases de distintos materiales: cartón, plástico y vidrio"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Cumplir la responsabilidad ampliada del productor (RAP) de envases en España tiene tres costes que no conviene mezclar: lo que cobra quien te representa o te gestiona el expediente, lo que pagas al sistema colectivo por tus envases y los gastos de alta, como el NIF o las traducciones. Solo el segundo depende de cuántos envases pones en el mercado.

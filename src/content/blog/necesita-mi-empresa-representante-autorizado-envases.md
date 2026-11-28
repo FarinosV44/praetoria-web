@@ -9,7 +9,8 @@ alternates: { es: "/necesita-mi-empresa-representante-autorizado-envases/", en: 
 tags: ["representante autorizado envases", "RAP envases", "Real Decreto 1055/2022", "Reglamento (UE) 2025/40", "Registro de Productores de Producto"]
 intencion: "Saber si una empresa no establecida en España necesita representante autorizado de envases"
 imagenPendiente: "Cajas de cartón de envío apiladas en un muelle de carga; sin marcas visibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Sí, si tu empresa no está establecida en España y es la primera que pone aquí sus productos envasados en el mercado. En ese caso tiene que designar un representante autorizado establecido en España, que la inscribe en el Registro de Productores de Producto y presenta cada año la información de los envases. Si tiene filial en España, o si la obligación es de otro operador de la cadena, no.

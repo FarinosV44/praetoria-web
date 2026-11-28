@@ -7,7 +7,8 @@ category: mercantil
 tags: ["EUDR muebles", "reglamento deforestación madera", "diligencia debida EUDR", "importador muebles", "Reglamento (UE) 2023/1115"]
 intencion: "Saber qué tiene que hacer un importador de muebles de madera para cumplir el EUDR"
 imagenPendiente: "Contenedor abierto con muebles de madera embalados en una terminal portuaria"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Si importáis muebles de madera de fuera de la UE, desde el 30 de diciembre de 2026 no podréis comercializarlos sin antes reunir la información de origen, incluida la geolocalización de la parcela de donde salió la madera, evaluar el riesgo de deforestación y presentar una declaración de diligencia debida en el sistema de información de la UE. La fecha vale también para pequeñas empresas, porque los muebles de madera ya estaban en el reglamento anterior.

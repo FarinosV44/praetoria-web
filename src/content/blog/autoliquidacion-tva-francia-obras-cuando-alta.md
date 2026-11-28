@@ -7,7 +7,8 @@ category: hacienda
 tags: ["TVA Francia obras", "autoliquidación TVA Francia", "empresa española Francia IVA", "representante fiscal Francia", "subcontratación obras Francia"]
 intencion: "Saber si una empresa española que hace una obra o montaje en Francia factura con o sin TVA francesa"
 imagenPendiente: "Grúa y estructura metálica en una obra industrial; sin logotipos"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Si vuestro cliente es una empresa identificada a la TVA en Francia, lo normal es facturar sin TVA francesa: la autoliquida el cliente. Pasa igual en la subcontratación de obras. Si el cliente es un particular o no tiene número de TVA francés, os toca identificaros en Francia y repercutirla. Una empresa de la UE no necesita representante fiscal; puede tramitar directamente o con un mandatario.
