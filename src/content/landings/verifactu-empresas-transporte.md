@@ -23,7 +23,8 @@ fuentes:
   - label: "BOE de 25 de noviembre de 2026: Real Decreto-ley 43/2026, de 24 de noviembre"
     href: "https://www.boe.es/boe/dias/2026/11/25/"
 imagenPendiente: "Oficina de tráfico de una empresa de transporte con pantallas de planificación de rutas; pantallas sin datos legibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 ## Qué es y qué ha cambiado

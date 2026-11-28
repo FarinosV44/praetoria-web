@@ -7,7 +7,8 @@ category: hacienda
 tags: ["VeriFactu aplazamiento", "Real Decreto-ley 43/2026", "VeriFactu transporte", "TMS facturación", "sistemas informáticos de facturación"]
 intencion: "Saber cuál es la nueva fecha de VeriFactu y qué tiene que hacer una empresa de transporte"
 imagenPendiente: "Portátil con un programa de facturación abierto en la oficina de una empresa de transporte; datos no legibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 La adaptación de los programas de facturación a VeriFactu es ahora obligatoria el 6 de octubre de 2028, para sociedades y para autónomos. Lo ha fijado el Real Decreto-ley 43/2026, de 24 de noviembre, publicado en el BOE del día 25 y en vigor desde el 26. Las fechas anteriores, de 2026 y de 2027, ya no se aplican. Para una empresa de transporte, la nueva fecha coincide con la de la factura electrónica obligatoria si su volumen de operaciones no supera los 8 millones.

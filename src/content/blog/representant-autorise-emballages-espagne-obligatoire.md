@@ -9,7 +9,8 @@ alternates: { es: "/necesita-mi-empresa-representante-autorizado-envases/", en: 
 tags: ["REP emballages Espagne", "mandataire Espagne", "décret royal 1055/2022", "PPWR", "registre des producteurs"]
 intencion: "Savoir si une entreprise non établie en Espagne doit désigner un mandataire pour ses emballages"
 imagenPendiente: "Cartons d'expédition empilés sur un quai de chargement ; aucune marque visible"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Oui, si votre entreprise n'est pas établie en Espagne et qu'elle est la première à mettre ses produits emballés sur le marché espagnol. Elle doit alors désigner un représentant autorisé établi en Espagne, qui l'inscrit au registre espagnol des producteurs et transmet chaque année les données d'emballages. Si vous avez une filiale en Espagne, ou si l'obligation revient à un autre opérateur de votre chaîne, non.

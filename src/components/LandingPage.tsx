@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Landing } from '@/lib/content';
-import { areas, canalDe, groups, mensajes, whatsapp } from '@/lib/site';
+import { areas, canalDe, groups, mensajes, site, whatsapp } from '@/lib/site';
 import { imagen } from '@/lib/imagenes';
 import { iconoArea, objetivoArea } from '@/lib/iconos';
 import { obtenerEmbudo } from '@/lib/embudos';
@@ -14,8 +14,9 @@ import { RevisionPendiente } from './RevisionPendiente';
 
 // Textos fijos de la página en los idiomas de los embudos internacionales (la española usa los de siempre).
 const T = {
-  es: { inicio: 'Inicio', ruta: 'Ruta de navegación', faq: 'Preguntas frecuentes', fuentes: 'Normas y fuentes citadas', general: 'Información general, no asesoramiento sobre tu caso.', wa: 'Escribir por WhatsApp', fin: '', finTexto: '', llamar: '' },
+  es: { revisado: 'Revisión jurídica', inicio: 'Inicio', ruta: 'Ruta de navegación', faq: 'Preguntas frecuentes', fuentes: 'Normas y fuentes citadas', general: 'Información general, no asesoramiento sobre tu caso.', wa: 'Escribir por WhatsApp', fin: '', finTexto: '', llamar: '' },
   en: {
+    revisado: 'Legal review',
     inicio: 'Home',
     ruta: 'Breadcrumb',
     faq: 'Frequently asked questions',
@@ -27,6 +28,7 @@ const T = {
     llamar: 'Call the firm',
   },
   fr: {
+    revisado: 'Relecture juridique',
     inicio: 'Accueil',
     ruta: "Fil d'Ariane",
     faq: 'Questions fréquentes',
@@ -113,6 +115,11 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
                     </li>
                   ))}
                 </ul>
+                {l.revisor && l.revision === 'revisado' && (
+                  <p className="small muted">
+                    {t.revisado}: {l.revisor}, {l.lang === 'es' ? 'abogado' : l.lang === 'fr' ? 'avocat' : 'lawyer'}, ICAV {site.collegeNumber}.
+                  </p>
+                )}
                 <p className="small muted">{t.general}</p>
               </div>
             )}

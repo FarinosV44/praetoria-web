@@ -9,7 +9,8 @@ alternates: { es: "/amazon-numero-env-envases-espana/", en: "/amazon-spain-env-n
 tags: ["número ENV", "Amazon España envases", "RAP envases marketplace", "Registro de Productores de Producto", "representante autorizado envases"]
 intencion: "Entender qué es el número ENV que pide Amazon España y cómo obtenerlo"
 imagenPendiente: "Persona revisando un panel de vendedor en un portátil junto a paquetes listos para enviar; pantalla sin marcas reconocibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 El número ENV es el número de inscripción de tu empresa en la sección de envases del Registro de Productores de Producto del Ministerio para la Transición Ecológica. Tiene el formato ENV/año/número de nueve cifras. Amazon lo pide porque las plataformas tienen que comprobar que quien vende está inscrito antes de dejarle vender. Si tu empresa no está en España, lo obtiene a través de un representante autorizado.

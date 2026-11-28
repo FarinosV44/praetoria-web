@@ -23,7 +23,8 @@ fuentes:
   - label: "MITECO, Guía marco EUDR, octubre de 2026 (consultada el 28/11/2026)"
     href: "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/politica-forestal/Gu%C3%ADa%20marco%20EUDR_v1%20octubre%202026.pdf"
 imagenPendiente: "Muebles de madera embalados en un almacén de importación, con un contenedor marítimo al fondo"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 ## Qué cambia el 30 de diciembre

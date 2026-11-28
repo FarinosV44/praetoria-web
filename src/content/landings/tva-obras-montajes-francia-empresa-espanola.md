@@ -25,7 +25,8 @@ fuentes:
   - label: "BOFiP, autoliquidación por proveedores no establecidos (art. 283-1 CGI)"
     href: "https://bofip.impots.gouv.fr/bofip/3218-PGP.html/identifiant=BOI-TVA-DECLA-10-10-20-20190925"
 imagenPendiente: "Técnicos montando una máquina industrial en una nave; sin marcas visibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 ## La regla general

@@ -7,7 +7,8 @@ category: laboral
 tags: ["plan de movilidad sostenible al trabajo", "Ley 9/2025", "plazo 5 diciembre 2026", "centro logístico Valencia", "Real Decreto-ley 7/2026"]
 intencion: "Saber qué hacer si un centro de trabajo no tiene el plan de movilidad sostenible al trabajo en plazo"
 imagenPendiente: "Aparcamiento de bicicletas y parada de autobús a la entrada de un polígono industrial"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Los centros de trabajo con más de 200 personas, o con 100 por turno, tienen que disponer de un plan de movilidad sostenible al trabajo el 5 de diciembre de 2026. Si vuestro centro no lo tiene, la obligación no caduca con la fecha: lo que toca es abrir ya la negociación con la representación de la plantilla, aprobar el plan cuanto antes y documentar cada paso.

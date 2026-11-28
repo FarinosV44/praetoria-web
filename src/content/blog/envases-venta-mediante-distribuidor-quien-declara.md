@@ -7,7 +7,8 @@ category: mercantil
 tags: ["quién declara envases", "distribuidor envases", "productor del producto", "RAP envases", "importador envases"]
 intencion: "Saber si los envases los declara el fabricante extranjero o su distribuidor en España"
 imagenPendiente: "Palés con mercancía envasada en un almacén de distribución; sin marcas visibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Depende de quién sea el productor del producto en tu cadena. Si un distribuidor o importador establecido en España compra tu producto y lo pone por primera vez en el mercado español, puede ser él quien tenga que inscribirse y declarar esos envases. Si tú vendes directamente al cliente final en España, o tu distribuidor solo actúa como intermediario, la obligación es tuya, con representante autorizado si no estás establecido aquí.

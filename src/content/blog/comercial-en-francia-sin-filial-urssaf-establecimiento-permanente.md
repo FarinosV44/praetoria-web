@@ -7,7 +7,8 @@ category: laboral
 tags: ["contratar en Francia sin filial", "Urssaf empresa extranjera", "establecimiento permanente Francia", "comercial en Francia", "Titre Firmes Étrangères"]
 intencion: "Saber cómo contratar a un comercial que trabaja en Francia desde una empresa española sin filial"
 imagenPendiente: "Comercial revisando un catálogo con un cliente en un almacén francés; sin marcas visibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Sí se puede. Una empresa española sin establecimiento en Francia puede contratar a una persona que vive y trabaja allí: se inscribe como empleador extranjero en la Urssaf, cotiza en Francia por esa persona y aplica el derecho laboral francés. Lo que conviene vigilar es que el puesto no convierta la actividad en un establecimiento permanente, con consecuencias fiscales.

@@ -9,7 +9,8 @@ alternates: { es: "/amazon-numero-env-envases-espana/", en: "/amazon-spain-env-n
 tags: ["numéro ENV Espagne", "Amazon Espagne REP", "REP emballages marketplace", "registre des producteurs Espagne", "mandataire Espagne"]
 intencion: "Comprendre le numéro ENV demandé par Amazon Espagne et comment l'obtenir"
 imagenPendiente: "Personne consultant un tableau de bord vendeur sur un ordinateur portable à côté de colis prêts à partir ; écran sans marque reconnaissable"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Le numéro ENV est le numéro d'inscription de votre entreprise dans la section emballages du registre espagnol des producteurs, tenu par le ministère de la Transition écologique. Il a la forme ENV/année/numéro à neuf chiffres. Amazon le demande parce que les plateformes doivent vérifier qu'un vendeur est inscrit avant de le laisser vendre. Si votre entreprise n'est pas établie en Espagne, vous l'obtenez par l'intermédiaire d'un représentant autorisé.

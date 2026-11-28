@@ -25,7 +25,8 @@ fuentes:
   - label: "Real Decreto 902/2020, de igualdad retributiva, BOE"
     href: "https://www.boe.es/buscar/act.php?id=BOE-A-2020-12215"
 imagenPendiente: "Responsable de recursos humanos revisando una tabla salarial en una oficina; sin datos legibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 ## Lo que cambió el 19 de noviembre

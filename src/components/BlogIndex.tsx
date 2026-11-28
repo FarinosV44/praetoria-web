@@ -6,7 +6,7 @@ import { PostList } from './PostList';
 import { CtaBand } from './CtaBand';
 
 // Artículos con tarjeta (imagen y resumen) en /blog/; el resto se listan solo con título
-const TARJETAS_PORTADA = 60;
+const TARJETAS_PORTADA = 48;
 
 export function blogMeta(category?: CategoryKey) {
   const cat = category ? categories[category] : undefined;

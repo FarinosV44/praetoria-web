@@ -7,7 +7,8 @@ category: laboral
 tags: ["Limosa Bélgica", "certificado A1", "persona de enlace Bélgica", "Checkinatwork", "desplazamiento trabajadores Bélgica"]
 intencion: "Entender la diferencia entre Limosa, A1 y persona de enlace al desplazar trabajadores a Bélgica"
 imagenPendiente: "Furgoneta de empresa de instalaciones aparcada junto a una obra en una calle belga; sin logotipos"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Son tres trámites distintos. La declaración Limosa comunica a Bélgica el desplazamiento antes de empezar y genera el justificante L1. La persona de enlace es el interlocutor con la inspección belga y se designa dentro de la Limosa. El certificado A1 lo expide la Seguridad Social española y acredita que el trabajador sigue cotizando en España. Hacen falta los tres, salvo exenciones concretas.

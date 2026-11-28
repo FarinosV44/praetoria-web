@@ -7,7 +7,8 @@ category: mercantil
 tags: ["declaración anual envases", "Registro de Productores de Producto", "31 de marzo envases", "regularización envases", "RAP envases"]
 intencion: "Saber cuándo y cómo se presenta la declaración anual de envases y cómo regularizar años no declarados"
 imagenPendiente: "Escritorio con una hoja de cálculo de pesos y materiales de envases y una báscula pequeña con una caja"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Cada año, antes del 31 de marzo, el productor del producto o su representante autorizado declara en el Registro de Productores de Producto los envases que puso en el mercado español el año anterior. Para los envases de 2026, el plazo va del 2 de enero al 31 de marzo de 2027, ambos incluidos. Si hay ejercicios sin declarar, lo prudente es reconstruir los datos de cada año y presentarlos antes de que llegue un requerimiento.

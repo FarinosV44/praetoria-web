@@ -25,7 +25,8 @@ fuentes:
   - label: "BOE de 5 de octubre de 2026: Orden HAC/1028/2026"
     href: "https://www.boe.es/boe/dias/2026/10/05/"
 imagenPendiente: "Conductor entregando documentación de un porte en la oficina de un almacén; documentos sin datos legibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 ## Las fechas

@@ -29,7 +29,8 @@ fuentes:
   - label: "Reglamento (CE) 883/2004, de coordinación de los sistemas de seguridad social, EUR-Lex"
     href: "https://eur-lex.europa.eu/eli/reg/2004/883/oj"
 imagenPendiente: "Equipo de instaladores con casco en una obra de una ciudad belga; sin logotipos visibles"
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 ## Tres trámites distintos
