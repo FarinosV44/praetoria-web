@@ -2453,3 +2453,18 @@
 
 /* Portada del blog: artículos anteriores como lista de títulos */
 .page-blog .posts-anteriores { margin: 3rem 0 1.2rem; font-size: 1.4rem; }
+
+/* Embudos de empresa: preguntas, resultado orientativo y datos de contacto */
+.embudo { max-width: 760px; }
+.embudo__preguntas { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1.2rem; }
+.embudo__preguntas .field { border: 0; padding: 0; margin: 0; }
+.embudo__num { display: block; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--red-dark); font-weight: 600; }
+.radios--col { flex-direction: column; align-items: flex-start; }
+.radios--col label { align-items: flex-start; }
+.radios--col input { margin-top: 0.2em; }
+.embudo__resultado { margin-top: 1.5rem; padding: 24px; background: var(--paper); border-top: 3px solid var(--red); }
+.embudo__resultado:focus { outline: 3px solid var(--red); outline-offset: 2px; }
+.embudo__resultado .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0.6rem; }
+.embudo__resultado .btn[aria-pressed='true'] { box-shadow: 0 0 0 3px var(--ink); }
+.embudo .enlace { background: none; border: 0; padding: 0; color: var(--red-dark); text-decoration: underline; cursor: pointer; }
+.embudo__contacto { margin-top: 1.5rem; }

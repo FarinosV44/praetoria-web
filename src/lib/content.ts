@@ -28,7 +28,9 @@ const postSchema = z.object({
   updated: z.coerce.date().optional(),
   category: z.enum(categoryKeys),
   deca: z.enum(['guia', 'herramienta']).optional(),
-  lang: z.enum(['es', 'fr', 'ar']).default('es'),
+  lang: z.enum(['es', 'en', 'fr', 'ar']).default('es'),
+  /** Versiones en otros idiomas (hreflang): idioma → ruta con barra final. Incluye la propia. */
+  alternates: z.partialRecord(z.enum(['es', 'en', 'fr']), z.string().regex(/^\/[a-z0-9\-/]+\/$/)).optional(),
   tags: z.array(z.string()).default([]),
   draft: z.boolean().default(false),
   wpId: z.number().optional(),
@@ -56,7 +58,17 @@ const landingSchema = z.object({
   area: z.enum(['transporte', 'mercantil', 'hacienda', 'civil', 'familia', 'arte', 'laboral', 'penal']),
   servicio: z.string().optional(),
   intencion: z.string().min(12),
-  cta: z.object({ texto: z.string(), destino: z.string().regex(/^\/[a-z0-9\-/?=&%._]*$/i) }),
+  cta: z.object({ texto: z.string(), destino: z.string().regex(/^\/[a-z0-9\-/?=&%._#]*$/i) }),
+  /** Idioma de la página (embudos internacionales). La cabecera, las migas y el cierre se traducen. */
+  lang: z.enum(['es', 'en', 'fr']).default('es'),
+  /** Versiones en otros idiomas (hreflang): idioma → ruta con barra final. Incluye la propia. */
+  alternates: z.partialRecord(z.enum(['es', 'en', 'fr']), z.string().regex(/^\/[a-z0-9\-/]+\/$/)).optional(),
+  /** Antetítulo propio (si no, el nombre del área) */
+  antetitulo: z.string().optional(),
+  /** Embudo de empresa que se muestra en la página (src/lib/embudos) */
+  embudo: z.string().regex(/^[a-z0-9-]+$/).optional(),
+  /** Texto precargado de WhatsApp (sin datos personales) */
+  whatsapp: z.string().max(300).optional(),
   faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   fuentes: z.array(z.object({ label: z.string(), href: z.string().url() })).default([]),
   imagen: z.string().optional(),
