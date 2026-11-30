@@ -8,7 +8,7 @@ lang: es
 alternates: { es: "/necesita-mi-empresa-representante-autorizado-envases/", en: "/does-my-company-need-authorised-representative-packaging-spain/", fr: "/representant-autorise-emballages-espagne-obligatoire/" }
 tags: ["representante autorizado envases", "RAP envases", "Real Decreto 1055/2022", "Reglamento (UE) 2025/40", "Registro de Productores de Producto"]
 intencion: "Saber si una empresa no establecida en España necesita representante autorizado de envases"
-imagenPendiente: "Cajas de cartón de envío apiladas en un muelle de carga; sin marcas visibles"
+imagen: envases-material-embalaje
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

@@ -6,7 +6,7 @@ date: 2026-11-28
 category: transporte
 tags: ["registro de jornada transporte", "tacógrafo registro jornada", "inspección de trabajo transporte", "trabajadores móviles", "horas extraordinarias conductores"]
 intencion: "Saber si el tacógrafo sirve como registro de jornada y cómo preparar una inspección en transporte"
-imagenPendiente: "Conductor revisando la pantalla del tacógrafo en la cabina antes de salir; sin datos legibles"
+imagen: conductor-chaleco-cabina
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

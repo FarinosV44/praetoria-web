@@ -22,7 +22,7 @@ fuentes:
     href: "https://eur-lex.europa.eu/eli/reg/2023/1115/oj"
   - label: "MITECO, Guía marco EUDR, octubre de 2026 (consultada el 28/11/2026)"
     href: "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/politica-forestal/Gu%C3%ADa%20marco%20EUDR_v1%20octubre%202026.pdf"
-imagenPendiente: "Muebles de madera embalados en un almacén de importación, con un contenedor marítimo al fondo"
+imagen: eudr-tablones-madera
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

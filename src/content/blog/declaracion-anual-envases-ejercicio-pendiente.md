@@ -6,7 +6,7 @@ date: 2026-11-28
 category: mercantil
 tags: ["declaración anual envases", "Registro de Productores de Producto", "31 de marzo envases", "regularización envases", "RAP envases"]
 intencion: "Saber cuándo y cómo se presenta la declaración anual de envases y cómo regularizar años no declarados"
-imagenPendiente: "Escritorio con una hoja de cálculo de pesos y materiales de envases y una báscula pequeña con una caja"
+imagen: envases-control-inventario
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

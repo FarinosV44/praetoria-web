@@ -8,7 +8,7 @@ lang: es
 alternates: { es: "/amazon-numero-env-envases-espana/", en: "/amazon-spain-env-number-packaging/", fr: "/amazon-espagne-numero-env-emballages/" }
 tags: ["número ENV", "Amazon España envases", "RAP envases marketplace", "Registro de Productores de Producto", "representante autorizado envases"]
 intencion: "Entender qué es el número ENV que pide Amazon España y cómo obtenerlo"
-imagenPendiente: "Persona revisando un panel de vendedor en un portátil junto a paquetes listos para enviar; pantalla sin marcas reconocibles"
+imagen: envases-venta-online-paquete
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

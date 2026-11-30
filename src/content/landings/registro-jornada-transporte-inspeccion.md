@@ -24,7 +24,7 @@ fuentes:
     href: "https://www.boe.es/buscar/act.php?id=BOE-A-1995-21811"
   - label: "Ley sobre Infracciones y Sanciones en el Orden Social, art. 7.5, BOE"
     href: "https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060#a7"
-imagenPendiente: "Cabina de camión con el tacógrafo digital en primer plano; sin matrícula ni datos legibles"
+imagen: conductor-volante-camion
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

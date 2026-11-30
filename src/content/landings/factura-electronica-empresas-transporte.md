@@ -24,7 +24,7 @@ fuentes:
     href: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7295"
   - label: "BOE de 5 de octubre de 2026: Orden HAC/1028/2026"
     href: "https://www.boe.es/boe/dias/2026/10/05/"
-imagenPendiente: "Conductor entregando documentación de un porte en la oficina de un almacén; documentos sin datos legibles"
+imagen: transporte-carretilla-carga
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

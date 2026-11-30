@@ -8,7 +8,7 @@ lang: en
 alternates: { es: "/necesita-mi-empresa-representante-autorizado-envases/", en: "/does-my-company-need-authorised-representative-packaging-spain/", fr: "/representant-autorise-emballages-espagne-obligatoire/" }
 tags: ["packaging EPR Spain", "authorised representative Spain", "Royal Decree 1055/2022", "PPWR", "Spanish Producer Register"]
 intencion: "Find out whether a company not established in Spain needs a packaging authorised representative"
-imagenPendiente: "Stacked shipping boxes on a loading dock; no visible brands"
+imagen: envases-material-embalaje
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

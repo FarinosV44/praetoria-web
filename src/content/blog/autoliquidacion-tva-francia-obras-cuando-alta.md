@@ -6,7 +6,7 @@ date: 2026-11-28
 category: hacienda
 tags: ["TVA Francia obras", "autoliquidación TVA Francia", "empresa española Francia IVA", "representante fiscal Francia", "subcontratación obras Francia"]
 intencion: "Saber si una empresa española que hace una obra o montaje en Francia factura con o sin TVA francesa"
-imagenPendiente: "Grúa y estructura metálica en una obra industrial; sin logotipos"
+imagen: obra-grua-estructura
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

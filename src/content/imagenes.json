@@ -2214,6 +2214,631 @@
         1600
       ],
       "avif": true
+    },
+    {
+      "id": "envases-almacen-estanterias",
+      "estado": "publicada",
+      "escena": "Envases: almacén con estanterías llenas de cajas de cartón",
+      "archivo": "ed/almacen-estanterias-cajas-carton",
+      "alt": "Pasillo de un almacén con estanterías altas cargadas de cajas de cartón sobre palés bajo luces de techo",
+      "foco": "50% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "BNBA1h-NgdY",
+        "autor": "CHUTTERSNAP",
+        "url": "https://unsplash.com/photos/BNBA1h-NgdY",
+        "perfil": "https://unsplash.com/@chuttersnap",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "envases-material-embalaje",
+      "estado": "publicada",
+      "escena": "Envases: cajas, bolsas y rollos de embalaje preparados sobre palés",
+      "archivo": "ed/material-embalaje-cajas-palets",
+      "alt": "Cajas de cartón apiladas, bolsas kraft y rollos de film preparados sobre palés en una nave luminosa",
+      "foco": "50% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "RVP3wAw9gJY",
+        "autor": "Guilherme Mendes",
+        "url": "https://unsplash.com/photos/RVP3wAw9gJY",
+        "perfil": "https://unsplash.com/@guilhermemendes",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "envases-venta-online-paquete",
+      "estado": "publicada",
+      "escena": "Venta online: preparar un paquete junto al ordenador",
+      "archivo": "ed/venta-online-preparar-paquete",
+      "alt": "Persona de pie prepara un paquete de cartón sobre una mesa de trabajo, con un portátil y material de embalaje al lado",
+      "foco": "45% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "MGaFENpDCsw",
+        "autor": "Bench Accounting",
+        "url": "https://unsplash.com/photos/MGaFENpDCsw",
+        "perfil": "https://unsplash.com/@benchaccounting",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "envases-distribucion-pasillo",
+      "estado": "publicada",
+      "escena": "Distribución: pasillo largo de un centro logístico",
+      "archivo": "ed/centro-distribucion-pasillo",
+      "alt": "Pasillo largo de un centro de distribución con estanterías metálicas a ambos lados repletas de mercancía",
+      "foco": "50% 60%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "GK8x_XCcDZg",
+        "autor": "Ruchindra Gunasekara",
+        "url": "https://unsplash.com/photos/GK8x_XCcDZg",
+        "perfil": "https://unsplash.com/@ruchindra",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "envases-control-inventario",
+      "estado": "publicada",
+      "escena": "Declaración anual: revisar cantidades con el portapapeles",
+      "archivo": "ed/control-inventario-portapapeles",
+      "alt": "Empleado de almacén revisa una lista en un portapapeles mientras anota cantidades",
+      "foco": "60% 45%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "8iDaJg7TPz4",
+        "autor": "TruckRun",
+        "url": "https://unsplash.com/photos/8iDaJg7TPz4",
+        "perfil": "https://unsplash.com/@truckrun_ebike_systems",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "presupuesto-documentos-portatiles",
+      "estado": "publicada",
+      "escena": "Costes: dos personas revisan cifras entre portátiles",
+      "archivo": "ed/presupuesto-documentos-portatiles",
+      "alt": "Dos personas repasan unas cifras anotadas en papel, con dos portátiles abiertos sobre una mesa de madera",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "5fNmWej4tAA",
+        "autor": "Scott Graham",
+        "url": "https://unsplash.com/photos/5fNmWej4tAA",
+        "perfil": "https://unsplash.com/@amstram",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "rrhh-reunion-mesa",
+      "estado": "publicada",
+      "escena": "Recursos humanos: reunión de trabajo alrededor de una mesa",
+      "archivo": "ed/reunion-equipo-mesa-madera",
+      "alt": "Varias personas toman notas durante una reunión en torno a una mesa de madera junto a un ventanal",
+      "foco": "40% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "KdeqA3aTnBY",
+        "autor": "Dylan Gillis",
+        "url": "https://unsplash.com/photos/KdeqA3aTnBY",
+        "perfil": "https://unsplash.com/@mainermedia",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "entrevista-trabajo-oficina",
+      "estado": "publicada",
+      "escena": "Selección de personal: entrevista en una oficina",
+      "archivo": "ed/entrevista-trabajo-oficina",
+      "alt": "Una mujer y un hombre conversan sentados cara a cara en una oficina acristalada durante una entrevista",
+      "foco": "55% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "E3TJIo5E9Gg",
+        "autor": "Vitaly Gariev",
+        "url": "https://unsplash.com/photos/E3TJIo5E9Gg",
+        "perfil": "https://unsplash.com/@silverkblack",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "obra-belgica-andamios",
+      "estado": "publicada",
+      "escena": "Bélgica: obra en curso con andamios y operarios",
+      "archivo": "ed/obra-belgica-andamios",
+      "alt": "Operarios con casco trabajan entre andamios y tablones de madera en una obra urbana en Bélgica",
+      "foco": "62% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "-5LMkSS79JY",
+        "autor": "Carl Campbell",
+        "url": "https://unsplash.com/photos/-5LMkSS79JY",
+        "perfil": "https://unsplash.com/@carlbcampbell",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "obra-operarios-chaleco",
+      "estado": "publicada",
+      "escena": "Desplazamiento: dos operarios con chaleco reflectante en una obra",
+      "archivo": "ed/operarios-chaleco-excavacion",
+      "alt": "Dos operarios de espaldas, con casco y chaleco reflectante, observan una excavación junto a una máquina",
+      "foco": "50% 40%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "hfj5CG9dvuU",
+        "autor": "John Kakuk",
+        "url": "https://unsplash.com/photos/hfj5CG9dvuU",
+        "perfil": "https://unsplash.com/@lensatic",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "reunion-comercial-sala",
+      "estado": "publicada",
+      "escena": "Contratación internacional: reunión comercial en una sala de juntas",
+      "archivo": "ed/reunion-comercial-sala-juntas",
+      "alt": "Cuatro profesionales en traje debaten de pie y sentados alrededor de una mesa blanca de reuniones",
+      "foco": "55% 45%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "5txln04Cx7I",
+        "autor": "Vitaly Gariev",
+        "url": "https://unsplash.com/photos/5txln04Cx7I",
+        "perfil": "https://unsplash.com/@silverkblack",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "presentacion-comercial-pizarra",
+      "estado": "publicada",
+      "escena": "Comercial en Francia: presentación de un plan ante el equipo",
+      "archivo": "ed/presentacion-comercial-pizarra",
+      "alt": "Un hombre explica un esquema dibujado en una pizarra ante tres compañeros sentados con portátiles",
+      "foco": "45% 45%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "K0aM-ztA76Q",
+        "autor": "Vitaly Gariev",
+        "url": "https://unsplash.com/photos/K0aM-ztA76Q",
+        "perfil": "https://unsplash.com/@silverkblack",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "montaje-tecnico-industrial",
+      "estado": "publicada",
+      "escena": "Montaje: técnico ensamblando un equipo en una planta",
+      "archivo": "ed/montaje-tecnico-industrial",
+      "alt": "Técnico con gafas de protección ensambla un componente electrónico con un atornillador en una planta",
+      "foco": "45% 45%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "zekShM5_K64",
+        "autor": "Alireza Hatami",
+        "url": "https://unsplash.com/photos/zekShM5_K64",
+        "perfil": "https://unsplash.com/@alirezahatami",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "obra-grua-estructura",
+      "estado": "publicada",
+      "escena": "Obras: grúas junto a una estructura metálica en construcción",
+      "archivo": "ed/obra-grua-estructura-metalica",
+      "alt": "Grúas torre junto a la estructura metálica de un edificio en construcción bajo un cielo despejado",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "nhCPOp4A2Xo",
+        "autor": "Jacek Dylag",
+        "url": "https://unsplash.com/photos/nhCPOp4A2Xo",
+        "perfil": "https://unsplash.com/@dylu",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "movilidad-coche-compartido",
+      "estado": "publicada",
+      "escena": "Movilidad al trabajo: trayecto en coche compartido",
+      "archivo": "ed/movilidad-coche-compartido",
+      "alt": "Un conductor sonriente lleva a una compañera en el asiento trasero durante un trayecto en coche",
+      "foco": "55% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "rfNyIluHPlo",
+        "autor": "Holiday Extras",
+        "url": "https://unsplash.com/photos/rfNyIluHPlo",
+        "perfil": "https://unsplash.com/@holidayextras",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "movilidad-aparcabicis",
+      "estado": "publicada",
+      "escena": "Movilidad al trabajo: aparcamiento de bicicletas a la entrada",
+      "archivo": "ed/movilidad-aparcabicis",
+      "alt": "Bicicleta amarilla aparcada en una fila de aros metálicos frente a la entrada de un edificio de ladrillo",
+      "foco": "50% 60%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "-vUpO6nt5os",
+        "autor": "Katelyn Wamsley",
+        "url": "https://unsplash.com/photos/-vUpO6nt5os",
+        "perfil": "https://unsplash.com/@katelynnicolephoto",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "eudr-tablones-madera",
+      "estado": "publicada",
+      "escena": "EUDR: madera aserrada apilada en un almacén",
+      "archivo": "ed/eudr-tablones-madera-apilados",
+      "alt": "Tablones de madera aserrada apilados con separadores en un almacén, iluminados de lado",
+      "foco": "50% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "yVRn-d6JGzo",
+        "autor": "Patrick Robert Doyle",
+        "url": "https://unsplash.com/photos/yVRn-d6JGzo",
+        "perfil": "https://unsplash.com/@teapowered",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "eudr-contenedores-terminal",
+      "estado": "publicada",
+      "escena": "Importación: contenedores apilados en una terminal",
+      "archivo": "ed/eudr-contenedores-terminal",
+      "alt": "Calle entre altas pilas de contenedores marítimos de colores en una terminal portuaria, con conos en el suelo",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "q6j5mSRpi50",
+        "autor": "Fejuz",
+        "url": "https://unsplash.com/photos/q6j5mSRpi50",
+        "perfil": "https://unsplash.com/@fejuz",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "facturacion-portatil-teclado",
+      "estado": "publicada",
+      "escena": "Facturación: manos escribiendo en un portátil",
+      "archivo": "ed/facturacion-portatil-teclado",
+      "alt": "Manos de una persona con camisa de cuadros escriben en un portátil sobre una mesa de oficina",
+      "foco": "60% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "kUqqaRjJuw0",
+        "autor": "Burst",
+        "url": "https://unsplash.com/photos/kUqqaRjJuw0",
+        "perfil": "https://unsplash.com/@burst",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "transporte-cabina-interior",
+      "estado": "publicada",
+      "escena": "Transporte: interior de la cabina de un camión",
+      "archivo": "ed/transporte-cabina-interior",
+      "alt": "Interior en penumbra de la cabina de un camión, con el volante, el salpicadero y el parabrisas",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "PNb6Zn-f5R4",
+        "autor": "Jason Mitrione",
+        "url": "https://unsplash.com/photos/PNb6Zn-f5R4",
+        "perfil": "https://unsplash.com/@jasonmphoto",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "transporte-carretilla-carga",
+      "estado": "publicada",
+      "escena": "Transporte: carretilla elevadora cargando un camión",
+      "archivo": "ed/transporte-carretilla-carga",
+      "alt": "Una carretilla elevadora naranja carga palés de mercancía en la caja de un camión al aire libre",
+      "foco": "40% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "xKxdWu-HDfI",
+        "autor": "metin erkut bayrak",
+        "url": "https://unsplash.com/photos/xKxdWu-HDfI",
+        "perfil": "https://unsplash.com/@bayrakerkut",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "transporte-trailer-atardecer",
+      "estado": "publicada",
+      "escena": "Transporte: tráiler circulando por autopista al atardecer",
+      "archivo": "ed/transporte-trailer-atardecer",
+      "alt": "Tráiler con semirremolque circulando por una autopista al atardecer, visto desde atrás",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "EmEQ6kK_5P0",
+        "autor": "Caleb Ruiter",
+        "url": "https://unsplash.com/photos/EmEQ6kK_5P0",
+        "perfil": "https://unsplash.com/@caleb_ruiter",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "conductor-volante-camion",
+      "estado": "publicada",
+      "escena": "Registro de jornada: manos del conductor al volante del camión",
+      "archivo": "ed/conductor-volante-camion",
+      "alt": "Manos de un conductor sobre el volante de un camión, con el cuadro de mandos y la calle al fondo",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "NcpIPQaI0Vk",
+        "autor": "Ahmet Yüksek",
+        "url": "https://unsplash.com/photos/NcpIPQaI0Vk",
+        "perfil": "https://unsplash.com/@ahmetyuksek",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "conductor-chaleco-cabina",
+      "estado": "publicada",
+      "escena": "Conductores: profesional con ropa de alta visibilidad en la cabina",
+      "archivo": "ed/conductor-chaleco-cabina",
+      "alt": "Conductor con ropa naranja de alta visibilidad sujeta el volante dentro de la cabina de un vehículo pesado",
+      "foco": "55% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "020qf9WwYyI",
+        "autor": "NighthawStudio",
+        "url": "https://unsplash.com/photos/020qf9WwYyI",
+        "perfil": "https://unsplash.com/@nighthawkstudio",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "arte-galeria-silueta",
+      "estado": "publicada",
+      "escena": "Arte y cuerpo: silueta de una visitante en una galería",
+      "archivo": "ed/arte-galeria-silueta",
+      "alt": "Silueta de una mujer caminando por una sala de museo en blanco y negro, junto a una escultura sobre un pedestal",
+      "foco": "50% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "laKwMsl6ghI",
+        "autor": "Anton Tseiko",
+        "url": "https://unsplash.com/photos/laKwMsl6ghI",
+        "perfil": "https://unsplash.com/@kotehidze",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
     }
   ]
 }

@@ -24,7 +24,7 @@ fuentes:
     href: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24545"
   - label: "Real Decreto-ley 7/2026, de 20 de marzo (BOE-A-2026-6544)"
     href: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6544"
-imagenPendiente: "Personal de un centro logístico llegando al turno en autobús de empresa o bicicleta, con la nave al fondo"
+imagen: movilidad-coche-compartido
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

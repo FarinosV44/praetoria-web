@@ -6,7 +6,7 @@ date: 2026-11-28
 category: laboral
 tags: ["salario oferta de empleo", "informe brecha retributiva 2027", "Real Decreto-ley 39/2026", "transparencia retributiva empresas", "registro retributivo"]
 intencion: "Saber qué salario hay que indicar en una oferta de empleo y qué empresas deben presentar el informe de brecha en 2027"
-imagenPendiente: "Pantalla de un portal de empleo con una oferta en la que se ve un rango salarial; sin marcas reconocibles"
+imagen: entrevista-trabajo-oficina
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

@@ -8,7 +8,7 @@ lang: en
 alternates: { es: "/amazon-numero-env-envases-espana/", en: "/amazon-spain-env-number-packaging/", fr: "/amazon-espagne-numero-env-emballages/" }
 tags: ["ENV number Spain", "Amazon Spain EPR", "packaging EPR marketplace", "Spanish Producer Register", "authorised representative Spain"]
 intencion: "Understand the ENV number Amazon Spain asks for and how to obtain it"
-imagenPendiente: "Person checking a seller dashboard on a laptop next to parcels ready to ship; screen with no recognisable brands"
+imagen: envases-venta-online-paquete
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

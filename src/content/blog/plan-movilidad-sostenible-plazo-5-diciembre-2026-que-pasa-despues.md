@@ -6,7 +6,7 @@ date: 2026-11-28
 category: laboral
 tags: ["plan de movilidad sostenible al trabajo", "Ley 9/2025", "plazo 5 diciembre 2026", "centro logístico Valencia", "Real Decreto-ley 7/2026"]
 intencion: "Saber qué hacer si un centro de trabajo no tiene el plan de movilidad sostenible al trabajo en plazo"
-imagenPendiente: "Aparcamiento de bicicletas y parada de autobús a la entrada de un polígono industrial"
+imagen: movilidad-aparcabicis
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

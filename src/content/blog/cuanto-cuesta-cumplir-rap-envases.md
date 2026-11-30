@@ -6,7 +6,7 @@ date: 2026-11-28
 category: mercantil
 tags: ["coste RAP envases", "precio representante autorizado envases", "Ecoembes tarifas", "sistema colectivo envases", "impuesto envases plástico"]
 intencion: "Saber qué costes tiene cumplir la RAP de envases en España y cómo se calculan"
-imagenPendiente: "Calculadora y facturas sobre una mesa junto a envases de distintos materiales: cartón, plástico y vidrio"
+imagen: presupuesto-documentos-portatiles
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---
