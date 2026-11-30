@@ -42,8 +42,8 @@ Distinguez l'obligation légale de ce que demande votre marketplace. Qu'Amazon e
 N'attendez pas non plus une suspension. En décembre 2025, la Commission a proposé de suspendre jusqu'en 2035 l'obligation européenne de mandataire, dans la [procédure 2025/0395(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)). Le Parlement a voté sa position le 20 octobre 2026, mais au 28 novembre 2026 aucun texte n'est adopté. Et l'obligation espagnole du décret royal 1055/2022 ne dépend pas de cette proposition.
 
 <div class="aviso-cta">
-<p><strong>Vous ne savez pas si cela vous concerne ?</strong> Neuf questions, et nous vous disons qui porte l'obligation dans votre chaîne et quelle est l'étape suivante.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/mandataire-rep-emballages-espagne/#embudo">Faire examiner mon cas</a></p>
+<p><strong>Vous ne savez pas si cela vous concerne ?</strong> Avec European Commerce Compliance, notre activité dédiée au commerce en ligne, nous sommes votre mandataire pour les emballages en Espagne. Dites-nous comment vous vendez et nous vous envoyons un devis.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/fr/mandataire-rep-espagne/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases#quote">Demander un devis</a></p>
 </div>
 
 ## Questions fréquentes

@@ -39,8 +39,8 @@ En este caso, si el fabricante no ha designado representante, es probable que la
 Y revisarlo si cambia la forma de venta: si el fabricante empieza a vender por marketplace en España, esos envases ya no los pone en el mercado el distribuidor.
 
 <div class="aviso-cta">
-<p><strong>¿No sabéis si declaráis vosotros o vuestro distribuidor?</strong> Con nueve preguntas os decimos qué es lo más probable y qué hay que confirmar por escrito.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/representante-autorizado-envases-espana/?situacion=ya-vendo#embudo">Revisar mi caso</a></p>
+<p><strong>¿No sabéis si declaráis vosotros o vuestro distribuidor?</strong> El evaluador de envases de European Commerce Compliance, nuestra línea de comercio electrónico, os orienta en unos minutos. Lo que haya que confirmar por escrito lo revisamos después con vosotros.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/herramientas/evaluador-epr-envases/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases">Usar el evaluador</a></p>
 </div>
 
 ## Preguntas frecuentes

@@ -42,8 +42,8 @@ L'inscription n'est pas immédiate : obtenir un NIF, légaliser un mandat et adh
 Attention à une erreur fréquente : croire que, parce qu'Amazon gère l'entrepôt, Amazon déclare vos emballages. C'est votre produit et votre emballage. La plateforme n'intervient qu'à titre subsidiaire lorsque le producteur étranger n'a pas désigné de mandataire, et cela s'accompagne en général de frais et de blocages qu'il vaut mieux éviter.
 
 <div class="aviso-cta">
-<p><strong>Amazon vous a fixé un délai ?</strong> Dites-nous comment vous vendez, et nous vous dirons ce qui manque pour obtenir le numéro ENV.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/mandataire-rep-emballages-espagne/?situacion=empiezo#embudo">Faire examiner mon cas</a></p>
+<p><strong>Amazon vous a fixé un délai ?</strong> Avec European Commerce Compliance, notre activité dédiée au commerce en ligne, nous sommes votre mandataire et nous obtenons le numéro ENV. Dites-nous comment vous vendez et nous vous envoyons un devis.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/fr/mandataire-rep-espagne/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases#quote">Demander un devis</a></p>
 </div>
 
 ## Questions fréquentes

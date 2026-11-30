@@ -42,8 +42,8 @@ El alta no es instantánea: pedir un NIF, legalizar un mandato y adherirse a un 
 Ojo también con un error frecuente: dar por hecho que, como Amazon gestiona el almacén, Amazon declara tus envases. Es tu producto y tu envase. La plataforma solo asume obligaciones de forma subsidiaria cuando el productor de fuera no ha designado representante, y eso suele traer comisiones y bloqueos que es mejor evitar.
 
 <div class="aviso-cta">
-<p><strong>¿Amazon os ha dado un plazo?</strong> Contadnos cómo vendéis y os decimos qué falta para tener el número ENV.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/representante-autorizado-envases-espana/?situacion=empiezo#embudo">Revisar mi caso</a></p>
+<p><strong>¿Amazon os ha dado un plazo?</strong> Desde European Commerce Compliance, nuestra línea de comercio electrónico, actuamos como representante autorizado y tramitamos el número ENV. Contadnos cómo vendéis y os pasamos presupuesto.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/servicios/representante-autorizado-epr/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases#quote">Pedir presupuesto</a></p>
 </div>
 
 ## Preguntas frecuentes
