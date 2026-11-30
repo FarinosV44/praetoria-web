@@ -2839,6 +2839,381 @@
         1600
       ],
       "avif": true
+    },
+    {
+      "id": "arte-sala-dibujos-enmarcados",
+      "estado": "publicada",
+      "escena": "Arte: sala de museo con dibujos enmarcados en la pared",
+      "archivo": "ed/arte-sala-dibujos-enmarcados",
+      "alt": "Sala de exposición de paredes blancas con una larga hilera de dibujos enmarcados colgados a la altura de la vista",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "gEsu1UK-YWQ",
+        "autor": "Laura Cleffmann",
+        "url": "https://unsplash.com/photos/gEsu1UK-YWQ",
+        "perfil": "https://unsplash.com/@cloudett",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "arte-museo-vitrinas-penumbra",
+      "estado": "publicada",
+      "escena": "Arte: sala de museo en penumbra con vitrinas iluminadas",
+      "archivo": "ed/arte-museo-vitrinas-penumbra",
+      "alt": "Galería de museo en penumbra con vitrinas iluminadas que muestran objetos a ambos lados del pasillo",
+      "foco": "50% 45%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "COI9RMYzr6I",
+        "autor": "Shakib Uzzaman",
+        "url": "https://unsplash.com/photos/COI9RMYzr6I",
+        "perfil": "https://unsplash.com/@shakib2777",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "apartamentos-edificio-costa",
+      "estado": "publicada",
+      "escena": "Apartamentos turísticos: edificio de apartamentos en la costa",
+      "archivo": "ed/apartamentos-edificio-costa",
+      "alt": "Edificio blanco de apartamentos con terrazas y palmeras bajo un cielo azul en la costa mediterránea",
+      "foco": "50% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "v4Di0A7aj3I",
+        "autor": "Milan Trninic",
+        "url": "https://unsplash.com/photos/v4Di0A7aj3I",
+        "perfil": "https://unsplash.com/@wedesignmarbella",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "obra-operarios-calle",
+      "estado": "publicada",
+      "escena": "Desplazamiento: cuadrilla de operarios trabajando en una calle europea",
+      "archivo": "ed/obra-operarios-calle-europa",
+      "alt": "Cuadrilla de operarios con ropa naranja de alta visibilidad trabaja junto a una excavadora en una calle europea",
+      "foco": "55% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "74tW4FXP4Hw",
+        "autor": "Mika Baumeister",
+        "url": "https://unsplash.com/photos/74tW4FXP4Hw",
+        "perfil": "https://unsplash.com/@kommumikation",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "igualdad-salarial-monedas",
+      "estado": "publicada",
+      "escena": "Igualdad retributiva: un hombre y una mujer en miniatura sobre montones de monedas",
+      "archivo": "ed/igualdad-salarial-monedas",
+      "alt": "Figuras en miniatura de un hombre y una mujer sobre pilas de monedas de euro de distinta altura",
+      "foco": "45% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "1fzyz-bmKBw",
+        "autor": "Mathieu Stern",
+        "url": "https://unsplash.com/photos/1fzyz-bmKBw",
+        "perfil": "https://unsplash.com/@mathieustern",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "alianzas-oro-fondo-claro",
+      "estado": "publicada",
+      "escena": "Separación de bienes: dos alianzas de oro",
+      "archivo": "ed/alianzas-oro-fondo-claro",
+      "alt": "Dos alianzas de oro entrelazadas sobre una tela de tono claro, con luz suave",
+      "foco": "50% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "ZYet8yoepik",
+        "autor": "Mariano Rivas",
+        "url": "https://unsplash.com/photos/ZYet8yoepik",
+        "perfil": "https://unsplash.com/@colormono",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "logistica-cintas-transportadoras",
+      "estado": "publicada",
+      "escena": "Logística: centro de distribución con cintas transportadoras",
+      "archivo": "ed/logistica-cintas-transportadoras",
+      "alt": "Centro de distribución automatizado con cintas transportadoras que mueven cajas bajo una estructura metálica",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "h2rWePLKxvs",
+        "autor": "Hyundai Motor Group",
+        "url": "https://unsplash.com/photos/h2rWePLKxvs",
+        "perfil": "https://unsplash.com/@hyundaimotorgroup",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "logistica-carretilla-pasillo",
+      "estado": "publicada",
+      "escena": "Logística: carretilla elevadora entre estanterías altas",
+      "archivo": "ed/logistica-carretilla-pasillo",
+      "alt": "Carretilla elevadora amarilla circula entre estanterías altas repletas de mercancía paletizada",
+      "foco": "55% 60%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "F2C_mSrb6iM",
+        "autor": "Bernd Dittrich",
+        "url": "https://unsplash.com/photos/F2C_mSrb6iM",
+        "perfil": "https://unsplash.com/@hdbernd",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "cajas-carton-cinta-azul",
+      "estado": "publicada",
+      "escena": "Envases: montón de cajas de cartón cerradas con cinta",
+      "archivo": "ed/cajas-carton-cinta-azul",
+      "alt": "Montón de cajas de cartón cerradas con cinta adhesiva azul, amontonadas en distintas posiciones",
+      "foco": "50% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "qO2ztAz5g7A",
+        "autor": "Rohit Choudhari",
+        "url": "https://unsplash.com/photos/qO2ztAz5g7A",
+        "perfil": "https://unsplash.com/@iamrohitchoudhari",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "cajas-cadena-montaje",
+      "estado": "publicada",
+      "escena": "Envases: bandejas avanzando por una línea de producción",
+      "archivo": "ed/cajas-cadena-montaje",
+      "alt": "Bandejas abiertas avanzan en fila por la cinta de una línea de producción industrial",
+      "foco": "50% 60%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "PXZXr7EASLc",
+        "autor": "Arno Senoner",
+        "url": "https://unsplash.com/photos/PXZXr7EASLc",
+        "perfil": "https://unsplash.com/@arnosenoner",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "entrega-paquete-manos",
+      "estado": "publicada",
+      "escena": "Venta online: entrega de un paquete en mano",
+      "archivo": "ed/entrega-paquete-manos",
+      "alt": "Dos personas se pasan un paquete de cartón precintado, en primer plano sobre fondo azul",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "BFdSCxmqvYc",
+        "autor": "RoseBox",
+        "url": "https://unsplash.com/photos/BFdSCxmqvYc",
+        "perfil": "https://unsplash.com/@rosebox",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "vendedora-online-pedidos",
+      "estado": "publicada",
+      "escena": "Venta online: vendedora revisa pedidos junto a sus paquetes",
+      "archivo": "ed/vendedora-online-pedidos",
+      "alt": "Mujer sonriente consulta el móvil con un paquete en la mano, junto a un portátil y cajas listas para enviar",
+      "foco": "60% 45%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "k63Or81F8-M",
+        "autor": "Rifki Kurniawan",
+        "url": "https://unsplash.com/photos/k63Or81F8-M",
+        "perfil": "https://unsplash.com/@kurniawann",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "pasaporte-sellos-visado",
+      "estado": "publicada",
+      "escena": "Extranjería: pasaporte abierto con sellos de entrada",
+      "archivo": "ed/pasaporte-sellos-visado",
+      "alt": "Pasaporte abierto con sellos de entrada y salida apoyado sobre una mesa",
+      "foco": "45% 50%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "htQznS-Rx7w",
+        "autor": "Kit",
+        "url": "https://unsplash.com/photos/htQznS-Rx7w",
+        "perfil": "https://unsplash.com/@kit",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "pasaporte-documentos-mesa",
+      "estado": "publicada",
+      "escena": "Extranjería: pasaporte y documentos de viaje sobre la mesa",
+      "archivo": "ed/pasaporte-documentos-mesa",
+      "alt": "Pasaporte abierto junto a gafas, billetes y documentos de viaje sobre una mesa de madera",
+      "foco": "62% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "QMU1z6ReS5A",
+        "autor": "Kit",
+        "url": "https://unsplash.com/photos/QMU1z6ReS5A",
+        "perfil": "https://unsplash.com/@kit",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
+    },
+    {
+      "id": "policia-control-nocturno",
+      "estado": "publicada",
+      "escena": "Penal: coches patrulla con las luces encendidas de noche",
+      "archivo": "ed/policia-control-nocturno",
+      "alt": "Coches patrulla con las luces azules y rojas encendidas, detenidos en una calle de noche",
+      "foco": "50% 55%",
+      "origen": {
+        "tipo": "unsplash",
+        "id": "wrdtA9lew9E",
+        "autor": "Martin Podsiad",
+        "url": "https://unsplash.com/photos/wrdtA9lew9E",
+        "perfil": "https://unsplash.com/@oculareuphoria",
+        "licencia": "Licencia Unsplash (uso comercial gratuito)"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
     }
   ]
 }

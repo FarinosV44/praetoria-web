@@ -6,7 +6,7 @@ date: 2026-11-12
 category: arte
 tags: ["Arte presente", "Chidy Wayne", "arte contemporáneo", "pensamiento descolonial", "primitivismo", "arte africano", "coleccionismo", "comprar arte contemporáneo", "Praetoria Fine Art"]
 intencion: "Conocer la obra de Chidy Wayne y reflexionar sobre arte, descolonización y mercado antes de coleccionar"
-imagen: chidy-wayne-interior
+imagen: arte-sala-dibujos-enmarcados
 ---
 
 *Arte contemporáneo · Pensamiento descolonial · Praetoria Fine Art*

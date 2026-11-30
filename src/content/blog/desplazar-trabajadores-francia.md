@@ -6,7 +6,7 @@ date: 2026-11-17
 category: laboral
 tags: ["desplazar trabajadores a Francia", "declaración SIPSI", "certificado A1", "representante en Francia", "carte BTP", "desplazamiento de trabajadores", "empresas españolas en Francia"]
 intencion: "Saber qué tiene que preparar una empresa española antes de desplazar trabajadores a Francia"
-imagen: desplazamiento-francia-equipo
+imagen: obra-operarios-calle
 ---
 
 Has cerrado un trabajo en Francia. El cliente quiere fecha de inicio, el equipo está disponible y ya estás mirando hoteles. Y entonces llega el correo del contratista principal pidiendo la declaración de desplazamiento, el certificado A1 de cada trabajador y los datos de vuestro representante en Francia.

@@ -6,7 +6,7 @@ date: 2026-11-17
 category: civil-vivienda
 tags: ["IVA apartamentos turísticos", "nuevo IVA alquiler turístico 2026", "licencia apartamento turístico Valencia", "SES.HOSPEDAJES", "registro de viajeros", "gestión apartamentos turísticos", "abogado apartamentos turísticos Valencia"]
 intencion: "Saber qué obligaciones fiscales y administrativas tiene un apartamento turístico desde diciembre de 2026 y quién puede gestionarlas"
-imagen: apartamentos-turisticos-playa-perello
+imagen: apartamentos-edificio-costa
 ---
 
 Si tienes un apartamento anunciado en Booking o Airbnb, el 1 de diciembre de 2026 cambia algo que hasta ahora no te afectaba: el IVA. Muchas de esas estancias cortas pasan a tributar al 10 %, y eso obliga a revisar precios, facturas y declaraciones.

@@ -6,7 +6,7 @@ date: 2026-11-12
 category: arte
 tags: ["Arte presente", "Pedro Lasch", "Espejo Negro", "Black Mirror", "Walter Mignolo", "arte decolonial", "estética decolonial", "colonialidad", "arte contemporáneo mexicano", "Praetoria Fine Art"]
 intencion: "Conocer la obra de Pedro Lasch y entenderla desde el pensamiento descolonial de Walter Mignolo"
-imagen: espejo-azteca-john-dee
+imagen: arte-museo-vitrinas-penumbra
 ---
 
 Imagina una sala de museo. Dieciséis pequeñas figuras precolombinas sobre pedestales, **de espaldas a ti**. Delante de cada una, un espejo negro. Te acercas para ver su rostro y, al principio, solo ves el reflejo oscuro de la figura. Pero si te quedas mirando, aparecen detrás del cristal **las pinturas del barroco español** que cuelgan en la sala, y sobre todo ello, inevitable, **tu propia cara**.
