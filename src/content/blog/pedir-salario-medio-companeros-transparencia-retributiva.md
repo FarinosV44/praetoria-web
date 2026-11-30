@@ -6,7 +6,7 @@ date: 2026-11-22
 category: laboral
 tags: ["transparencia retributiva", "Real Decreto-ley 39/2026", "salario medio mismo trabajo", "brecha salarial", "igualdad retributiva", "derecho de información salarial", "abogado laboralista Valencia"]
 intencion: "Saber cómo pedir a la empresa el salario medio de quienes hacen el mismo trabajo y qué hacer con esa información"
-imagen: igual-trabajo-igual-salario-cartel
+imagen: igualdad-salarial-monedas
 ---
 
 Tu nómina te dice cuánto cobras. Lo que no te dice es si cobras lo mismo que quien hace tu trabajo en la mesa de al lado. Desde el 19 de noviembre de 2026 puedes preguntarlo, y la empresa tiene que contestarte por escrito.

@@ -8,7 +8,7 @@ lang: fr
 alternates: { es: "/amazon-numero-env-envases-espana/", en: "/amazon-spain-env-number-packaging/", fr: "/amazon-espagne-numero-env-emballages/" }
 tags: ["numéro ENV Espagne", "Amazon Espagne REP", "REP emballages marketplace", "registre des producteurs Espagne", "mandataire Espagne"]
 intencion: "Comprendre le numéro ENV demandé par Amazon Espagne et comment l'obtenir"
-imagen: envases-venta-online-paquete
+imagen: vendedora-online-pedidos
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

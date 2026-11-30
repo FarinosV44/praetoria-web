@@ -8,7 +8,7 @@ lang: fr
 alternates: { es: "/necesita-mi-empresa-representante-autorizado-envases/", en: "/does-my-company-need-authorised-representative-packaging-spain/", fr: "/representant-autorise-emballages-espagne-obligatoire/" }
 tags: ["REP emballages Espagne", "mandataire Espagne", "décret royal 1055/2022", "PPWR", "registre des producteurs"]
 intencion: "Savoir si une entreprise non établie en Espagne doit désigner un mandataire pour ses emballages"
-imagen: envases-material-embalaje
+imagen: cajas-cadena-montaje
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

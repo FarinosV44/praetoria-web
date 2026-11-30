@@ -6,7 +6,7 @@ date: 2026-11-21
 category: familia
 tags: ["separación de bienes", "separación de bienes divorcio", "compensación trabajo doméstico 1438", "hipoteca separación de bienes", "liquidación separación de bienes", "régimen económico matrimonial Valencia", "abogado divorcio Valencia"]
 intencion: "Entender qué se puede reclamar entre cónyuges casados en separación de bienes al divorciarse"
-imagen: alianzas-oro-separacion-bienes
+imagen: alianzas-oro-fondo-claro
 ---
 
 «Nos casamos en separación de bienes, así que lo mío es mío y lo suyo es suyo». Lo oímos muchas veces en el despacho. Y muchas de esas personas descubren al divorciarse que la separación de bienes no impide deberle dinero a la otra parte, a veces mucho.
