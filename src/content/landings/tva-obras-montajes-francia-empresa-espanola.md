@@ -24,7 +24,7 @@ fuentes:
     href: "https://www.impots.gouv.fr/immatriculation-la-tva"
   - label: "BOFiP, autoliquidación por proveedores no establecidos (art. 283-1 CGI)"
     href: "https://bofip.impots.gouv.fr/bofip/3218-PGP.html/identifiant=BOI-TVA-DECLA-10-10-20-20190925"
-imagenPendiente: "Técnicos montando una máquina industrial en una nave; sin marcas visibles"
+imagen: montaje-tecnico-industrial
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

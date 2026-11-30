@@ -6,7 +6,7 @@ date: 2026-11-28
 category: laboral
 tags: ["Limosa Bélgica", "certificado A1", "persona de enlace Bélgica", "Checkinatwork", "desplazamiento trabajadores Bélgica"]
 intencion: "Entender la diferencia entre Limosa, A1 y persona de enlace al desplazar trabajadores a Bélgica"
-imagenPendiente: "Furgoneta de empresa de instalaciones aparcada junto a una obra en una calle belga; sin logotipos"
+imagen: obra-operarios-chaleco
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

@@ -6,7 +6,7 @@ date: 2026-11-28
 category: mercantil
 tags: ["quién declara envases", "distribuidor envases", "productor del producto", "RAP envases", "importador envases"]
 intencion: "Saber si los envases los declara el fabricante extranjero o su distribuidor en España"
-imagenPendiente: "Palés con mercancía envasada en un almacén de distribución; sin marcas visibles"
+imagen: envases-distribucion-pasillo
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

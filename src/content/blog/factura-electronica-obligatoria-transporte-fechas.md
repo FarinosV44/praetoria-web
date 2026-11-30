@@ -6,7 +6,7 @@ date: 2026-11-28
 category: transporte
 tags: ["factura electrónica obligatoria transporte", "Ley Crea y Crece", "Real Decreto 238/2026", "Orden HAC/1028/2026", "TMS factura electrónica"]
 intencion: "Saber desde cuándo una empresa de transporte tiene que emitir factura electrónica B2B"
-imagenPendiente: "Camión en un muelle de carga con un operario escaneando un albarán; sin datos legibles"
+imagen: transporte-trailer-atardecer
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

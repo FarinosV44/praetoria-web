@@ -6,7 +6,7 @@ date: 2026-11-10
 category: arte
 tags: ["Ana Mendieta", "Santiago Sierra", "performance", "arte contemporáneo", "Foucault", "Escuela de Frankfurt", "Adorno", "Walter Benjamin", "comprar arte contemporáneo", "Praetoria Fine Art"]
 intencion: "Conocer la obra de Ana Mendieta y Santiago Sierra, entenderla desde Foucault, Adorno y Benjamin y saber qué revisar antes de comprarla"
-imagenPendiente: "Retrato de la Escuela de Frankfurt (Adorno y Horkheimer, Heidelberg 1964, Commons CC BY-SA) o imagen editorial sobre performance sin reproducir obras protegidas"
+imagen: arte-galeria-silueta
 ---
 
 Hay artistas que se cuelgan en la pared y artistas que obligan a pensar dónde está la pared. **Ana Mendieta** (La Habana, 1948 - Nueva York, 1985) y **Santiago Sierra** (Madrid, 1966) pertenecen al segundo grupo. Ella trabajó con su propio cuerpo, la tierra, el fuego y la sangre. Él trabaja con los cuerpos de otros, con el dinero que les paga y con las instituciones que lo exponen. Entre los dos trazan una de las líneas más potentes del arte de las últimas décadas: **la obra como lugar donde se ve el poder**.

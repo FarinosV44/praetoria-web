@@ -28,7 +28,7 @@ fuentes:
     href: "https://www.socialsecurity.be/site_fr/employer/applics/checkinatwork/general/construction-works.htm"
   - label: "Reglamento (CE) 883/2004, de coordinación de los sistemas de seguridad social, EUR-Lex"
     href: "https://eur-lex.europa.eu/eli/reg/2004/883/oj"
-imagenPendiente: "Equipo de instaladores con casco en una obra de una ciudad belga; sin logotipos visibles"
+imagen: obra-belgica-andamios
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

@@ -6,7 +6,7 @@ date: 2026-11-28
 category: laboral
 tags: ["contratar en Francia sin filial", "Urssaf empresa extranjera", "establecimiento permanente Francia", "comercial en Francia", "Titre Firmes Étrangères"]
 intencion: "Saber cómo contratar a un comercial que trabaja en Francia desde una empresa española sin filial"
-imagenPendiente: "Comercial revisando un catálogo con un cliente en un almacén francés; sin marcas visibles"
+imagen: presentacion-comercial-pizarra
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

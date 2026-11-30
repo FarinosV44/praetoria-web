@@ -6,7 +6,7 @@ date: 2026-11-28
 category: hacienda
 tags: ["VeriFactu aplazamiento", "Real Decreto-ley 43/2026", "VeriFactu transporte", "TMS facturación", "sistemas informáticos de facturación"]
 intencion: "Saber cuál es la nueva fecha de VeriFactu y qué tiene que hacer una empresa de transporte"
-imagenPendiente: "Portátil con un programa de facturación abierto en la oficina de una empresa de transporte; datos no legibles"
+imagen: transporte-cabina-interior
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

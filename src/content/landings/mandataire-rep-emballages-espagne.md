@@ -32,7 +32,7 @@ fuentes:
     href: "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/registro-productores-producto/registro-productores-producto-seccion-envases.html"
   - label: "Parlement européen, procédure 2025/0395(COD) (consulté le 28/11/2026)"
     href: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)"
-imagenPendiente: "Entrepôt avec cartons étiquetés prêts à partir vers l'Espagne ; aucune marque visible"
+imagen: envases-almacen-estanterias
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

@@ -24,7 +24,7 @@ fuentes:
     href: "https://entreprendre.service-public.fr/vosdroits/R34182"
   - label: "Reglamento (CE) 883/2004, de coordinación de los sistemas de seguridad social, EUR-Lex"
     href: "https://eur-lex.europa.eu/eli/reg/2004/883/oj"
-imagenPendiente: "Comercial con maletín de muestras saliendo de una nave de un cliente en una zona industrial francesa"
+imagen: reunion-comercial-sala
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---

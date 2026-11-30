@@ -6,7 +6,7 @@ date: 2026-11-28
 category: mercantil
 tags: ["EUDR muebles", "reglamento deforestación madera", "diligencia debida EUDR", "importador muebles", "Reglamento (UE) 2023/1115"]
 intencion: "Saber qué tiene que hacer un importador de muebles de madera para cumplir el EUDR"
-imagenPendiente: "Contenedor abierto con muebles de madera embalados en una terminal portuaria"
+imagen: eudr-contenedores-terminal
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---
