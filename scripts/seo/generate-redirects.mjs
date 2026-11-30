@@ -87,6 +87,11 @@ out('/deca-subcontratacion-agencias-transporte/', '/deca-y-subcontratacion-que-d
 lines.push('', '# Slug anterior de un artículo (wpId 2749), aún enlazado desde fuera; 404 en Search Console (09/11/2026)');
 out('/nuevo-decreto-2026-si-el-propietario-tiene-2-viviendas-o-menos-el-desahucio-ya-no-se-suspende-automaticamente/', '/nuevo-decreto-2026-desahucio/');
 
+lines.push('', '# Landings de envases: el servicio se presta desde European Commerce Compliance (30/11/2026)');
+out('/representante-autorizado-envases-espana/', 'https://asesoriafiscalecommerce.es/servicios/representante-autorizado-epr/');
+out('/packaging-epr-authorised-representative-spain/', 'https://asesoriafiscalecommerce.es/en/epr-authorised-representative-spain/');
+out('/mandataire-rep-emballages-espagne/', 'https://asesoriafiscalecommerce.es/fr/mandataire-rep-espagne/');
+
 lines.push('', '# Categorías de WordPress (incluye su paginación /page/N/ y feed)');
 for (const c of wp.categories) {
   const key = c.parent ? `${wp.categories.find((x) => x.id === c.parent).slug}/${c.slug}` : c.slug;

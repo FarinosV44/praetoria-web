@@ -16,6 +16,11 @@
 # Slug anterior de un artículo (wpId 2749), aún enlazado desde fuera; 404 en Search Console (09/11/2026)
 /nuevo-decreto-2026-si-el-propietario-tiene-2-viviendas-o-menos-el-desahucio-ya-no-se-suspende-automaticamente/ /nuevo-decreto-2026-desahucio/                     301
 
+# Landings de envases: el servicio se presta desde European Commerce Compliance (30/11/2026)
+/representante-autorizado-envases-espana/                              https://asesoriafiscalecommerce.es/servicios/representante-autorizado-epr/ 301
+/packaging-epr-authorised-representative-spain/                        https://asesoriafiscalecommerce.es/en/epr-authorised-representative-spain/ 301
+/mandataire-rep-emballages-espagne/                                    https://asesoriafiscalecommerce.es/fr/mandataire-rep-espagne/ 301
+
 # Categorías de WordPress (incluye su paginación /page/N/ y feed)
 /category/arte-y-patrimonio/*                                          /arte-y-patrimonio/                                301
 /category/civil-y-patrimonio/*                                         /blog/categoria/civil-vivienda/                    301
