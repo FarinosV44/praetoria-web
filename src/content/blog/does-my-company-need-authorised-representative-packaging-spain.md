@@ -42,8 +42,8 @@ Keep the legal obligation apart from your marketplace's demands. Amazon asking f
 Do not wait for a suspension either. In December 2025 the Commission proposed suspending the EU representative requirement until 2035, under [procedure 2025/0395(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)). Parliament voted its position on 20 October 2026, but as of 28 November 2026 nothing has been adopted. The Spanish requirement in Royal Decree 1055/2022 does not depend on that proposal.
 
 <div class="aviso-cta">
-<p><strong>Not sure whether this applies to you?</strong> Nine questions, and we tell you who holds the obligation in your chain and what the next step is.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/packaging-epr-authorised-representative-spain/#embudo">Review my case</a></p>
+<p><strong>Not sure whether this applies to you?</strong> Through European Commerce Compliance, our e-commerce line, we act as your authorised representative for packaging in Spain. Tell us how you sell and we will send you a quote.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/en/epr-authorised-representative-spain/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases#quote">Get a quote</a></p>
 </div>
 
 ## Frequently asked questions

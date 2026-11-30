@@ -39,8 +39,8 @@ Lo que conviene hacer, en este orden:
 No presentar la declaración a tiempo es una infracción administrativa conforme a la [Ley 7/2022 de residuos](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809). Llegar antes que el requerimiento no borra el incumplimiento, pero cambia mucho la conversación.
 
 <div class="aviso-cta">
-<p><strong>¿Os toca la declaración o tenéis un año pendiente?</strong> Contadnos en qué punto estáis y os decimos qué hay que presentar.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/representante-autorizado-envases-espana/?situacion=registrado#embudo">Revisar mi caso</a></p>
+<p><strong>¿Os toca la declaración o tenéis un año pendiente?</strong> La preparamos desde European Commerce Compliance, nuestra línea de comercio electrónico. Ahí tenéis los honorarios orientativos y cómo trabajamos.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/servicios/epr-registro-envases/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases">Ver el servicio</a></p>
 </div>
 
 ## Preguntas frecuentes

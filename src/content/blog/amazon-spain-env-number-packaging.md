@@ -42,8 +42,8 @@ Registration is not instant: obtaining a NIF, legalising a mandate and joining a
 Watch out for a common mistake: assuming that because Amazon runs the warehouse, Amazon reports your packaging. It is your product and your packaging. The platform only steps in when a producer from abroad has not appointed a representative, and that usually brings fees and blocks you are better off avoiding.
 
 <div class="aviso-cta">
-<p><strong>Has Amazon given you a deadline?</strong> Tell us how you sell and we will tell you what is missing to get your ENV number.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/packaging-epr-authorised-representative-spain/?situacion=empiezo#embudo">Review my case</a></p>
+<p><strong>Has Amazon given you a deadline?</strong> Through European Commerce Compliance, our e-commerce line, we act as your authorised representative and handle the ENV number. Tell us how you sell and we will send you a quote.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/en/epr-authorised-representative-spain/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases#quote">Get a quote</a></p>
 </div>
 
 ## Frequently asked questions

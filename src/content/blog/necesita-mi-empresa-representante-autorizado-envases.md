@@ -44,8 +44,8 @@ Conviene separar la obligación legal de lo que te pide tu marketplace. Que Amaz
 Tampoco conviene esperar a que se suspenda. La Comisión propuso en diciembre de 2025 suspender hasta 2035 la obligación de representante del reglamento europeo, en el [procedimiento 2025/0395(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)). El Parlamento votó su posición el 20 de octubre de 2026, pero a 28 de noviembre de 2026 no hay texto aprobado. Y la obligación del Real Decreto 1055/2022 es española y no depende de esa propuesta.
 
 <div class="aviso-cta">
-<p><strong>¿No tenéis claro si os toca?</strong> Nueve preguntas y os decimos quién tiene la obligación en vuestra cadena y cuál es el paso siguiente.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/representante-autorizado-envases-espana/#embudo">Revisar mi caso</a></p>
+<p><strong>¿No tenéis claro si os toca?</strong> El evaluador de envases de European Commerce Compliance, nuestra línea de comercio electrónico, os dice en unos minutos qué registros necesitáis. Si hace falta representante autorizado, lo asumimos nosotros.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscalecommerce.es/herramientas/evaluador-epr-envases/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=envases">Ver si nos toca</a></p>
 </div>
 
 ## Preguntas frecuentes
