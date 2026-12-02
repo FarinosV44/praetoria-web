@@ -139,10 +139,17 @@ export function PostPage({ post }: { post: Post }) {
           ) : area && (
             <aside className="aside-box">
               <p className="aside-box__title">¿Necesitas ayuda con un asunto así?</p>
-              <p>
-                Este artículo pertenece al área de <Link href={`/${area.slug}/`}>{area.name.toLowerCase()}</Link>, donde
-                explicamos cómo podemos ayudarte.
-              </p>
+              {area.ancla ? (
+                <p>
+                  Te puede ayudar nuestro equipo de <Link href={`/${area.slug}/`}>{area.ancla}</Link>: revisamos tu caso y
+                  te explicamos las opciones antes de dar ningún paso.
+                </p>
+              ) : (
+                <p>
+                  Este artículo pertenece al área de <Link href={`/${area.slug}/`}>{area.name.toLowerCase()}</Link>, donde
+                  explicamos cómo podemos ayudarte.
+                </p>
+              )}
               <Link className="btn btn--ghost" href={`/${area.slug}/`}>
                 Ver el área
               </Link>
