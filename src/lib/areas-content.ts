@@ -122,7 +122,7 @@ export const areaContent: AreaContent[] = [
     title: 'Abogado mercantil en Valencia: sociedades y contratos',
     description:
       'Asesoría en derecho mercantil: contratos, sociedades, reclamaciones comerciales y conflictos entre empresas. Soluciones jurídicas claras para negocios y autónomos en Valencia.',
-    h1: 'Abogados de derecho mercantil en Valencia',
+    h1: 'Abogado mercantil en Valencia',
     lede: 'Las decisiones legales no pueden tomarse al margen de la estrategia del negocio. Resolvemos los problemas jurídicos dentro de su contexto empresarial.',
     intro: [
       'Sabemos lo que implica dirigir una empresa. Por eso no solo resolvemos problemas jurídicos: los entendemos dentro del contexto empresarial y proponemos soluciones que encajan con tus objetivos y con la realidad de tu actividad.',
@@ -246,10 +246,10 @@ export const areaContent: AreaContent[] = [
     ],
     id: 'civil',
     group: 'particulares',
-    title: 'Derecho civil en Valencia | Herencias, vivienda y reclamaciones',
+    title: 'Abogado de herencias y derecho civil en Valencia',
     description:
       'Asesoría en derecho civil: contratos, herencias, propiedad, reclamaciones y resolución de conflictos. Soluciones jurídicas claras para particulares y empresas en Valencia.',
-    h1: 'Abogados de derecho civil en Valencia',
+    h1: 'Abogados de herencias y derecho civil en Valencia',
     lede: 'Herencias, reclamaciones, contratos, propiedades y deudas: te ayudamos a afrontarlas con claridad, seguridad y estrategia.',
     intro: [
       'En el ámbito civil se resuelven muchas de las situaciones más comunes, y también más delicadas, de la vida: herencias, reclamaciones, contratos, problemas con propiedades, deudas y desacuerdos entre particulares o con la administración.',
@@ -304,7 +304,7 @@ export const areaContent: AreaContent[] = [
     ],
     id: 'familia',
     group: 'particulares',
-    title: 'Abogados de familia en Valencia | Divorcios, custodia y pensiones',
+    title: 'Abogado de divorcio y familia en Valencia',
     description:
       'Abogados de familia en Valencia: divorcio de mutuo acuerdo por 399 € en total, divorcios contenciosos, custodia, pensiones y modificación de medidas. Acuerdos duraderos y defensa firme en juicio.',
     h1: 'Abogados de familia y divorcio en Valencia',
