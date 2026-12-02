@@ -5,7 +5,7 @@ description: "Te han despedido en Valencia: cómo firmar la carta sin renunciar 
 date: 2026-03-27
 updated: 2026-04-22
 category: laboral
-tags: ["abogado laboralista valencia", "derecho laboral", "despido improcedente", "despido valencia", "finiquito", "reclamar despido"]
+tags: ["derecho laboral", "despido improcedente", "despido valencia", "finiquito", "reclamar despido"]
 wpId: 2784
 intencion: "Qué hacer en las primeras 48 horas tras un despido en Valencia"
 imagen: laboral-revision-contrato
@@ -86,7 +86,7 @@ Dependiendo del caso:
 - Finiquito correcto
 - Readmisión
 
-Puedes estimar cuánto te corresponde con nuestra [calculadora de indemnización por despido](/calculadora-indemnizacion-despido/).
+Puedes estimar cuánto te corresponde con nuestra [calculadora de indemnización por despido](/calculadora-indemnizacion-despido/). Si quieres que revisemos tu caso, nuestro [abogado laboralista en Valencia](/abogado-laboralista-valencia/) estudia la carta y las fechas antes de que venza el plazo.
 
 👉 Cada detalle importa.
 

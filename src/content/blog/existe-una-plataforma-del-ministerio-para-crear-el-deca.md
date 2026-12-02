@@ -1,6 +1,6 @@
 ---
 title: "¿Existe una plataforma del Ministerio para crear el DECA?"
-seoTitle: "DECA gratis del Ministerio: la app SIMPLE DeCA y sus límites"
+seoTitle: "¿Hay un DECA gratis del Ministerio? Dónde está y cómo darte de alta"
 description: "¿Hay un DECA gratis? Sí: la app SIMPLE DeCA del Ministerio. Dónde descargarla, cómo darte de alta sin certificado digital y cuándo se queda corta para una empresa."
 date: 2026-09-18
 updated: 2026-10-23
@@ -42,7 +42,7 @@ La herramienta gratuita es una opción que puede resultar adecuada para tu empre
 
 Por ejemplo, una agencia puede repetir cada semana las mismas rutas con distintos transportistas. Una empresa cargadora puede recibir documentos emitidos por sus proveedores. Un equipo de tráfico puede necesitar consultar el historial compartido y corregir un dato durante el servicio.
 
-En estos casos, el tiempo dedicado a introducir datos, buscar archivos y coordinar personas también forma parte del coste de gestión. Para comparar las opciones privadas, consulta nuestra guía sobre qué [plataforma DECA elegir](/plataforma-deca-cual-elegir-antes-del-5-de-octubre-de-2026/), la [comparativa de software DeCA con precios](/software-deca-comparativa-programas-y-precios/) y, si tus conductores trabajan desde el teléfono, la guía sobre la [app para hacer el DECA desde el móvil](/aplicacion-movil-para-generar-deca/).
+En estos casos, el tiempo dedicado a introducir datos, buscar archivos y coordinar personas también forma parte del coste de gestión. Si ya la usas y te preguntas si compensa cambiar, lee nuestra comparativa de [SIMPLE DeCA y su alternativa profesional](/alternativa-a-simple-deca-del-generador-gratuito-del-ministerio-a-la-gestion-del-transporte/). Para comparar las opciones privadas, consulta nuestra guía sobre qué [plataforma DECA elegir](/plataforma-deca-cual-elegir-antes-del-5-de-octubre-de-2026/), la [comparativa de software DeCA con precios](/software-deca-comparativa-programas-y-precios/) y, si tus conductores trabajan desde el teléfono, la guía sobre la [app para hacer el DECA desde el móvil](/aplicacion-movil-para-generar-deca/).
 
 ## Qué aporta DeCA Profesional a la gestión diaria
 

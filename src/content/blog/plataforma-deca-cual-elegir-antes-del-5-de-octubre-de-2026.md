@@ -6,7 +6,7 @@ date: 2026-09-09
 updated: 2026-10-25
 category: transporte
 deca: guia
-tags: ["documento de control digital", "generar DECA", "plataforma DECA gratis", "software DECA"]
+tags: ["documento de control digital", "generar DECA", "plataforma DECA gratis"]
 wpId: 2997
 intencion: "Elegir plataforma para el DeCA en 2026"
 imagen: logistica-comparar-ordenador
