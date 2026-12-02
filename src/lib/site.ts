@@ -111,12 +111,15 @@ export type AreaRef = {
   group: Group;
   /** Otros públicos desde los que también se enlaza (misma URL, sin duplicar contenido ni canonical) (#31). */
   tambien?: Group[];
+  /** Texto del enlace al área desde los artículos: la búsqueda local que trabaja la página. */
+  ancla?: string;
 };
 
 export const areas: AreaRef[] = [
   {
     id: 'transporte',
     slug: 'logistica-y-transporte-internacional',
+    ancla: 'abogados de transporte en Valencia',
     name: 'Transporte y logística',
     short: 'Órdenes de carga, CMR, portes impagados, DECA y reclamaciones a aseguradoras.',
     group: 'empresas',
@@ -124,6 +127,7 @@ export const areas: AreaRef[] = [
   {
     id: 'mercantil',
     slug: 'derecho-mercantil',
+    ancla: 'abogados mercantilistas en Valencia',
     name: 'Mercantil y sociedades',
     short: 'Constitución de sociedades, pactos de socios, conflictos societarios y contratos.',
     group: 'empresas',
@@ -131,6 +135,7 @@ export const areas: AreaRef[] = [
   {
     id: 'hacienda',
     slug: 'abogado-hacienda-y-seguridad-social-en-valencia',
+    ancla: 'abogados de Hacienda y Seguridad Social en Valencia',
     name: 'Hacienda y Seguridad Social',
     short: 'Requerimientos, liquidaciones, sanciones, apremios y embargos.',
     group: 'empresas',
@@ -139,6 +144,7 @@ export const areas: AreaRef[] = [
   {
     id: 'laboral',
     slug: 'abogado-laboralista-valencia',
+    ancla: 'abogados laboralistas en Valencia',
     name: 'Laboral',
     short: 'Despidos, salarios y finiquitos, incapacidad, altas médicas y accidentes laborales.',
     group: 'particulares',
@@ -146,6 +152,7 @@ export const areas: AreaRef[] = [
   {
     id: 'civil',
     slug: 'derecho-civil',
+    ancla: 'abogados de herencias y derecho civil en Valencia',
     name: 'Civil, herencias y vivienda',
     short: 'Reclamaciones de cantidad, contratos, herencias, alquileres y desahucios.',
     group: 'particulares',
@@ -153,6 +160,7 @@ export const areas: AreaRef[] = [
   {
     id: 'familia',
     slug: 'familia',
+    ancla: 'abogados de familia en Valencia',
     name: 'Familia y divorcio',
     short: 'Divorcios, custodia, pensiones y modificación de medidas.',
     group: 'particulares',
@@ -160,6 +168,7 @@ export const areas: AreaRef[] = [
   {
     id: 'penal',
     slug: 'abogado-penalista-valencia',
+    ancla: 'abogados penalistas en Valencia',
     name: 'Penal',
     short: 'Detenciones, citaciones y juicios rápidos, alcoholemias, lesiones, hurtos y estafas.',
     group: 'particulares',

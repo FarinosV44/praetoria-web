@@ -42,12 +42,19 @@ export type AreaContent = {
 export const areaContent: AreaContent[] = [
   {
     slug: 'logistica-y-transporte-internacional',
+    faqs: [
+      { q: "¿Qué hace un abogado de transporte?", a: "Defiende a transportistas, agencias, operadores logísticos y cargadores en los conflictos propios del sector: portes impagados, daños o pérdida de la mercancía, retrasos, reclamaciones a la aseguradora, contratos y órdenes de carga, subcontratación, sanciones de inspección y el DeCA. Revisa la documentación del viaje y elige la vía que corresponde, que no es la misma en un transporte nacional (Ley 15/2009) que en uno internacional (Convenio CMR)." },
+      { q: "Mi cliente no me paga los portes. ¿Puedo reclamar al cargador?", a: "Sí, en muchos casos. El transportista que ha hecho el viaje y no cobra de quien le contrató tiene acción directa contra el cargador principal y los intermediarios anteriores de la cadena (disposición adicional sexta de la Ley 15/2009). Antes de reclamar conviene reunir la orden de carga, el albarán o CMR firmado y las facturas." },
+      { q: "¿Qué plazo tengo para reclamar en transporte?", a: "En el transporte nacional, las acciones prescriben al año, o a los dos años si hay dolo o una infracción equivalente (artículo 79 de la Ley 15/2009). En el internacional por carretera, el Convenio CMR fija también un año, que pasa a tres en caso de dolo (artículo 32). El plazo corre rápido, así que no conviene esperar a negociar indefinidamente." },
+      { q: "La mercancía llegó dañada. ¿Qué tengo que hacer al recibirla?", a: "Anotar las reservas en el documento de entrega en ese momento si el daño se ve. Si no se ve a simple vista, hay que comunicarlo por escrito al transportista en los siete días hábiles siguientes a la entrega (en el CMR, siete días sin contar domingos ni festivos). Sin esas reservas se presume que la mercancía llegó bien y la reclamación se complica mucho." },
+      { q: "¿Quién responde si el camión circula sin DeCA o con datos erróneos?", a: "Depende de quién debía emitirlo y de qué falla. La obligación de documentar el envío recae en el cargador contractual, pero la inspección también puede sancionar al transportista y, en su caso, a la agencia que intermedia. Las infracciones por no llevar el documento o llevarlo mal se califican como graves. Revisamos el expediente y la cadena de contratación antes de recurrir." },
+    ],
     id: 'transporte',
     group: 'empresas',
     title: 'Abogados de transporte y logística en Valencia',
     description:
       'Abogados de transporte nacional e internacional en Valencia: impagos, daños en la mercancía, Convenio CMR, aseguradoras, DeCA y litigios en España y en el extranjero.',
-    h1: 'Abogados de transporte internacional y logística en Valencia',
+    h1: 'Abogado de transporte y logística en Valencia',
     lede: 'Impagos, daños, reservas en el CMR, aseguradoras, subcontratación y órdenes de carga: respuesta jurídica práctica, basada en cómo funciona de verdad el sector.',
     intro: [
       'Los problemas del transporte no esperan. Conocemos ese entorno de cerca: cómo funciona un operador, una agencia, una ruta de exportación, una reclamación ante un cargador o un siniestro ante el seguro. Por eso intervenimos en los puntos críticos: contratos, reclamaciones, conflictos entre partes y prevención de riesgos.',
@@ -304,10 +311,10 @@ export const areaContent: AreaContent[] = [
     ],
     id: 'familia',
     group: 'particulares',
-    title: 'Abogado de divorcio y familia en Valencia',
+    title: 'Abogado de familia en Valencia: custodia y pensiones',
     description:
       'Abogados de familia en Valencia: divorcio de mutuo acuerdo por 399 € en total, divorcios contenciosos, custodia, pensiones y modificación de medidas. Acuerdos duraderos y defensa firme en juicio.',
-    h1: 'Abogados de familia y divorcio en Valencia',
+    h1: 'Abogados de familia en Valencia',
     lede: 'Detrás de cada caso hay vínculos personales y decisiones que marcan años. Combinamos rigor técnico con un trato cercano y discreto.',
     intro: [
       'Abordamos cada asunto de familia con sensibilidad, discreción y una visión práctica orientada a soluciones estables.',
