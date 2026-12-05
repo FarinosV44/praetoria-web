@@ -70,6 +70,8 @@ Nuestro enfoque es práctico y estratégico:
 
 No prometemos milagros: **diseñamos la mejor vía legal posible para tu caso concreto**.
 
+Si lo tuyo es un inquilino que ha dejado de pagar, en la página de [desahucio por impago en Valencia](/abogado-desahucio-impago-valencia/) explicamos qué revisamos, qué documentos reunir y cómo se reclaman también las rentas pendientes.
+
 ## Valencia: actuar a tiempo marca la diferencia
 
 Con los juzgados cada vez más saturados y la normativa en constante cambio, **actuar pronto y bien asesorado** es la única forma de evitar pérdidas mayores.

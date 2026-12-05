@@ -274,7 +274,7 @@ export const areaContent: AreaContent[] = [
         icono: 'documento',
         texto: 'Aceptar o renunciar, repartir entre herederos, testamentos y conflictos familiares por la herencia.',
         enlaces: [
-          { label: 'Herencias', href: '#civil-herencias' },
+          { label: 'Abogados de herencias en Valencia', href: '/abogado-herencias-valencia/' },
           { label: 'Qué hacer con una herencia', href: '/herencia-que-hacer/' },
         ],
       },
@@ -282,7 +282,10 @@ export const areaContent: AreaContent[] = [
         titulo: 'Mi vivienda o un alquiler',
         icono: 'vivienda',
         texto: 'Contratos de alquiler, impagos, desahucios, ocupación y compraventa de vivienda.',
-        enlaces: [{ label: 'Vivienda y alquileres', href: '#civil-vivienda' }],
+        enlaces: [
+          { label: 'Mi inquilino no me paga', href: '/abogado-desahucio-impago-valencia/' },
+          { label: 'Vivienda y alquileres', href: '#civil-vivienda' },
+        ],
       },
       {
         titulo: 'Un contrato o una reclamación',
@@ -328,25 +331,31 @@ export const areaContent: AreaContent[] = [
     whatsappText: mensajes.familia,
     recorridos: [
       {
-        titulo: 'Divorcio de mutuo acuerdo',
+        titulo: 'Quiero divorciarme de mutuo acuerdo',
         icono: 'familia',
-        texto: 'Si estáis de acuerdo en todo, comprueba en dos minutos si tu caso entra en el precio cerrado.',
-        enlaces: [{ label: 'Comprobar mi caso', href: '/abogado-divorcio-horta-nord-valencia/#comprobar' }],
+        texto: 'Sin hijos menores ni bienes que repartir: 399 € en total, con abogado, procurador e IVA. Comprueba en dos minutos si tu caso entra.',
+        enlaces: [
+          { label: 'Comprobar mi caso', href: '/abogado-divorcio-horta-nord-valencia/#comprobar' },
+          { label: 'Qué incluye el precio', href: '/abogado-divorcio-horta-nord-valencia/' },
+        ],
       },
       {
-        titulo: 'Divorcio sin acuerdo, hijos o bienes',
+        titulo: 'Tenemos hijos o una vivienda y no llegamos a un acuerdo',
         icono: 'analisis',
-        texto: 'Custodia, pensiones, vivienda o reparto de bienes: necesita un estudio personalizado antes de decidir.',
+        texto: 'Custodia, pensiones, uso de la vivienda o reparto de bienes: necesita un estudio personalizado antes de decidir.',
         enlaces: [
           { label: 'Pedir una valoración', href: '/contacto/?servicio=familia-divorcio' },
           { label: 'Custodia y pensiones', href: '#familia-custodia' },
         ],
       },
       {
-        titulo: 'Cambiar medidas o hacer cumplir una sentencia',
+        titulo: 'Mi expareja no paga la pensión o no cumple las visitas',
         icono: 'documento',
-        texto: 'Modificación de medidas por un cambio de circunstancias, impagos de pensión o incumplimientos.',
-        enlaces: [{ label: 'Consultar mi caso', href: '/contacto/?servicio=familia-modificacion-medidas' }],
+        texto: 'Se puede pedir al juzgado que ejecute la sentencia o el convenio. Si han cambiado las circunstancias, también modificar las medidas.',
+        enlaces: [
+          { label: 'Consultar mi caso', href: '/contacto/?servicio=familia-modificacion-medidas' },
+          { label: 'Gastos ordinarios y extraordinarios', href: '/gastos-ordinarios-y-extraordinarios-hijos-divorcio/' },
+        ],
       },
     ],
   },
