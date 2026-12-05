@@ -10,6 +10,8 @@ test('calculadora de despido: improcedente con contrato anterior a 2012, objetiv
   await expect(page.locator('.calc__importe')).toHaveText('54.184,93 €');
   await expect(page.locator('.calc__tramos li')).toHaveCount(2);
   await expect(page.locator('.calc__resultado a[href="/contacto/?servicio=laboral-despidos"]')).toHaveCount(1);
+  // Tras el resultado, llamada directa al área laboral (se mide como phone_click con destino laboral)
+  await expect(page.locator('.calc__resultado [data-canal="laboral"] a[href^="tel:"]')).toHaveCount(1);
 
   await page.getByLabel('Objetivo (20 días por año)').check();
   await page.getByRole('button', { name: 'Calcular indemnización' }).click();

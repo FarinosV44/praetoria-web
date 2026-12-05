@@ -5,7 +5,7 @@
 import Link from 'next/link';
 import { useId, useState, type FormEvent } from 'react';
 import { calcularIndemnizacion, type ResultadoIndemnizacion, type TipoDespido } from '@/lib/indemnizacion';
-import { mensajes, whatsapp } from '@/lib/site';
+import { canalDe, mensajes, whatsapp } from '@/lib/site';
 
 const euros = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' });
 const num = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 2 });
@@ -103,12 +103,19 @@ export function CalculadoraDespido() {
               Es una estimación. El convenio, los complementos variables o un salario mal calculado en la carta pueden cambiar
               la cifra, y el plazo para impugnar el despido es de solo 20 días hábiles.
             </p>
-            <div className="actions">
+            <p className="calc__siguiente">
+              ¿Quieres saber si esta es la cifra que te corresponde? El área laboral revisa contigo la carta, las fechas y la
+              indemnización antes de que venza el plazo.
+            </p>
+            <div className="actions" data-canal="laboral">
               <Link className="btn btn--red" href="/contacto/?servicio=laboral-despidos">
                 Revisar mi despido con el área laboral
               </Link>
               <a className="btn" href={whatsapp(mensajes.laboral, 'laboral')}>
                 WhatsApp del área laboral
+              </a>
+              <a className="btn btn--ghost" href={`tel:${canalDe('laboral').phoneIntl}`}>
+                Llamar al área laboral
               </a>
             </div>
           </>
