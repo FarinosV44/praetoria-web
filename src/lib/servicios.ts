@@ -447,7 +447,7 @@ export const servicios: Servicio[] = [
   { id: 'civil-segunda-oportunidad', area: 'civil', nombre: 'Ley de la segunda oportunidad', resumen: 'Estudio de viabilidad y tramitación de la exoneración de deudas para particulares y autónomos.', articulos: ['ley-segunda-oportunidad-valencia'], cta: 'Consultar si puedo cancelar mis deudas', preguntaMinima: { label: '¿Eres particular o autónomo?', opciones: ['Particular', 'Autónomo', 'Lo fui (cerré la actividad)'] } },
   { id: 'civil-responsabilidad', area: 'civil', nombre: 'Responsabilidad civil', preguntaMinima: { label: '¿Con quién es el problema?', opciones: ['Una empresa o un banco', 'Un particular', 'Un profesional o autónomo'] } },
   { id: 'civil-contratos', area: 'civil', nombre: 'Contratos civiles y privados', preguntaMinima: { label: '¿Con quién es el problema?', opciones: ['Una empresa o un banco', 'Un particular', 'Un profesional o autónomo'] } },
-  // Herencias y desahucio por impago: páginas comerciales propias (captación de particulares, dic. 2026). Revisión jurídica pendiente.
+  // Herencias y desahucio por impago: páginas comerciales propias (captación de particulares, dic. 2026). Revisadas por el letrado el 05/12/2026.
   {
     id: 'civil-herencias',
     area: 'civil',
@@ -456,7 +456,7 @@ export const servicios: Servicio[] = [
     articulos: ['herencia-que-hacer'],
     cta: 'Consultar mi herencia',
     pagina: '/abogado-herencias-valencia/',
-    revision: 'pendiente',
+    revision: 'revisado',
     preguntaMinima: { label: '¿Hay testamento?', opciones: ['Sí', 'No', 'No lo sé'] },
     seo: {
       title: 'Abogados de herencias en Valencia',
@@ -511,7 +511,7 @@ export const servicios: Servicio[] = [
     resumen: 'Para propietarios: requerimiento de pago, demanda de desahucio y reclamación de las rentas pendientes.',
     cta: 'Consultar un impago de alquiler',
     pagina: '/abogado-desahucio-impago-valencia/',
-    revision: 'pendiente',
+    revision: 'revisado',
     articulos: ['ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio'],
     preguntaMinima: { label: '¿Cuántos meses debe?', opciones: ['Uno', 'Dos o tres', 'Más de tres', 'Ya no vive allí'] },
     seo: {
