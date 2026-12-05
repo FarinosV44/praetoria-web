@@ -16,6 +16,8 @@ export type Servicio = {
   resumen?: string;
   /** Qué le pasa a quien lo necesita, en sus palabras */
   problema?: string;
+  /** Situaciones reales con las que llega el cliente, en sus palabras (página propia, debajo de la cabecera) */
+  situaciones?: string[];
   /** A quién se dirige */
   destinatario?: string;
   /** Qué revisa y hace el despacho */
@@ -76,6 +78,10 @@ const BOE_RGC = 'https://www.boe.es/eli/es/rd/2003/11/21/1428/con';
 const BOE_LOTT = 'https://www.boe.es/eli/es/l/1987/07/30/16/con';
 const BOE_LO1_2025 = 'https://www.boe.es/eli/es/lo/2025/01/02/1/con';
 const BOE_HABEAS = 'https://www.boe.es/eli/es/lo/1984/05/24/6/con';
+const BOE_CC = 'https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763';
+const BOE_LEC = 'https://www.boe.es/buscar/act.php?id=BOE-A-2000-323';
+const BOE_LAU = 'https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003';
+const BOE_RISD = 'https://www.boe.es/buscar/act.php?id=BOE-A-1991-27728';
 const MEDICOS: Documento = { label: 'Informes médicos: solo cuando te los pidamos, y por un canal seguro', sensible: true };
 
 export const servicios: Servicio[] = [
@@ -447,8 +453,117 @@ export const servicios: Servicio[] = [
   { id: 'civil-segunda-oportunidad', area: 'civil', nombre: 'Ley de la segunda oportunidad', resumen: 'Estudio de viabilidad y tramitación de la exoneración de deudas para particulares y autónomos.', articulos: ['ley-segunda-oportunidad-valencia'], cta: 'Consultar si puedo cancelar mis deudas', preguntaMinima: { label: '¿Eres particular o autónomo?', opciones: ['Particular', 'Autónomo', 'Lo fui (cerré la actividad)'] } },
   { id: 'civil-responsabilidad', area: 'civil', nombre: 'Responsabilidad civil', preguntaMinima: { label: '¿Con quién es el problema?', opciones: ['Una empresa o un banco', 'Un particular', 'Un profesional o autónomo'] } },
   { id: 'civil-contratos', area: 'civil', nombre: 'Contratos civiles y privados', preguntaMinima: { label: '¿Con quién es el problema?', opciones: ['Una empresa o un banco', 'Un particular', 'Un profesional o autónomo'] } },
-  { id: 'civil-herencias', area: 'civil', nombre: 'Herencias, testamentos y sucesiones', articulos: ['herencia-que-hacer'], cta: 'Consultar una herencia', preguntaMinima: { label: '¿Hay testamento?', opciones: ['Sí', 'No', 'No lo sé'] } },
-  { id: 'civil-vivienda', area: 'civil', nombre: 'Vivienda, alquileres, desahucios y conflictos vecinales', preguntaMinima: { label: '¿Cuál es tu posición?', opciones: ['Propietario o arrendador', 'Inquilino', 'Comprador o vendedor', 'Vecino o comunidad de propietarios'] }, articulos: ['demanda-contrato-alquiler-que-hacer', 'ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio', 'registro-alquiler-turistico-2026', 'apartamentos-turisticos-iva-licencias-obligaciones'], cta: 'Consultar un problema de vivienda' },
+  // Herencias y desahucio por impago: páginas comerciales propias (captación de particulares, dic. 2026). Revisadas por el letrado el 05/12/2026.
+  {
+    id: 'civil-herencias',
+    area: 'civil',
+    nombre: 'Herencias, testamentos y sucesiones',
+    resumen: 'Aceptación y reparto de herencias, declaración de herederos, conflictos entre herederos e impuestos.',
+    articulos: ['herencia-que-hacer'],
+    cta: 'Consultar mi herencia',
+    pagina: '/abogado-herencias-valencia/',
+    revision: 'revisado',
+    preguntaMinima: { label: '¿Hay testamento?', opciones: ['Sí', 'No', 'No lo sé'] },
+    seo: {
+      title: 'Abogados de herencias en Valencia',
+      h1: 'Abogados de herencias en Valencia',
+      description: 'Ha fallecido un familiar y hay que aceptar, repartir o pagar impuestos. Te ayudamos con el testamento o sin él, la vivienda, las deudas y los herederos que no firman.',
+    },
+    problema: 'Ha fallecido un familiar y toca decidir qué hacer con la herencia: si aceptarla, cómo repartir la vivienda y el resto de bienes y qué impuestos pagar. A veces, además, algún heredero no colabora.',
+    situaciones: [
+      'Ha fallecido un familiar y no sé por dónde empezar.',
+      'Hay una vivienda que repartir entre varios hermanos.',
+      'Un hermano se niega a firmar el reparto.',
+      'No sabemos si hay testamento.',
+      'Tememos que la herencia tenga deudas.',
+    ],
+    destinatario: 'Herederos y familiares de una persona fallecida con bienes en Valencia y su provincia.',
+    revisamos: [
+      'Si hay testamento y qué dice; si no lo hay, quiénes son los herederos y cómo se hace la declaración de herederos ante notario.',
+      'Qué bienes y qué deudas hay, y si conviene aceptar, aceptar a beneficio de inventario o renunciar.',
+      'Cómo repartir: de común acuerdo, con un contador-partidor o, si un heredero bloquea el reparto, por la vía judicial.',
+      'Los plazos de impuestos: Sucesiones (seis meses desde el fallecimiento, prorrogables otros seis si se pide a tiempo) y plusvalía municipal si hay vivienda.',
+    ],
+    proceso: [
+      'Revisamos la documentación que tengas y te explicamos la situación de la herencia.',
+      'Te decimos qué opciones hay, el trabajo necesario y los honorarios antes de empezar.',
+      'Preparamos la aceptación y el reparto, o negociamos con el resto de herederos.',
+      'Si no hay acuerdo, pedimos la división judicial de la herencia.',
+    ],
+    documentacion: [
+      'Certificado de defunción',
+      'Certificado de últimas voluntades y copia del testamento, si lo hay',
+      'Escrituras o nota simple de la vivienda y último recibo del IBI',
+      'Saldos de cuentas a la fecha del fallecimiento',
+      'Préstamos, hipotecas u otras deudas que conozcas',
+    ],
+    faqs: [
+      { q: '¿Qué puedo hacer si mi hermano no quiere repartir la herencia?', a: 'Nadie está obligado a seguir en una herencia sin repartir (artículo 1051 del Código Civil). Primero se intenta el acuerdo. Si no llega, los herederos que representen al menos la mitad de la herencia pueden pedir al notario que nombre un contador-partidor (artículo 1057), y cualquiera puede pedir al juzgado la división judicial de la herencia (artículos 782 y siguientes de la Ley de Enjuiciamiento Civil). Que un hermano no firme retrasa el reparto, pero no lo impide.' },
+      { q: '¿Qué pasa si mi padre falleció sin testamento?', a: 'Hay que hacer una declaración de herederos, que se tramita ante notario. Heredan primero los hijos; si no los hay, los padres; después el cónyuge, y luego los hermanos y sobrinos. Si hay viudo o viuda y también hijos, el cónyuge tiene el usufructo de un tercio de la herencia (artículo 834 del Código Civil). Con la declaración ya se puede aceptar y repartir.' },
+      { q: '¿Qué documentos necesito si hay una vivienda?', a: 'La escritura o una nota simple del Registro de la Propiedad, el último recibo del IBI y, si queda hipoteca, un certificado de la deuda pendiente. Con eso se calcula el valor para el Impuesto de Sucesiones y la plusvalía municipal, y después se inscribe la vivienda a nombre de los herederos.' },
+      { q: '¿Y si la herencia tiene deudas?', a: 'Se puede aceptar a beneficio de inventario, de modo que las deudas se pagan solo con los bienes de la herencia (artículo 1010 del Código Civil), o renunciar ante notario (artículo 1008). Ojo: disponer de bienes de la herencia, como vender el coche o vaciar la cuenta, puede entenderse como aceptación. Consulta antes de mover nada.' },
+      { q: '¿Cuánto tiempo hay para pagar el Impuesto de Sucesiones?', a: 'Seis meses desde el fallecimiento. Se puede pedir una prórroga de otros seis meses si se solicita dentro de los cinco primeros (artículos 67 y 68 del Reglamento del Impuesto sobre Sucesiones). En la Comunitat Valenciana hay bonificaciones importantes para hijos, cónyuge y padres, así que conviene calcularlo antes de aceptar.' },
+    ],
+    fuentes: [
+      { label: 'Código Civil, arts. 834, 912 y ss., 999, 1008, 1010, 1051 y 1057', href: BOE_CC },
+      { label: 'Ley de Enjuiciamiento Civil, arts. 782 y ss. (división judicial de la herencia)', href: BOE_LEC },
+      { label: 'Reglamento del Impuesto sobre Sucesiones y Donaciones, arts. 67 y 68 (plazos)', href: BOE_RISD },
+    ],
+  },
+  {
+    id: 'civil-desahucio-impago',
+    area: 'civil',
+    nombre: 'Desahucio por impago de alquiler',
+    resumen: 'Para propietarios: requerimiento de pago, demanda de desahucio y reclamación de las rentas pendientes.',
+    cta: 'Consultar un impago de alquiler',
+    pagina: '/abogado-desahucio-impago-valencia/',
+    revision: 'revisado',
+    articulos: ['ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio'],
+    preguntaMinima: { label: '¿Cuántos meses debe?', opciones: ['Uno', 'Dos o tres', 'Más de tres', 'Ya no vive allí'] },
+    seo: {
+      title: 'Abogado de desahucio por impago en Valencia',
+      h1: 'Abogado de desahucio por impago en Valencia',
+      description: 'Tu inquilino no paga el alquiler. Revisamos el contrato y la deuda, enviamos el requerimiento y demandamos el desahucio y las rentas pendientes.',
+    },
+    problema: 'Tu inquilino ha dejado de pagar el alquiler. Quieres recuperar la vivienda o el local y cobrar lo que debe, sin cometer un error que retrase el procedimiento meses.',
+    situaciones: [
+      'Mi inquilino no me paga y no contesta.',
+      'Ya debe varios meses y la deuda sigue creciendo.',
+      'Quiero recuperar la vivienda y cobrar lo que debe.',
+      'Se ha ido y ha dejado rentas y suministros sin pagar.',
+    ],
+    destinatario: 'Propietarios particulares y pequeños arrendadores de viviendas y locales en Valencia y su provincia.',
+    revisamos: [
+      'El contrato, las rentas impagadas y qué más se puede reclamar: suministros, tasas o gastos que el contrato pone a cargo del inquilino.',
+      'Si conviene enviar antes un requerimiento de pago fehaciente: si se envía al menos treinta días antes de la demanda, el inquilino ya no puede pagar a última hora para evitar el desahucio (artículo 22.4 de la Ley de Enjuiciamiento Civil).',
+      'Si se aplican los requisitos añadidos para grandes tenedores o inquilinos en situación de vulnerabilidad, y si hace falta un intento previo de acuerdo.',
+      'La fianza y las garantías: avales, seguros de impago o depósitos que pueden cubrir parte de la deuda.',
+    ],
+    proceso: [
+      'Revisamos el contrato, la deuda y las comunicaciones con el inquilino.',
+      'Te explicamos las opciones, los plazos y los honorarios por fases.',
+      'Enviamos el requerimiento de pago y, si no paga, presentamos la demanda de desahucio con la reclamación de rentas.',
+      'Seguimos el procedimiento hasta la recuperación de la vivienda y la ejecución de la deuda.',
+    ],
+    documentacion: [
+      'Contrato de alquiler y anexos',
+      'Relación de mensualidades impagadas y extractos que lo acrediten',
+      'Burofax, mensajes o correos con el inquilino',
+      'Justificante del depósito de la fianza',
+      'Seguro de impago o aval, si lo hay',
+    ],
+    faqs: [
+      { q: 'Mi inquilino no me paga, ¿qué hago?', a: 'No cambies la cerradura ni cortes los suministros: puede volverse en tu contra. Envía un requerimiento de pago fehaciente, por burofax, y guarda el justificante. Si no paga, el siguiente paso es la demanda de desahucio por falta de pago. Cuanto antes se actúe, menos deuda se acumula.' },
+      { q: '¿Puedo reclamar también las rentas pendientes?', a: 'Sí. En la misma demanda de desahucio se reclaman las rentas debidas (artículo 437.4 de la Ley de Enjuiciamiento Civil), y la sentencia puede condenar también a pagar las que venzan durante el procedimiento (artículo 220.2). Si hay fianza, se aplica a la deuda al final.' },
+      { q: '¿Qué necesito para que un abogado revise el caso?', a: 'El contrato, una lista de los meses que no ha pagado y las comunicaciones que hayas tenido con el inquilino. Con eso ya se puede valorar el caso y decirte qué pasos dar. Si te falta algo, consulta igualmente.' },
+      { q: '¿Cuánto cuesta un desahucio por impago?', a: 'Depende de si el inquilino se opone, de si hay que llegar al lanzamiento y de si se aplican los requisitos de vulnerabilidad. En el desahucio intervienen abogado y procurador. Te damos un presupuesto por fases antes de empezar.' },
+    ],
+    fuentes: [
+      { label: 'Ley de Enjuiciamiento Civil, arts. 22.4, 220.2, 437.4, 439 y 440 (desahucio por falta de pago)', href: BOE_LEC },
+      { label: 'Ley de Arrendamientos Urbanos, art. 27 (resolución por impago)', href: BOE_LAU },
+    ],
+  },
+  { id: 'civil-vivienda', area: 'civil', nombre: 'Vivienda, alquileres, desahucios y conflictos vecinales', preguntaMinima: { label: '¿Cuál es tu posición?', opciones: ['Propietario o arrendador', 'Inquilino', 'Comprador o vendedor', 'Vecino o comunidad de propietarios'] }, articulos: ['demanda-contrato-alquiler-que-hacer', 'ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio', 'registro-alquiler-turistico-2026', 'apartamentos-turisticos-iva-licencias-obligaciones'], cta: 'Consultar un problema de vivienda', relacionados: ['civil-desahucio-impago'] },
   { id: 'civil-casacion', area: 'civil', nombre: 'Recursos ante el Tribunal Supremo', articulos: ['como-abordar-un-recurso-de-casacion-civil-y-no-fracasar-en-el-intento'] },
 
   // Familia y divorcio ---------------------------------------------------------------------------

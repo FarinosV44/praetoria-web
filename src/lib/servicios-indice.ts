@@ -239,12 +239,28 @@ export const indiceServicios: ServicioIndice[] = [
     "id": "civil-herencias",
     "area": "civil",
     "nombre": "Herencias, testamentos y sucesiones",
+    "pagina": "/abogado-herencias-valencia/",
     "preguntaMinima": {
       "label": "¿Hay testamento?",
       "opciones": [
         "Sí",
         "No",
         "No lo sé"
+      ]
+    }
+  },
+  {
+    "id": "civil-desahucio-impago",
+    "area": "civil",
+    "nombre": "Desahucio por impago de alquiler",
+    "pagina": "/abogado-desahucio-impago-valencia/",
+    "preguntaMinima": {
+      "label": "¿Cuántos meses debe?",
+      "opciones": [
+        "Uno",
+        "Dos o tres",
+        "Más de tres",
+        "Ya no vive allí"
       ]
     }
   },

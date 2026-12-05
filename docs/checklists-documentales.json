@@ -361,6 +361,80 @@
    ]
   },
   {
+   "id": "civil-herencias",
+   "area": "civil",
+   "nombre": "Herencias, testamentos y sucesiones",
+   "documentos": [
+    {
+     "id": "civil-herencias-1",
+     "label": "Certificado de defunción",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-herencias-2",
+     "label": "Certificado de últimas voluntades y copia del testamento, si lo hay",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-herencias-3",
+     "label": "Escrituras o nota simple de la vivienda y último recibo del IBI",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-herencias-4",
+     "label": "Saldos de cuentas a la fecha del fallecimiento",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-herencias-5",
+     "label": "Préstamos, hipotecas u otras deudas que conozcas",
+     "sensible": false,
+     "obligatorio": false
+    }
+   ]
+  },
+  {
+   "id": "civil-desahucio-impago",
+   "area": "civil",
+   "nombre": "Desahucio por impago de alquiler",
+   "documentos": [
+    {
+     "id": "civil-desahucio-impago-1",
+     "label": "Contrato de alquiler y anexos",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-desahucio-impago-2",
+     "label": "Relación de mensualidades impagadas y extractos que lo acrediten",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-desahucio-impago-3",
+     "label": "Burofax, mensajes o correos con el inquilino",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-desahucio-impago-4",
+     "label": "Justificante del depósito de la fianza",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "civil-desahucio-impago-5",
+     "label": "Seguro de impago o aval, si lo hay",
+     "sensible": false,
+     "obligatorio": false
+    }
+   ]
+  },
+  {
    "id": "penal-detenido",
    "area": "penal",
    "nombre": "Asistencia al detenido",

@@ -87,6 +87,24 @@ export function ServicePage({ servicio: s }: { servicio: Servicio }) {
         </div>
       </section>
 
+      {s.situaciones && (
+        <section className="section section--tight">
+          <div className="wrap service-page__situaciones">
+            <h2 className="h-icono">
+              <LineIcon name="analisis" /> Situaciones en las que te ayudamos
+            </h2>
+            <ul className="checks">
+              {s.situaciones.map((x) => (
+                <li key={x}>{x}</li>
+              ))}
+            </ul>
+            <p>
+              <Link href={consulta}>{cta}</Link>: cuéntanos cuál es tu caso y te decimos qué se puede hacer.
+            </p>
+          </div>
+        </section>
+      )}
+
       {s.urgencia && (
         <section className="section section--tight">
           <div className="wrap">

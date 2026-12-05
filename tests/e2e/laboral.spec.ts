@@ -79,7 +79,11 @@ test('los artículos laborales enlazan con su servicio', async ({ page }) => {
 test('familia: recorridos separan mutuo acuerdo y estudio personalizado', async ({ page }) => {
   await page.goto('/familia/');
   await expect(page.locator('.journey')).toHaveCount(3);
-  await expect(page.locator('.journey').nth(0).getByRole('link')).toHaveAttribute('href', '/abogado-divorcio-horta-nord-valencia/#comprobar');
+  const mutuo = page.locator('.journey').nth(0).getByRole('link');
+  await expect(mutuo).toHaveCount(2);
+  await expect(mutuo.nth(0)).toHaveAttribute('href', '/abogado-divorcio-horta-nord-valencia/#comprobar');
+  // Segundo enlace: qué incluye el precio cerrado de 399 €
+  await expect(mutuo.nth(1)).toHaveAttribute('href', '/abogado-divorcio-horta-nord-valencia/');
   await expect(page.locator('.journey').nth(1)).toContainText('estudio personalizado');
 });
 

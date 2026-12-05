@@ -6,7 +6,7 @@ Un servicio es algo concreto que el despacho hace, con un siguiente paso. Las p�
 
 **Texto ampliado** (qué revisamos, proceso, documentación, preguntas y normas citadas): lo redacta la web a partir de lo ya publicado y de fuentes oficiales, y queda *pendiente de revisión* hasta que el despacho lo valide (`revision: 'revisado'`).
 
-Total: 56 servicios.
+Total: 57 servicios.
 
 ## Transporte y logística (10)
 
@@ -56,7 +56,7 @@ Total: 56 servicios.
 | Acoso y vulneración de derechos | `laboral-acoso` | — | [Consultar sobre esto](/contacto/?servicio=laboral-acoso) | revisado |
 | Modificaciones de condiciones y conflictos laborales | `laboral-condiciones` | [Baja laboral de larga duración: cómo dejar tu empresa con indemnización y derecho a paro](/baja-laboral-de-larga-duracion-como-dejar-tu-empresa-con-indemnizacion-y-derecho-a-paro/) | [Consultar sobre esto](/contacto/?servicio=laboral-condiciones) | revisado |
 
-## Civil, herencias y vivienda (7)
+## Civil, herencias y vivienda (8)
 
 | Servicio | id | Artículos relacionados | Siguiente paso | Texto ampliado |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,8 @@ Total: 56 servicios.
 | Ley de la segunda oportunidad | `civil-segunda-oportunidad` | [Ley de la segunda oportunidad en Valencia: quién puede cancelar sus deudas y cómo hacerlo](/ley-segunda-oportunidad-valencia/) | [Consultar si puedo cancelar mis deudas](/contacto/?servicio=civil-segunda-oportunidad) | — |
 | Responsabilidad civil | `civil-responsabilidad` | — | [Consultar sobre esto](/contacto/?servicio=civil-responsabilidad) | — |
 | Contratos civiles y privados | `civil-contratos` | — | [Consultar sobre esto](/contacto/?servicio=civil-contratos) | — |
-| Herencias, testamentos y sucesiones | `civil-herencias` | [Herencia: qué hacer paso a paso](/herencia-que-hacer/) | [Consultar una herencia](/contacto/?servicio=civil-herencias) | — |
+| Herencias, testamentos y sucesiones ([página](/abogado-herencias-valencia/)) | `civil-herencias` | [Herencia: qué hacer paso a paso](/herencia-que-hacer/) | [Consultar mi herencia](/contacto/?servicio=civil-herencias) | revisado |
+| Desahucio por impago de alquiler ([página](/abogado-desahucio-impago-valencia/)) | `civil-desahucio-impago` | [Problemas de ocupación y alquiler en Valencia: qué puede hacer el propietario paso a paso](/ocupacion-alquiler-valencia/)<br>[Nuevo decreto desahucio 2026: cuándo ya no se suspende y qué pueden hacer los propietarios](/nuevo-decreto-2026-desahucio/) | [Consultar un impago de alquiler](/contacto/?servicio=civil-desahucio-impago) | revisado |
 | Vivienda, alquileres, desahucios y conflictos vecinales | `civil-vivienda` | [Demanda por alquiler: qué hacer paso a paso si te han demandado (guía clara)](/demanda-contrato-alquiler-que-hacer/)<br>[Problemas de ocupación y alquiler en Valencia: qué puede hacer el propietario paso a paso](/ocupacion-alquiler-valencia/)<br>[Nuevo decreto desahucio 2026: cuándo ya no se suspende y qué pueden hacer los propietarios](/nuevo-decreto-2026-desahucio/)<br>[Registro de alquiler turístico en 2026: qué queda en pie tras las sentencias del Supremo](/registro-alquiler-turistico-2026/)<br>[¿Tienes un apartamento turístico? Qué cambia con el IVA en diciembre y qué trámites debes tener en regla](/apartamentos-turisticos-iva-licencias-obligaciones/) | [Consultar un problema de vivienda](/contacto/?servicio=civil-vivienda) | — |
 | Recursos ante el Tribunal Supremo | `civil-casacion` | [Cómo abordar un recurso de casación civil (y no fracasar en el intento)](/como-abordar-un-recurso-de-casacion-civil-y-no-fracasar-en-el-intento/) | [Consultar sobre esto](/contacto/?servicio=civil-casacion) | — |
 

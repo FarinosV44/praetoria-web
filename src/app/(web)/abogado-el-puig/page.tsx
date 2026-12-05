@@ -43,6 +43,20 @@ export default function ElPuigPage() {
               distinto: empezamos siempre por escuchar tu situación antes de proponer una estrategia.
             </p>
           </div>
+          <h2 className="mt">Lo que más nos consultan en El Puig y l&apos;Horta Nord</h2>
+          <ul className="index-list">
+            {[
+              { href: '/despido-valencia-que-hacer/', t: 'Me han despedido', p: 'Qué hacer en las primeras 48 horas y el plazo de 20 días hábiles para reclamar.' },
+              { href: '/abogado-divorcio-horta-nord-valencia/', t: 'Quiero divorciarme de mutuo acuerdo', p: '399 € en total, con abogado, procurador e IVA, si no hay hijos menores ni bienes que repartir.' },
+              { href: '/abogado-herencias-valencia/', t: 'Ha fallecido un familiar y hay una herencia', p: 'Testamento o declaración de herederos, la vivienda, las deudas y los herederos que no firman.' },
+              { href: '/abogado-desahucio-impago-valencia/', t: 'Mi inquilino no me paga', p: 'Requerimiento de pago, desahucio y reclamación de las rentas pendientes.' },
+            ].map((x) => (
+              <li key={x.href}>
+                <h3><Link href={x.href}>{x.t}</Link></h3>
+                <p>{x.p}</p>
+              </li>
+            ))}
+          </ul>
           <h2 className="mt">Qué asuntos atendemos en El Puig</h2>
           <ul className="index-list">
             {areas.map((a) => (

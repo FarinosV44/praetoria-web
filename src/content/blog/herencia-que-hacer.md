@@ -40,6 +40,6 @@ Por eso, cada caso hay que tratarlo con una estrategia concreta. No es lo mismo 
 
 Si estás en ese punto en el que “hay que arreglar la herencia pero no sabes por dónde empezar”, lo más importante no es correr, sino hacerlo con criterio. Porque bien planteado, incluso un caso que parece complicado tiene solución. Y mal planteado, uno sencillo puede convertirse en un problema durante meses.
 
-En el área de [derecho civil y herencias en Valencia](/derecho-civil/) revisamos el testamento, el inventario y la situación de los inmuebles para proponerte el camino más rápido y seguro, tanto si hay acuerdo entre herederos como si no lo hay.
+Nuestros [abogados de herencias en Valencia](/abogado-herencias-valencia/) revisan el testamento, el inventario y la situación de los inmuebles para proponerte el camino más rápido y seguro, tanto si hay acuerdo entre herederos como si no lo hay. Allí explicamos también qué hacer si un hermano no quiere repartir o si la herencia tiene deudas.
 
-[**Consultar una herencia**](/contacto/)
+[**Consultar mi herencia**](/contacto/?servicio=civil-herencias)
