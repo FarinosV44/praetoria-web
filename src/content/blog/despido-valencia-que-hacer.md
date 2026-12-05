@@ -48,6 +48,8 @@ Esto deja constancia de que:
 - Has recibido la carta
 - Pero no estás de acuerdo
 
+Si ya tienes la carta en la mano y no sabes si lo que dice es correcto, el área laboral la revisa contigo: [Revisar mi carta de despido](/contacto/?servicio=laboral-despidos). También puedes llamar al 960 382 362 y pedir que te pasen con laboral.
+
 ---
 
 ## ⏱️ Plazo para reclamar (muy importante)
