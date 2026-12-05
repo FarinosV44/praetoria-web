@@ -11,6 +11,7 @@ import { creditoDe, imagen, ogImagen, rutaImagen } from '@/lib/imagenes';
 import { iconoCategoria } from '@/lib/iconos';
 import { CtaBand } from './CtaBand';
 import { JsonLd } from './JsonLd';
+import { letradoId } from '@/lib/seo';
 import { enlaceConsulta, serviciosConArticulo } from '@/lib/servicios';
 import { areaContent } from '@/lib/areas-content';
 import { RevisionPendiente } from './RevisionPendiente';
@@ -49,7 +50,7 @@ export function PostPage({ post }: { post: Post }) {
           { '@type': 'ImageObject', url: new URL(ogImagen(foto), site.url).href, width: 1200, height: 630 },
         ]
       : new URL('/media/og-praetoria.jpg', site.url).href,
-    author: { '@type': 'Person', name: site.lawyer, url: `${site.url}/el-despacho/` },
+    author: { '@type': 'Person', '@id': letradoId, name: site.lawyer, url: `${site.url}/el-despacho/` },
     publisher: { '@id': `${site.url}/#despacho` },
     about: post.intencion,
     keywords: post.tags.join(', ') || undefined,
