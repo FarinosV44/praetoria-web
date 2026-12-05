@@ -6,7 +6,7 @@ import { LineIcon } from '@/components/Icon';
 import { JsonLd } from '@/components/JsonLd';
 import { areas, laboral, site } from '@/lib/site';
 import { iconoArea, metodo } from '@/lib/iconos';
-import { buildMetadata } from '@/lib/seo';
+import { buildMetadata, letradoId } from '@/lib/seo';
 import { imagen } from '@/lib/imagenes';
 import { Composicion, Foto } from '@/components/Foto';
 
@@ -22,10 +22,14 @@ export default function DespachoPage() {
   const person = {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    '@id': letradoId,
     name: site.lawyer,
+    url: `${site.url}/el-despacho/`,
     jobTitle: 'Abogado',
     worksFor: { '@id': `${site.url}/#despacho` },
     memberOf: { '@type': 'Organization', name: site.college },
+    // Colegiación visible en esta misma página («Letrado responsable»)
+    identifier: { '@type': 'PropertyValue', name: 'Número de colegiado (ICAV)', value: site.collegeNumber },
     sameAs: [site.linkedin],
   };
   // Únicas fotos de instalaciones del sitio (#28): dos, secundarias, al final de la página

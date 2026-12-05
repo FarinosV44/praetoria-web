@@ -67,6 +67,13 @@ export function buildMetadata({ title, description, path, image: imagenOg,  type
 // Mercado atendido (#28), común al despacho y a sus servicios.
 const areaServed = ['Valencia', 'Provincia de Valencia', 'España'];
 
+/**
+ * Identificador estable del letrado (ecosistema Praetoria). Es el mismo en el despacho (founder),
+ * en /el-despacho/ y en la autoría de los artículos, para que los buscadores lo reconozcan como
+ * una sola persona. Su perfil profesional canónico es /el-despacho/, donde figuran nombre y colegiación.
+ */
+export const letradoId = `${site.url}/el-despacho/#juan-jose-farinos-ibanez`;
+
 export const legalServiceLd = {
   '@context': 'https://schema.org',
   // LegalService es un tipo de LocalBusiness; se declaran los dos para quien solo reconoce el tipo general
@@ -95,7 +102,9 @@ export const legalServiceLd = {
   ],
   founder: {
     '@type': 'Person',
+    '@id': letradoId,
     name: site.lawyer,
+    url: `${site.url}/el-despacho/`,
     jobTitle: 'Abogado',
     memberOf: { '@type': 'Organization', name: site.college },
     identifier: { '@type': 'PropertyValue', name: 'Número de colegiado (ICAV)', value: site.collegeNumber },
