@@ -5,7 +5,7 @@ description: "Un colaborador social puede presentar en tu nombre declaraciones, 
 date: 2026-12-09
 category: hacienda
 intencion: "Saber qué es un colaborador social de la Agencia Tributaria y qué trámites puede hacer en tu nombre"
-imagen: hacienda-agencia-tributaria-placa
+imagen: hacienda-notificacion
 revision: revisado
 revisor: "Juan José Farinós Ibáñez"
 ---
