@@ -2497,3 +2497,8 @@
 /* Áreas con cuatro recorridos: dos columnas en tableta, cuatro en escritorio (sin tarjeta huérfana) */
 @media (min-width: 900px) { .journeys:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1180px) { .journeys:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); } }
+/* Bloque de derivación a una marca hermana con su logotipo */
+.prose .aviso-cta--marca { border-left-color: #1f6f5c; }
+.prose .aviso-cta--marca img { display: block; width: 285px; max-width: 100%; height: auto; }
+.prose .aviso-cta--marca .btn { background: #1f6f5c; border-color: #1f6f5c; }
+.prose .aviso-cta--marca .btn:hover { background: #0c1c3d; border-color: #0c1c3d; }
