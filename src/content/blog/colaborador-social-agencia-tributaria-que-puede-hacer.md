@@ -6,7 +6,8 @@ date: 2026-12-09
 category: hacienda
 intencion: "Saber qué es un colaborador social de la Agencia Tributaria y qué trámites puede hacer en tu nombre"
 imagen: hacienda-agencia-tributaria-placa
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Cuando llega una carta de Hacienda, lo urgente no es solo entender qué te piden. También hay que contestar a tiempo, por el canal correcto y con la documentación bien presentada. Para eso existe la figura del colaborador social: un profesional autorizado por la Agencia Tributaria para hacer trámites por internet en nombre de sus clientes.
@@ -51,6 +52,16 @@ Si lo que te preocupa es una carta concreta, en [has recibido una carta de Hacie
 <p class="aviso-cta__acciones"><a class="btn btn--red" href="/abogado-hacienda-y-seguridad-social-en-valencia/#diagnostico">Revisar qué he recibido</a></p>
 </div>
 
+## ¿Y la gestión fiscal del día a día?
+
+Si lo que necesitas es que te lleven los impuestos de cada trimestre, la renta o la contabilidad, trabajamos con **Asesoría Fiscal Digital**, una asesoría online para autónomos, profesionales y microempresas. Allí se ocupan de la gestión ordinaria y, si un día aparece un requerimiento o una sanción con contenido jurídico, el asunto llega a nuestro despacho.
+
+<div class="aviso-cta aviso-cta--marca">
+<p><a href="https://asesoriafiscaldigital.es/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=colaborador-social" rel="noopener"><img src="/marcas/asesoria-fiscal-digital.svg" alt="Asesoría Fiscal Digital" width="285" height="45" loading="lazy" /></a></p>
+<p>Impuestos trimestrales, renta, alta de autónomo y contabilidad, con una asesoría pensada para autónomos y pymes.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="https://asesoriafiscaldigital.es/?utm_source=praetoriaabogados&amp;utm_medium=referral&amp;utm_campaign=colaborador-social" rel="noopener">Ir a Asesoría Fiscal Digital</a></p>
+</div>
+
 ## Preguntas frecuentes
 
 ### ¿Necesito certificado digital si lo presentáis vosotros?
@@ -67,7 +78,7 @@ No por el simple hecho de serlo. Actúa en los trámites para los que tiene tu r
 
 ### ¿Lleváis también mi contabilidad o mis impuestos de cada trimestre?
 
-Nuestro trabajo está en los asuntos fiscales con contenido jurídico: requerimientos, regularizaciones, alegaciones, recursos y defensa frente a sanciones o derivaciones de responsabilidad. Para la gestión ordinaria de cada trimestre te podemos orientar hacia quien mejor encaje con tu caso.
+Nuestro trabajo está en los asuntos fiscales con contenido jurídico: requerimientos, regularizaciones, alegaciones, recursos y defensa frente a sanciones o derivaciones de responsabilidad. Para la gestión ordinaria de cada trimestre, la renta o la contabilidad, te recomendamos [Asesoría Fiscal Digital](https://asesoriafiscaldigital.es/?utm_source=praetoriaabogados&utm_medium=referral&utm_campaign=colaborador-social).
 
 ## Fuentes
 

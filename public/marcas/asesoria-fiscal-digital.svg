@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 60" width="380" height="60" role="img" aria-label="Asesoría Fiscal Digital">
+  <g transform="translate(0 6) scale(0.27)">
+    <polygon fill="#0c1c3d" points="95,0 244,0 212.2,56 119.2,56 59,162 3,162"/>
+    <polygon fill="#1f6f5c" points="121.7,78 197.7,78 175,118 99,118"/>
+    <polygon fill="#1f6f5c" points="88.8,136 143.8,136 119.9,178 64.9,178"/>
+  </g>
+  <text x="78" y="40" font-family="Archivo, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="27" font-weight="750" letter-spacing="-0.6" fill="#0c1c3d">Asesoría Fiscal <tspan fill="#1f6f5c">Digital</tspan></text>
+</svg>
