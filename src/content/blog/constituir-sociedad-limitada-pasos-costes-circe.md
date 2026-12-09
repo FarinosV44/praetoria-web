@@ -57,8 +57,8 @@ Hay que separar tres partidas:
 - **Olvidar al administrador.** Según su participación y sus funciones, puede tener que darse de alta en el régimen de autónomos.
 
 <div class="aviso-cta">
-<p><strong>¿Vas a crear tu sociedad?</strong> Somos Punto de Atención al Emprendimiento de la Red CIRCE. Preparamos el DUE, el nombre y los estatutos, y si sois varios, el pacto de socios. La tramitación por CIRCE es gratuita.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/crear-empresa-valencia/">Quiero crear mi empresa</a></p>
+<p><strong>¿Vas a crear tu sociedad?</strong> Te ayudamos a elegir la forma jurídica y preparamos el nombre, los estatutos y, si sois varios, el pacto de socios. Te damos presupuesto cerrado antes de empezar.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="/derecho-mercantil/#alta-autonomos-y-sociedades">Consultar con Praetoria Abogados</a></p>
 </div>
 
 ## Preguntas frecuentes

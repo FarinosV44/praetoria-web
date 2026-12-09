@@ -16,6 +16,7 @@ import { RevisionPendiente } from './RevisionPendiente';
 import { FineArtLogo, FineArtSello, fineArt, fineArtLd } from './FineArt';
 import { JsonLd } from './JsonLd';
 import { Faq } from './Faq';
+import { RedPaeBloque } from './RedPaeBloque';
 import { serviceLd } from '@/lib/seo';
 
 export function AreaPage({ area }: { area: AreaContent }) {
@@ -111,6 +112,18 @@ export function AreaPage({ area }: { area: AreaContent }) {
                 ))}
               </ul>
             </>
+          )}
+          {area.seccion && (
+            <div className="area-seccion" id={area.seccion.id}>
+              <h2>{area.seccion.titulo}</h2>
+              <p>{area.seccion.texto}</p>
+              <p className="area-seccion__accion">
+                <Link className="btn btn--red" href={area.seccion.href}>
+                  {area.seccion.boton} <LineIcon name="flecha" />
+                </Link>
+              </p>
+              {area.seccion.redPae && <RedPaeBloque className="red-pae--seccion" />}
+            </div>
           )}
           <div className="intro-grid">
             <div className="prose intro">

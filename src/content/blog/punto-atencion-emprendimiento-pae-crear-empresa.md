@@ -45,8 +45,8 @@ El trámite es el mismo. Lo que cambia es lo que puedes resolver en la misma con
 Es la diferencia entre rellenar un formulario y empezar con el negocio bien armado.
 
 <div class="aviso-cta">
-<p><strong>Somos Punto de Atención al Emprendimiento.</strong> En Praetoria tramitamos por CIRCE tu sociedad limitada o tu alta de autónomo, y te asesoramos en lo que necesites para empezar con seguridad. La tramitación es gratuita.</p>
-<p class="aviso-cta__acciones"><a class="btn btn--red" href="/crear-empresa-valencia/">Ver cómo creamos tu empresa</a></p>
+<p><strong>¿Vas a crear tu empresa?</strong> En Praetoria te ayudamos a elegir entre darte de alta como autónomo o constituir una sociedad limitada, y preparamos los trámites para empezar. Te damos presupuesto cerrado antes de empezar.</p>
+<p class="aviso-cta__acciones"><a class="btn btn--red" href="/derecho-mercantil/#alta-autonomos-y-sociedades">Consultar con Praetoria Abogados</a></p>
 </div>
 
 Si ya tienes claro que vas a crear una SL, en [cómo constituir una sociedad limitada](/constituir-sociedad-limitada-pasos-costes-circe/) tienes los pasos, los costes y los plazos.

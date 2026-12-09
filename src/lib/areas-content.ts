@@ -29,6 +29,8 @@ export type AreaContent = {
   /** Texto por defecto del botón de cada servicio del área */
   ctaServicios?: string;
   recorridos?: { titulo: string; texto: string; icono?: LineIcon; enlaces: { label: string; href: string }[] }[];
+  /** Sección con ancla propia, enlazable desde otras webs (p. ej. #alta-autonomos-y-sociedades). El botón lleva al formulario de contacto. */
+  seccion?: { id: string; titulo: string; texto: string; boton: string; href: string; redPae?: boolean };
   /** Asuntos que pueden ser urgentes: la cabecera ofrece «Que me llame un abogado» y la llamada al despacho (#33) */
   urgente?: boolean;
   /** Estado de revisión jurídica del texto del área (#32) */
@@ -142,13 +144,22 @@ export const areaContent: AreaContent[] = [
     imagen: 'mercantil',
     category: 'mercantil',
     whatsappText: mensajes.mercantil,
+    // Enlazada desde asesoriafiscaldigital.es (/alta-autonomo/, /servicios/ y /autonomo-o-sociedad-limitada/): no cambiar el id.
+    seccion: {
+      id: 'alta-autonomos-y-sociedades',
+      titulo: 'Alta de autónomos y constitución de sociedades',
+      texto: 'Te ayudamos a elegir entre darte de alta como autónomo o constituir una sociedad limitada y a preparar los trámites para empezar tu actividad.',
+      boton: 'Consultar con Praetoria Abogados',
+      href: '/contacto/?servicio=mercantil-constitucion',
+      redPae: true,
+    },
     recorridos: [
       {
         titulo: 'Voy a crear mi empresa',
         icono: 'maletin',
-        texto: 'Sociedad limitada o alta de autónomo en un solo trámite: somos Punto de Atención al Emprendimiento de la Red CIRCE.',
+        texto: 'Alta de autónomo o sociedad limitada: te ayudamos a elegir y preparamos los trámites para empezar.',
         enlaces: [
-          { label: 'Crear empresa con CIRCE', href: '/crear-empresa-valencia/' },
+          { label: 'Alta de autónomos y sociedades', href: '#alta-autonomos-y-sociedades' },
           { label: 'Pasos y costes de una SL', href: '/constituir-sociedad-limitada-pasos-costes-circe/' },
         ],
       },

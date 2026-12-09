@@ -128,6 +128,15 @@ for (const f of pages) {
 // 6. Sitemap
 const sitemapXml = fileSet.has('/sitemap.xml') ? read('/sitemap.xml') : '';
 const locs = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, ''));
+// Red PAE (src/lib/red-pae.ts): distintivo y mención fuera de la web hasta confirmar el alta en el directorio oficial
+{
+  const { RED_PAE } = await import(new URL('../../src/lib/red-pae.ts', import.meta.url).href);
+  const logo = fileSet.has('/marcas/red-pae.png');
+  const conBloque = pages.filter((f) => read(f).includes('class="red-pae'));
+  if (!RED_PAE.activo && logo) errors.push('Red PAE apagada pero el logotipo está publicado (/marcas/red-pae.png)');
+  if (!RED_PAE.activo && conBloque.length) errors.push(`Red PAE apagada pero el bloque aparece en: ${conBloque.join(', ')}`);
+  if (RED_PAE.activo && !logo) errors.push('Red PAE activa sin el logotipo publicado (npm run red-pae:activar)');
+}
 if (!locs.length) errors.push('sitemap.xml ausente o vacío');
 const dupLocs = locs.filter((x, i) => locs.indexOf(x) !== i);
 if (dupLocs.length) errors.push(`sitemap con URLs duplicadas: ${dupLocs.join(', ')}`);

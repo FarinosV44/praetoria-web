@@ -421,12 +421,13 @@ export const servicios: Servicio[] = [
   },
 
   // Mercantil y sociedades -------------------------------------------------------------------
-  // Crear empresa como Punto de Atención al Emprendimiento (PAE) de la Red CIRCE. Revisada por el letrado el 09/12/2026.
+  // Crear empresa: alta de autónomo o sociedad limitada. Revisada por el letrado el 09/12/2026.
+  // Sin mención PAE ni tramitación propia por CIRCE hasta confirmar el alta en la Red PAE (src/lib/red-pae.ts).
   {
     id: 'mercantil-constitucion',
     area: 'mercantil',
     nombre: 'Crear empresa: sociedad limitada o alta de autónomo',
-    resumen: 'Como Punto de Atención al Emprendimiento de la Red CIRCE, tramitamos tu sociedad limitada o tu alta de autónomo por vía telemática, en un solo trámite.',
+    resumen: 'Te ayudamos a elegir entre darte de alta como autónomo o constituir una sociedad limitada, y preparamos los trámites para empezar tu actividad.',
     cta: 'Quiero crear mi empresa',
     pagina: '/crear-empresa-valencia/',
     imagen: 'abogado-reunion-cliente',
@@ -434,11 +435,11 @@ export const servicios: Servicio[] = [
     articulos: ['constituir-sociedad-limitada-pasos-costes-circe', 'punto-atencion-emprendimiento-pae-crear-empresa'],
     preguntaMinima: { label: '¿Qué quieres hacer?', opciones: ['Crear una sociedad limitada', 'Darme de alta como autónomo', 'Aún no sé qué me conviene', 'Cerrar mi actividad'] },
     seo: {
-      title: 'Crear empresa en Valencia: SL o autónomo vía CIRCE',
-      h1: 'Crea tu empresa en Valencia en un solo trámite',
-      description: 'Somos Punto de Atención al Emprendimiento de la Red CIRCE. Constituimos tu sociedad limitada o tramitamos tu alta de autónomo por vía telemática y sin coste de tramitación.',
+      title: 'Crear empresa en Valencia: sociedad limitada o autónomo',
+      h1: 'Crea tu empresa en Valencia',
+      description: 'Te ayudamos a decidir entre autónomo o sociedad limitada y preparamos la constitución: nombre, estatutos, pacto de socios, notario, Registro, Hacienda y Seguridad Social.',
     },
-    problema: 'Vas a empezar un negocio y no sabes si darte de alta como autónomo o crear una sociedad, ni por dónde empezar con Hacienda, la Seguridad Social, el notario y el Registro. Lo hacemos contigo en un solo trámite telemático.',
+    problema: 'Vas a empezar un negocio y no sabes si darte de alta como autónomo o crear una sociedad, ni por dónde empezar con Hacienda, la Seguridad Social, el notario y el Registro. Te ayudamos a decidir y preparamos contigo los trámites.',
     situaciones: [
       'Voy a empezar un negocio y no sé si me conviene ser autónomo o crear una SL.',
       'Quiero montar una sociedad con un socio y dejarlo todo bien atado desde el principio.',
@@ -451,14 +452,14 @@ export const servicios: Servicio[] = [
       'Si te conviene más el alta como autónomo o una sociedad limitada, según tu actividad, lo que prevés facturar y el riesgo que asumes.',
       'El nombre de la sociedad: pedimos la certificación negativa al Registro Mercantil Central para comprobar que está libre.',
       'Los estatutos: los estatutos tipo cuando encajan, que abaratan y aceleran la constitución, o unos a medida si hay varios socios o reglas especiales.',
-      'El Documento Único Electrónico (DUE): lo preparamos y lo enviamos por CIRCE a Hacienda, a la Seguridad Social, al notario y al Registro Mercantil.',
+      'Los trámites con el notario, el Registro Mercantil, Hacienda y la Seguridad Social, en el orden correcto.',
       'El pacto de socios, si sois más de uno: cómo se decide, cómo se sale y qué pasa si la sociedad se bloquea.',
     ],
     proceso: [
       'Nos cuentas tu proyecto y te decimos qué forma jurídica encaja y qué documentos hacen falta.',
-      'Preparamos el DUE y, si es una sociedad, el nombre y los estatutos.',
-      'Para una sociedad limitada, la cita con el notario se pide desde el propio sistema y solo vais a firmar.',
-      'CIRCE envía los datos a cada organismo y tu empresa queda con NIF, inscrita y dada de alta en la Seguridad Social.',
+      'Preparamos el nombre, los estatutos y la documentación para la notaría.',
+      'Para una sociedad limitada, coordinamos la cita con el notario y solo vais a firmar.',
+      'Tras la firma, la sociedad se inscribe en el Registro Mercantil y queda dada de alta en Hacienda y en la Seguridad Social.',
     ],
     documentacion: [
       'DNI o NIE de cada socio o del futuro autónomo',
@@ -468,20 +469,19 @@ export const servicios: Servicio[] = [
       'Cuenta bancaria para domiciliar cuotas e impuestos',
     ],
     faqs: [
-      { q: '¿Cuánto cuesta crear una empresa con vosotros?', a: 'La tramitación por CIRCE en un Punto de Atención al Emprendimiento es gratuita. En una sociedad limitada pagas aparte al notario y al Registro Mercantil: con estatutos tipo, capital no superior a 3.100 € y el resto de requisitos de los aranceles, el notario cobra 60 € y el registro 40 €. Si necesitas algo más, como estatutos propios o un pacto de socios, te damos presupuesto cerrado antes de empezar.' },
-      { q: '¿Cuánto se tarda en crear una sociedad limitada?', a: 'Depende sobre todo de la cita con el notario. Con estatutos tipo, el registrador tiene seis horas hábiles para inscribir la sociedad desde que recibe la escritura. Según el Ministerio, en junio de 2023 el 96 % de las sociedades limitadas con estatutos tipo y el 99 % de las altas de autónomo hechas por CIRCE se completaron en menos de 24 horas.' },
+      { q: '¿Cuánto cuesta crear una empresa con vosotros?', a: 'Depende de lo que necesites: no es lo mismo una SL de un solo socio con estatutos tipo que una con varios socios y pacto de socios. Te damos presupuesto cerrado antes de empezar. Aparte se pagan el notario y el Registro Mercantil; en una constitución telemática con estatutos tipo, capital no superior a 3.100 € y el resto de requisitos de los aranceles, son 60 € y 40 €.' },
+      { q: '¿Cuánto se tarda en crear una sociedad limitada?', a: 'Depende sobre todo de la cita con el notario. Con estatutos tipo, el registrador tiene seis horas hábiles para inscribir la sociedad desde que recibe la escritura. Según el Ministerio, en junio de 2023 el 96 % de las sociedades limitadas con estatutos tipo tramitadas por vía telemática se constituyeron en menos de 24 horas.' },
       { q: '¿Qué capital necesito para una SL?', a: 'Desde 1 €, tras la reforma de la Ley 18/2022. Ojo: mientras el capital no llegue a 3.000 €, la sociedad debe destinar al menos el 20 % del beneficio a reserva legal y, si se liquidara sin bienes suficientes, los socios responderían de la diferencia hasta esos 3.000 € (artículo 4 de la Ley de Sociedades de Capital).' },
-      { q: '¿Puedo darme de alta como autónomo por CIRCE?', a: 'Sí. El DUE sustituye a la declaración censal de Hacienda y al alta en el régimen de autónomos de la Seguridad Social, y todo se hace en un único trámite. En Valencia está disponible.' },
-      { q: '¿Y si lo que quiero es cerrar?', a: 'También tramitamos por CIRCE el cese de actividad del autónomo, con la baja en Hacienda y en la Seguridad Social. Si lo que hay que cerrar es una sociedad, te asesoramos en la disolución y la liquidación.' },
+      { q: '¿Me ayudáis con el alta de autónomo?', a: 'Sí. Te ayudamos a elegir el epígrafe, el régimen de IVA y la base de cotización, y preparamos el alta en Hacienda y en la Seguridad Social antes de que empieces la actividad.' },
+      { q: '¿Y si lo que quiero es cerrar?', a: 'También te ayudamos con la baja de autónomo en Hacienda y en la Seguridad Social. Si lo que hay que cerrar es una sociedad, te asesoramos en la disolución y la liquidación.' },
       { q: '¿Tengo que ir al despacho?', a: 'Puedes venir a nuestras oficinas de Valencia o de El Puig, o hacer casi todo a distancia. En una sociedad limitada, la escritura se firma ante notario.' },
     ],
-    alcance: 'La tramitación por CIRCE es gratuita. El asesoramiento a medida (estatutos propios, pacto de socios o planificación fiscal) se presupuesta aparte y siempre antes de empezar.',
+    alcance: 'El asesoramiento a medida (estatutos propios, pacto de socios o planificación fiscal) se presupuesta antes de empezar. El notario y el Registro Mercantil se pagan aparte.',
     fuentes: [
-      { label: 'Ley 14/2013, de apoyo a los emprendedores, arts. 13 a 16 (PAE, DUE y constitución telemática)', href: BOE_L14_2013 },
+      { label: 'Ley 14/2013, de apoyo a los emprendedores, arts. 13 a 16 (DUE y constitución telemática)', href: BOE_L14_2013 },
       { label: 'Ley de Sociedades de Capital, art. 4 (capital mínimo)', href: BOE_LSC },
       { label: 'Ley 18/2022, de creación y crecimiento de empresas', href: 'https://www.boe.es/buscar/act.php?id=BOE-A-2022-15818' },
       { label: 'Real Decreto 421/2015 (estatutos tipo y escritura estandarizada)', href: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-6520' },
-      { label: 'Convenio del Ministerio de Industria y Turismo con el Consejo General de la Abogacía Española (BOE 5/5/2026)', href: 'https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9786' },
     ],
   },
   { id: 'mercantil-pactos-socios', area: 'mercantil', nombre: 'Estatutos, pactos de socios y contratos internos', resumen: 'Redacción y revisión de estatutos, pactos de socios, acuerdos de confidencialidad y otros contratos internos.' },
