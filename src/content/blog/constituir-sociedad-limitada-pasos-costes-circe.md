@@ -6,7 +6,8 @@ date: 2026-12-09
 category: mercantil
 intencion: "Saber qué pasos hay que dar para constituir una sociedad limitada y cuánto cuesta"
 imagen: reunion-comercial-sala
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Constituir una sociedad limitada ya no es una carrera de ventanilla en ventanilla. Si se hace por CIRCE, el sistema telemático del Ministerio de Industria y Turismo, un solo documento llega a Hacienda, a la Seguridad Social, al notario y al Registro Mercantil. Lo que sigue importando es decidir bien antes de firmar: el nombre, los estatutos, el capital y, si sois varios, cómo os vais a entender.

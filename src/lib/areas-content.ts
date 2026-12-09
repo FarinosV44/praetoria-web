@@ -149,6 +149,7 @@ export const areaContent: AreaContent[] = [
         texto: 'Sociedad limitada o alta de autónomo en un solo trámite: somos Punto de Atención al Emprendimiento de la Red CIRCE.',
         enlaces: [
           { label: 'Crear empresa con CIRCE', href: '/crear-empresa-valencia/' },
+          { label: 'Pasos y costes de una SL', href: '/constituir-sociedad-limitada-pasos-costes-circe/' },
         ],
       },
       {

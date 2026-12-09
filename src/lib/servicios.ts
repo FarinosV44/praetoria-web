@@ -421,7 +421,7 @@ export const servicios: Servicio[] = [
   },
 
   // Mercantil y sociedades -------------------------------------------------------------------
-  // Crear empresa como Punto de Atención al Emprendimiento (PAE) de la Red CIRCE (dic. 2026). Pendiente de revisión del letrado.
+  // Crear empresa como Punto de Atención al Emprendimiento (PAE) de la Red CIRCE. Revisada por el letrado el 09/12/2026.
   {
     id: 'mercantil-constitucion',
     area: 'mercantil',
@@ -430,7 +430,7 @@ export const servicios: Servicio[] = [
     cta: 'Quiero crear mi empresa',
     pagina: '/crear-empresa-valencia/',
     imagen: 'abogado-reunion-cliente',
-    revision: 'pendiente',
+    revision: 'revisado',
     articulos: ['constituir-sociedad-limitada-pasos-costes-circe', 'punto-atencion-emprendimiento-pae-crear-empresa'],
     preguntaMinima: { label: '¿Qué quieres hacer?', opciones: ['Crear una sociedad limitada', 'Darme de alta como autónomo', 'Aún no sé qué me conviene', 'Cerrar mi actividad'] },
     seo: {

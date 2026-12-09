@@ -6,7 +6,8 @@ date: 2026-12-09
 category: mercantil
 intencion: "Entender qué es un PAE y qué trámites de creación o cierre de empresa puede hacer"
 imagen: despacho-estrategia
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Cuando alguien decide montar su negocio, lo primero que encuentra es una lista de organismos: Hacienda, la Seguridad Social, el notario, el Registro Mercantil. Los Puntos de Atención al Emprendimiento existen para que no tengas que recorrerlos uno a uno.
