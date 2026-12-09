@@ -112,7 +112,17 @@ export const indiceServicios: ServicioIndice[] = [
   {
     "id": "mercantil-constitucion",
     "area": "mercantil",
-    "nombre": "Constitución de sociedades"
+    "nombre": "Crear empresa: sociedad limitada o alta de autónomo",
+    "pagina": "/crear-empresa-valencia/",
+    "preguntaMinima": {
+      "label": "¿Qué quieres hacer?",
+      "opciones": [
+        "Crear una sociedad limitada",
+        "Darme de alta como autónomo",
+        "Aún no sé qué me conviene",
+        "Cerrar mi actividad"
+      ]
+    }
   },
   {
     "id": "mercantil-pactos-socios",

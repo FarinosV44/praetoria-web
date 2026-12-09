@@ -336,6 +336,43 @@
    ]
   },
   {
+   "id": "mercantil-constitucion",
+   "area": "mercantil",
+   "nombre": "Crear empresa: sociedad limitada o alta de autónomo",
+   "documentos": [
+    {
+     "id": "mercantil-constitucion-1",
+     "label": "DNI o NIE de cada socio o del futuro autónomo",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "mercantil-constitucion-2",
+     "label": "Número de afiliación a la Seguridad Social, si ya lo tienes",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "mercantil-constitucion-3",
+     "label": "Qué actividad vas a hacer y dónde la vas a ejercer",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "mercantil-constitucion-4",
+     "label": "Para una sociedad: varias propuestas de nombre, el capital, el reparto entre socios y quién va a administrar",
+     "sensible": false,
+     "obligatorio": false
+    },
+    {
+     "id": "mercantil-constitucion-5",
+     "label": "Cuenta bancaria para domiciliar cuotas e impuestos",
+     "sensible": false,
+     "obligatorio": false
+    }
+   ]
+  },
+  {
    "id": "mercantil-reclamaciones",
    "area": "mercantil",
    "nombre": "Reclamaciones entre empresas",

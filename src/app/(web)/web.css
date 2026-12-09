@@ -2468,3 +2468,32 @@
 .embudo__resultado .btn[aria-pressed='true'] { box-shadow: 0 0 0 3px var(--ink); }
 .embudo .enlace { background: none; border: 0; padding: 0; color: var(--red-dark); text-decoration: underline; cursor: pointer; }
 .embudo__contacto { margin-top: 1.5rem; }
+
+/* Crear empresa (PAE de la Red CIRCE): sello, datos clave y pasos */
+.pae-sello { display: grid; gap: 20px; align-items: center; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--line); border-left: 4px solid var(--red); background: var(--paper); }
+@media (min-width: 720px) { .pae-sello { grid-template-columns: auto 1fr; gap: 32px; } }
+.pae-sello__marca { display: flex; align-items: center; gap: 12px; padding: 16px 20px; background: var(--red); color: var(--paper); border-radius: var(--radius); width: max-content; }
+.pae-sello__marca .licon { width: 40px; height: 40px; }
+.pae-sello__marca span { display: flex; flex-direction: column; line-height: 1.1; }
+.pae-sello__marca strong { font-size: 1.9rem; letter-spacing: 0.06em; }
+.pae-sello__marca small { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.pae-sello__texto h2 { margin: 0 0 8px; }
+.pae-sello__texto p { margin: 0; color: var(--ink-2); max-width: var(--measure); }
+.pae-sello__logos:empty { display: none; }
+.pae-sello__logos { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 16px; }
+.pae-datos { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .pae-datos { grid-template-columns: repeat(4, 1fr); } }
+.pae-datos li { display: flex; flex-direction: column; gap: 4px; padding: 18px; background: var(--stone); }
+.pae-datos strong { font-family: var(--serif); font-size: var(--step-2); color: var(--red-dark); line-height: 1.1; }
+.pae-datos span { color: var(--ink-2); font-size: var(--step--1); }
+
+.pae-pasos { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: none; }
+@media (min-width: 900px) { .pae-pasos { grid-template-columns: repeat(4, 1fr); } }
+.pae-pasos li { position: relative; padding: 22px 20px 20px; background: var(--paper); border: 1px solid var(--line); }
+.pae-pasos__num { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--red); color: var(--paper); font-weight: 700; }
+.pae-pasos h3 { margin: 12px 0 6px; font-size: 1.15rem; }
+.pae-pasos p { margin: 0; color: var(--ink-2); }
+.pae-pasos__cta { margin: 28px 0 0; }
+/* Áreas con cuatro recorridos: dos columnas en tableta, cuatro en escritorio (sin tarjeta huérfana) */
+@media (min-width: 900px) { .journeys:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1180px) { .journeys:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); } }

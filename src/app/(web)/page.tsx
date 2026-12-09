@@ -27,6 +27,7 @@ const objetivos = [
   { icono: 'negociar', texto: 'Resolver un conflicto', href: '/derecho-mercantil/' },
   { icono: 'vivienda', texto: 'Proteger tu patrimonio', href: '/derecho-civil/' },
   { icono: 'maletin', texto: 'Dar seguridad a una decisión de empresa', href: '/derecho-mercantil/' },
+  { icono: 'edificio', texto: 'Crear tu empresa', href: '/crear-empresa-valencia/' },
 ] as const;
 
 const urgentes = [
