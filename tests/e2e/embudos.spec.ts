@@ -84,7 +84,7 @@ test('Civil y mercantil: recorridos en el área; mercantil separa los impagos de
   await expect(page.locator('.journey')).toHaveCount(4);
   await page.goto('/derecho-mercantil/');
   await expect(page.locator('.journey')).toHaveCount(4);
-  await expect(page.locator('.journey').nth(0).getByRole('link', { name: 'Crear empresa con CIRCE' })).toHaveAttribute('href', '/crear-empresa-valencia/');
+  await expect(page.locator('.journey').nth(0).getByRole('link', { name: 'Alta de autónomos y sociedades' })).toHaveAttribute('href', '#alta-autonomos-y-sociedades');
   await expect(page.locator('.journey').nth(3).getByRole('link', { name: '¿Es un porte impagado?' })).toHaveAttribute('href', '/reclamacion-portes-impagados/');
   await page.locator('#mercantil-reclamaciones').getByText('Qué revisamos').click();
   await expect(page.locator('#mercantil-reclamaciones')).toContainText('Transporte y logística');
@@ -101,4 +101,20 @@ test('«No sé qué área corresponde» sigue disponible y no pide asunto ni dat
   await page.getByLabel('¿Sobre qué es tu consulta?').selectOption('no-se');
   await expect(page.getByLabel(/^Asunto/)).toHaveCount(0);
   await expect(page.locator('.form-extra')).toHaveCount(0);
+});
+
+test('Mercantil: #alta-autonomos-y-sociedades (enlazada desde Asesoría Fiscal Digital) lleva al formulario con el servicio elegido', async ({ page }) => {
+  await page.request.post('/__mock-forms/reset');
+  await page.goto('/derecho-mercantil/#alta-autonomos-y-sociedades');
+  const seccion = page.locator('#alta-autonomos-y-sociedades');
+  await expect(seccion.getByRole('heading', { name: 'Alta de autónomos y constitución de sociedades' })).toBeInViewport();
+  // Sin la Red PAE confirmada no se muestra el distintivo
+  await expect(page.locator('.red-pae')).toHaveCount(0);
+  await seccion.getByRole('link', { name: 'Consultar con Praetoria Abogados' }).click();
+  await expect(page).toHaveURL(/\/contacto\/\?servicio=mercantil-constitucion$/);
+  await expect(page.locator('#servicio')).toContainText('Crear empresa');
+  await page.getByRole('radio', { name: 'Crear una sociedad limitada' }).check();
+  await completarYEnviar(page);
+  await expect(page.locator('.form-ok')).toContainText('Crear empresa');
+  expect((await registro(page))[0]).toMatchObject({ servicio: 'Crear empresa: sociedad limitada o alta de autónomo', detalle: '¿Qué quieres hacer? Crear una sociedad limitada' });
 });

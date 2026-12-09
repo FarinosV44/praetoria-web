@@ -2469,18 +2469,7 @@
 .embudo .enlace { background: none; border: 0; padding: 0; color: var(--red-dark); text-decoration: underline; cursor: pointer; }
 .embudo__contacto { margin-top: 1.5rem; }
 
-/* Crear empresa (PAE de la Red CIRCE): sello, datos clave y pasos */
-.pae-sello { display: grid; gap: 20px; align-items: center; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--line); border-left: 4px solid var(--red); background: var(--paper); }
-@media (min-width: 720px) { .pae-sello { grid-template-columns: auto 1fr; gap: 32px; } }
-.pae-sello__marca { display: flex; align-items: center; gap: 12px; padding: 16px 20px; background: var(--red); color: var(--paper); border-radius: var(--radius); width: max-content; }
-.pae-sello__marca .licon { width: 40px; height: 40px; }
-.pae-sello__marca span { display: flex; flex-direction: column; line-height: 1.1; }
-.pae-sello__marca strong { font-size: 1.9rem; letter-spacing: 0.06em; }
-.pae-sello__marca small { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
-.pae-sello__texto h2 { margin: 0 0 8px; }
-.pae-sello__texto p { margin: 0; color: var(--ink-2); max-width: var(--measure); }
-.pae-sello__logos:empty { display: none; }
-.pae-sello__logos { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 16px; }
+/* Crear empresa: datos clave y pasos */
 .pae-datos { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 900px) { .pae-datos { grid-template-columns: repeat(4, 1fr); } }
 .pae-datos li { display: flex; flex-direction: column; gap: 4px; padding: 18px; background: var(--stone); }
@@ -2502,3 +2491,18 @@
 .prose .aviso-cta--marca img { display: block; width: 285px; max-width: 100%; height: auto; }
 .prose .aviso-cta--marca .btn { background: #1f6f5c; border-color: #1f6f5c; }
 .prose .aviso-cta--marca .btn:hover { background: #0c1c3d; border-color: #0c1c3d; }
+
+/* Sección con ancla propia dentro de un área (p. ej. #alta-autonomos-y-sociedades en mercantil) */
+.area-seccion { margin: 0 0 clamp(40px, 6vw, 64px); padding: clamp(20px, 3vw, 32px); background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: var(--radius); scroll-margin-top: 96px; }
+.area-seccion h2 { margin: 0 0 10px; }
+.area-seccion p { margin: 0; color: var(--ink-2); max-width: var(--measure); }
+.area-seccion .area-seccion__accion { margin-top: 18px; }
+
+/* Distintivo oficial de la Red PAE (solo con el punto confirmado en el directorio: src/lib/red-pae.ts) */
+.red-pae { display: grid; gap: 16px 24px; align-items: center; margin: 0 0 24px; padding: 20px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+@media (min-width: 640px) { .red-pae { grid-template-columns: 120px 1fr; } }
+.red-pae__logo { width: 120px; height: auto; }
+.red-pae__texto p { margin: 0 0 8px; color: var(--ink-2); }
+.red-pae__texto p:last-child { margin-bottom: 0; }
+.red-pae .red-pae__sello { font-weight: 700; color: var(--ink); }
+.red-pae--seccion { margin: 20px 0 0; }
