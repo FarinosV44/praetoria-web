@@ -27,7 +27,7 @@ Total: 57 servicios.
 
 | Servicio | id | Artículos relacionados | Siguiente paso | Texto ampliado |
 | --- | --- | --- | --- | --- |
-| Constitución de sociedades | `mercantil-constitucion` | — | [Consultar sobre esto](/contacto/?servicio=mercantil-constitucion) | — |
+| Crear empresa: sociedad limitada o alta de autónomo ([página](/crear-empresa-valencia/)) | `mercantil-constitucion` | [Cómo constituir una sociedad limitada: pasos, costes y plazos](/constituir-sociedad-limitada-pasos-costes-circe/)<br>[Qué es un Punto de Atención al Emprendimiento (PAE) y qué puede hacer por tu empresa](/punto-atencion-emprendimiento-pae-crear-empresa/) | [Quiero crear mi empresa](/contacto/?servicio=mercantil-constitucion) | revisado |
 | Estatutos, pactos de socios y contratos internos | `mercantil-pactos-socios` | — | [Consultar sobre esto](/contacto/?servicio=mercantil-pactos-socios) | — |
 | Conflictos societarios | `mercantil-conflictos-socios` | [Problemas con mi socio: qué hacer cuando una empresa al 50% se convierte en un conflicto](/problemas-con-mi-socio-que-hacer-cuando-una-empresa-al-50-se-convierte-en-un-conflicto/) | [Consultar un conflicto con mi socio](/contacto/?servicio=mercantil-conflictos-socios) | — |
 | Reestructuraciones empresariales | `mercantil-reestructuraciones` | — | [Consultar sobre esto](/contacto/?servicio=mercantil-reestructuraciones) | — |

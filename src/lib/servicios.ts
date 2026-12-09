@@ -81,6 +81,8 @@ const BOE_HABEAS = 'https://www.boe.es/eli/es/lo/1984/05/24/6/con';
 const BOE_CC = 'https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763';
 const BOE_LEC = 'https://www.boe.es/buscar/act.php?id=BOE-A-2000-323';
 const BOE_LAU = 'https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003';
+const BOE_L14_2013 = 'https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074';
+const BOE_LSC = 'https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544';
 const BOE_RISD = 'https://www.boe.es/buscar/act.php?id=BOE-A-1991-27728';
 const MEDICOS: Documento = { label: 'Informes médicos: solo cuando te los pidamos, y por un canal seguro', sensible: true };
 
@@ -419,7 +421,69 @@ export const servicios: Servicio[] = [
   },
 
   // Mercantil y sociedades -------------------------------------------------------------------
-  { id: 'mercantil-constitucion', area: 'mercantil', nombre: 'Constitución de sociedades', resumen: 'Asesoramiento sobre la forma jurídica más adecuada para tu actividad.' },
+  // Crear empresa como Punto de Atención al Emprendimiento (PAE) de la Red CIRCE. Revisada por el letrado el 09/12/2026.
+  {
+    id: 'mercantil-constitucion',
+    area: 'mercantil',
+    nombre: 'Crear empresa: sociedad limitada o alta de autónomo',
+    resumen: 'Como Punto de Atención al Emprendimiento de la Red CIRCE, tramitamos tu sociedad limitada o tu alta de autónomo por vía telemática, en un solo trámite.',
+    cta: 'Quiero crear mi empresa',
+    pagina: '/crear-empresa-valencia/',
+    imagen: 'abogado-reunion-cliente',
+    revision: 'revisado',
+    articulos: ['constituir-sociedad-limitada-pasos-costes-circe', 'punto-atencion-emprendimiento-pae-crear-empresa'],
+    preguntaMinima: { label: '¿Qué quieres hacer?', opciones: ['Crear una sociedad limitada', 'Darme de alta como autónomo', 'Aún no sé qué me conviene', 'Cerrar mi actividad'] },
+    seo: {
+      title: 'Crear empresa en Valencia: SL o autónomo vía CIRCE',
+      h1: 'Crea tu empresa en Valencia en un solo trámite',
+      description: 'Somos Punto de Atención al Emprendimiento de la Red CIRCE. Constituimos tu sociedad limitada o tramitamos tu alta de autónomo por vía telemática y sin coste de tramitación.',
+    },
+    problema: 'Vas a empezar un negocio y no sabes si darte de alta como autónomo o crear una sociedad, ni por dónde empezar con Hacienda, la Seguridad Social, el notario y el Registro. Lo hacemos contigo en un solo trámite telemático.',
+    situaciones: [
+      'Voy a empezar un negocio y no sé si me conviene ser autónomo o crear una SL.',
+      'Quiero montar una sociedad con un socio y dejarlo todo bien atado desde el principio.',
+      'Ya tengo clientes y necesito facturar con mi empresa cuanto antes.',
+      'Soy autónomo y quiero pasar a sociedad limitada.',
+      'Quiero cerrar mi actividad de autónomo y no sé qué trámites hay.',
+    ],
+    destinatario: 'Emprendedores, autónomos y socios que van a crear una empresa en Valencia y su provincia.',
+    revisamos: [
+      'Si te conviene más el alta como autónomo o una sociedad limitada, según tu actividad, lo que prevés facturar y el riesgo que asumes.',
+      'El nombre de la sociedad: pedimos la certificación negativa al Registro Mercantil Central para comprobar que está libre.',
+      'Los estatutos: los estatutos tipo cuando encajan, que abaratan y aceleran la constitución, o unos a medida si hay varios socios o reglas especiales.',
+      'El Documento Único Electrónico (DUE): lo preparamos y lo enviamos por CIRCE a Hacienda, a la Seguridad Social, al notario y al Registro Mercantil.',
+      'El pacto de socios, si sois más de uno: cómo se decide, cómo se sale y qué pasa si la sociedad se bloquea.',
+    ],
+    proceso: [
+      'Nos cuentas tu proyecto y te decimos qué forma jurídica encaja y qué documentos hacen falta.',
+      'Preparamos el DUE y, si es una sociedad, el nombre y los estatutos.',
+      'Para una sociedad limitada, la cita con el notario se pide desde el propio sistema y solo vais a firmar.',
+      'CIRCE envía los datos a cada organismo y tu empresa queda con NIF, inscrita y dada de alta en la Seguridad Social.',
+    ],
+    documentacion: [
+      'DNI o NIE de cada socio o del futuro autónomo',
+      'Número de afiliación a la Seguridad Social, si ya lo tienes',
+      'Qué actividad vas a hacer y dónde la vas a ejercer',
+      'Para una sociedad: varias propuestas de nombre, el capital, el reparto entre socios y quién va a administrar',
+      'Cuenta bancaria para domiciliar cuotas e impuestos',
+    ],
+    faqs: [
+      { q: '¿Cuánto cuesta crear una empresa con vosotros?', a: 'La tramitación por CIRCE en un Punto de Atención al Emprendimiento es gratuita. En una sociedad limitada pagas aparte al notario y al Registro Mercantil: con estatutos tipo, capital no superior a 3.100 € y el resto de requisitos de los aranceles, el notario cobra 60 € y el registro 40 €. Si necesitas algo más, como estatutos propios o un pacto de socios, te damos presupuesto cerrado antes de empezar.' },
+      { q: '¿Cuánto se tarda en crear una sociedad limitada?', a: 'Depende sobre todo de la cita con el notario. Con estatutos tipo, el registrador tiene seis horas hábiles para inscribir la sociedad desde que recibe la escritura. Según el Ministerio, en junio de 2023 el 96 % de las sociedades limitadas con estatutos tipo y el 99 % de las altas de autónomo hechas por CIRCE se completaron en menos de 24 horas.' },
+      { q: '¿Qué capital necesito para una SL?', a: 'Desde 1 €, tras la reforma de la Ley 18/2022. Ojo: mientras el capital no llegue a 3.000 €, la sociedad debe destinar al menos el 20 % del beneficio a reserva legal y, si se liquidara sin bienes suficientes, los socios responderían de la diferencia hasta esos 3.000 € (artículo 4 de la Ley de Sociedades de Capital).' },
+      { q: '¿Puedo darme de alta como autónomo por CIRCE?', a: 'Sí. El DUE sustituye a la declaración censal de Hacienda y al alta en el régimen de autónomos de la Seguridad Social, y todo se hace en un único trámite. En Valencia está disponible.' },
+      { q: '¿Y si lo que quiero es cerrar?', a: 'También tramitamos por CIRCE el cese de actividad del autónomo, con la baja en Hacienda y en la Seguridad Social. Si lo que hay que cerrar es una sociedad, te asesoramos en la disolución y la liquidación.' },
+      { q: '¿Tengo que ir al despacho?', a: 'Puedes venir a nuestras oficinas de Valencia o de El Puig, o hacer casi todo a distancia. En una sociedad limitada, la escritura se firma ante notario.' },
+    ],
+    alcance: 'La tramitación por CIRCE es gratuita. El asesoramiento a medida (estatutos propios, pacto de socios o planificación fiscal) se presupuesta aparte y siempre antes de empezar.',
+    fuentes: [
+      { label: 'Ley 14/2013, de apoyo a los emprendedores, arts. 13 a 16 (PAE, DUE y constitución telemática)', href: BOE_L14_2013 },
+      { label: 'Ley de Sociedades de Capital, art. 4 (capital mínimo)', href: BOE_LSC },
+      { label: 'Ley 18/2022, de creación y crecimiento de empresas', href: 'https://www.boe.es/buscar/act.php?id=BOE-A-2022-15818' },
+      { label: 'Real Decreto 421/2015 (estatutos tipo y escritura estandarizada)', href: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-6520' },
+      { label: 'Convenio del Ministerio de Industria y Turismo con el Consejo General de la Abogacía Española (BOE 5/5/2026)', href: 'https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9786' },
+    ],
+  },
   { id: 'mercantil-pactos-socios', area: 'mercantil', nombre: 'Estatutos, pactos de socios y contratos internos', resumen: 'Redacción y revisión de estatutos, pactos de socios, acuerdos de confidencialidad y otros contratos internos.' },
   { id: 'mercantil-conflictos-socios', area: 'mercantil', preguntaMinima: { label: '¿Qué participación tienes?', opciones: ['Mayoritaria', 'Al 50 %', 'Minoritaria', 'No soy socio (administrador u otro)'] }, nombre: 'Conflictos societarios', resumen: 'Impugnación de acuerdos y defensa de socios minoritarios.', articulos: ['problemas-con-mi-socio-que-hacer-cuando-una-empresa-al-50-se-convierte-en-un-conflicto'], cta: 'Consultar un conflicto con mi socio' },
   { id: 'mercantil-reestructuraciones', area: 'mercantil', nombre: 'Reestructuraciones empresariales', resumen: 'Ampliaciones de capital y compraventa de participaciones.' },

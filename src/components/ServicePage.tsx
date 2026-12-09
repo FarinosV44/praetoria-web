@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import { getPosts } from '@/lib/content';
 import { areas, canalDe, groups, mensajes, whatsapp } from '@/lib/site';
 import { imagen } from '@/lib/imagenes';
@@ -17,7 +18,7 @@ import { PostList } from './PostList';
 // Página propia de un servicio (#6, reutilizable en #7 y #8): problema, a quién va, qué revisamos,
 // cómo trabajamos, documentación orientativa, preguntas frecuentes, guías y fuentes oficiales.
 // Todo sale de src/lib/servicios.ts; aquí no se escribe texto jurídico.
-export function ServicePage({ servicio: s }: { servicio: Servicio }) {
+export function ServicePage({ servicio: s, children }: { servicio: Servicio; children?: ReactNode }) {
   const area = areas.find((a) => a.id === s.area)!;
   const group = groups[area.group];
   const posts = getPosts();
@@ -104,6 +105,9 @@ export function ServicePage({ servicio: s }: { servicio: Servicio }) {
           </div>
         </section>
       )}
+
+      {/* Bloque propio de la página (visual o herramienta), después de las situaciones */}
+      {children}
 
       {s.urgencia && (
         <section className="section section--tight">

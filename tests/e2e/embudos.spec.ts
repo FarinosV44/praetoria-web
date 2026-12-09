@@ -83,8 +83,9 @@ test('Civil y mercantil: recorridos en el área; mercantil separa los impagos de
   await page.goto('/derecho-civil/');
   await expect(page.locator('.journey')).toHaveCount(4);
   await page.goto('/derecho-mercantil/');
-  await expect(page.locator('.journey')).toHaveCount(3);
-  await expect(page.locator('.journey').nth(2).getByRole('link', { name: '¿Es un porte impagado?' })).toHaveAttribute('href', '/reclamacion-portes-impagados/');
+  await expect(page.locator('.journey')).toHaveCount(4);
+  await expect(page.locator('.journey').nth(0).getByRole('link', { name: 'Crear empresa con CIRCE' })).toHaveAttribute('href', '/crear-empresa-valencia/');
+  await expect(page.locator('.journey').nth(3).getByRole('link', { name: '¿Es un porte impagado?' })).toHaveAttribute('href', '/reclamacion-portes-impagados/');
   await page.locator('#mercantil-reclamaciones').getByText('Qué revisamos').click();
   await expect(page.locator('#mercantil-reclamaciones')).toContainText('Transporte y logística');
 });

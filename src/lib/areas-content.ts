@@ -144,6 +144,15 @@ export const areaContent: AreaContent[] = [
     whatsappText: mensajes.mercantil,
     recorridos: [
       {
+        titulo: 'Voy a crear mi empresa',
+        icono: 'maletin',
+        texto: 'Sociedad limitada o alta de autónomo en un solo trámite: somos Punto de Atención al Emprendimiento de la Red CIRCE.',
+        enlaces: [
+          { label: 'Crear empresa con CIRCE', href: '/crear-empresa-valencia/' },
+          { label: 'Pasos y costes de una SL', href: '/constituir-sociedad-limitada-pasos-costes-circe/' },
+        ],
+      },
+      {
         titulo: 'Un conflicto con mi socio',
         icono: 'negociar',
         texto: 'Bloqueos en la junta, acuerdos que perjudican a un socio o una empresa al 50 % que ya no funciona.',
