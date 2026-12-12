@@ -6,7 +6,8 @@ date: 2026-12-12
 category: civil-vivienda
 intencion: "Entender qué es el MASC y cómo cumplir la negociación previa antes de demandar un desahucio por impago"
 imagen: despidos
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 Desde abril de 2025 ya no basta con enviar un burofax reclamando la deuda y presentar la demanda. La Ley Orgánica 1/2025 exige, en la mayoría de los asuntos civiles, haber intentado antes un acuerdo con la otra parte y poder demostrarlo. Es el famoso **MASC**. En los desahucios por impago, hacerlo mal tiene un coste muy concreto: que el juzgado no admita la demanda y haya que empezar de nuevo.

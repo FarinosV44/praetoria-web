@@ -14,7 +14,7 @@ Plan anual de servicios jurídicos para propietarios particulares que alquilan s
 | `/api/contratar/defensa-al-propietario/` | Guarda la contratación y abre Stripe Checkout | 404 con el cobro apagado |
 | `/api/pagos/stripe/` | Avisos de Stripe (webhook), con firma | 404 con el cobro apagado |
 | `/api/colaboracion/` | Solicitudes de agencias, aparte de las consultas | Activa |
-| 4 guías del blog | `que-revisar-antes-de-firmar-contrato-alquiler-vivienda`, `inquilino-no-paga-alquiler-que-hacer-primer-impago`, `masc-desahucio-impago-negociacion-previa`, `revisar-contratos-alquiler-inmobiliaria-administrador-fincas` | **Pendientes de revisión jurídica** (`revision: pendiente`): solo en la previsualización, con aviso y `noindex` |
+| 4 guías del blog | `que-revisar-antes-de-firmar-contrato-alquiler-vivienda`, `inquilino-no-paga-alquiler-que-hacer-primer-impago`, `masc-desahucio-impago-negociacion-previa`, `revisar-contratos-alquiler-inmobiliaria-administrador-fincas` | Revisadas por el despacho (12/12/2026) y publicadas |
 
 ## Dónde se cambia cada cosa
 

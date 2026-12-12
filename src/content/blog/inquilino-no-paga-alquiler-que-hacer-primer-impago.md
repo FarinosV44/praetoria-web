@@ -6,7 +6,8 @@ date: 2026-12-12
 category: civil-vivienda
 intencion: "Saber qué hacer como propietario cuando el inquilino deja de pagar el alquiler"
 imagen: civil-cerradura
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 El primer mes sin cobrar suele llegar con una explicación: un retraso del banco, un cambio de trabajo, «la semana que viene te lo pago». A veces es verdad. Pero lo que hagas en las primeras semanas decide cuánto tardarás en cobrar o en recuperar la vivienda si el impago sigue. Esto es lo que conviene hacer, y lo que no, desde el primer recibo sin pagar.

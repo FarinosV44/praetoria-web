@@ -6,7 +6,8 @@ date: 2026-12-12
 category: civil-vivienda
 intencion: "Saber cómo revisar y preparar contratos de alquiler de vivienda desde una inmobiliaria o una administración de fincas"
 imagen: abogado-reunion-cliente
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 En muchas agencias el contrato de alquiler sale de una plantilla que se actualiza poco. Funciona hasta que un inquilino deja de pagar y el propietario descubre que la fianza no se depositó, que el inventario no está firmado o que una cláusula que parecía protegerle no vale. Esta guía es para inmobiliarias y administradores de fincas que quieren cerrar alquileres con menos sorpresas, y saber cuándo conviene que un abogado mire el contrato.

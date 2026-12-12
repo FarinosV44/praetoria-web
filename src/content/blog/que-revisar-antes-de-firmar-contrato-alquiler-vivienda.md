@@ -6,7 +6,8 @@ date: 2026-12-12
 category: civil-vivienda
 intencion: "Saber qué comprobar en un contrato de alquiler de vivienda antes de firmarlo como propietario"
 imagen: civil-entrega-llaves
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 La mayoría de los problemas con un inquilino se ven venir en el contrato. Una fecha de inicio mal puesta, una fianza sin depositar o un inventario que nadie firmó pesan mucho cuando, meses después, hay que reclamar una deuda o recuperar la vivienda. Esta lista es para el propietario que está a punto de entregar las llaves y quiere firmar con todo en orden.
