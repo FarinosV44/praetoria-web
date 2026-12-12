@@ -8,7 +8,8 @@ intencion: "Saber cómo avisar al Ayuntamiento de El Puig de una acera en mal es
 imagen: monasterio-el-puig
 pieImagen: "Real Monasterio de Santa María de El Puig"
 tags: ["El Puig", "responsabilidad patrimonial", "caídas en la vía pública"]
-revision: pendiente
+revision: revisado
+revisor: "Juan José Farinós Ibáñez"
 ---
 
 En el entorno de la urbanización La Ecológica, en El Puig de Santa Maria, hay tramos de acera que hoy cuesta recorrer con tranquilidad. Los vecinos nos han hecho llegar fotografías de la calle del Músic Rafael Rosell, de la avenida del Músic Julio Ribelles y de su entorno, y lo que se ve en ellas merece la atención del Ayuntamiento antes de que alguien se haga daño.
