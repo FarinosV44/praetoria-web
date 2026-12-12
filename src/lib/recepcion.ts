@@ -14,11 +14,13 @@ import {
   pareceAutomatico, responsable, validarConsulta,
 } from './consulta.ts';
 import { CONTACTO_SEGURO, MOTIVOS, formularioLlamada, validarLlamada } from './llamada.ts';
+import { TIPOS_COLABORADOR, VOLUMENES, validarColaboracion } from './colaboracion.ts';
 import { servicioPorId } from './servicios-indice.ts';
 import { laboral, site } from './site.ts';
 
 export const MAX_CONSULTA = 12000;
 export const MAX_LLAMADA = 6000;
+export const MAX_COLABORACION = 4000;
 
 export type Respuesta = { status: number; headers: Record<string, string>; body: string };
 type Campos = Record<string, unknown>;
@@ -74,6 +76,7 @@ const ROTULOS: Record<string, string> = {
   organismo: 'Organismo', documento: 'Documento', responsable: 'Responsable',
   mensaje: 'Mensaje', descripcion: 'Descripción', cuestionario: 'Resumen del cuestionario',
   origen: 'Página de origen', landing: 'Primera página de la visita',
+  agencia: 'Agencia o administración', tipo: 'Tipo de colaborador', provincia: 'Provincia', volumen: 'Volumen de alquileres',
   utm_source: 'utm_source', utm_medium: 'utm_medium', utm_campaign: 'utm_campaign', id: 'Referencia',
 };
 
@@ -211,6 +214,30 @@ export async function recibirLlamada(tipo: string, crudo: string): Promise<Respu
   return esJson
     ? json(502, { ok: false, error: 'entrega', id: r.id })
     : pagina(502, 'No hemos podido recibir tu solicitud', '<p>Ha fallado la entrega. Inténtalo de nuevo o, si es urgente, llama directamente.</p>');
+}
+
+/**
+ * Colaboración de inmobiliarias y administradores de fincas (Defensa al Propietario). Se distingue de las consultas de
+ * particulares: formulario «colaboracion-inmobiliaria», asunto «COLABORACIÓN» y tipo «colaboracion» en la copia.
+ * No es una consulta jurídica ni genera un expediente.
+ */
+export async function recibirColaboracion(tipo: string, crudo: string): Promise<Respuesta> {
+  const { esJson, campos } = leerCampos(tipo, crudo);
+  if (!campos || !esJson) return json(400, { ok: false, error: 'formato' });
+  if (automatico(campos, true)) return json(200, { ok: true });
+  if (!campos.id) campos.id = randomUUID();
+  const v = validarColaboracion(campos);
+  if (!v.ok) return json(422, { ok: false, error: 'validacion', errores: v.errores });
+  const r = v.data;
+  const datos: Datos = {
+    id: r.id, nombre: r.nombre, agencia: r.agencia, tipo: etiqueta(TIPOS_COLABORADOR, r.tipo), provincia: r.provincia, email: r.email,
+    volumen: etiqueta(VOLUMENES, r.volumen), servicio: 'Defensa al Propietario (colaboración de profesionales)', origen: r.origen, privacidad: 'aceptada',
+  };
+  const asunto = `COLABORACIÓN · ${datos.tipo} · ${r.agencia} (${r.provincia})`;
+  guardarCopia('colaboracion', datos);
+  if (await entregar('colaboracion-inmobiliaria', asunto, datos, r.email)) return json(200, { ok: true, id: r.id });
+  console.error(`colaboracion: fallo al enviar el aviso ${r.id}`);
+  return json(502, { ok: false, error: 'entrega', id: r.id });
 }
 
 /** Límite de tamaño y lectura del cuerpo, común a las dos rutas. */

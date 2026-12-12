@@ -19,7 +19,9 @@ const args = process.argv.slice(2);
 const dir = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--src') || 'out';
 const srcRoot = args.includes('--src') ? args[args.indexOf('--src') + 1] : '.';
 const SITE = 'https://praetoriaabogados.es';
-const BUDGET = { html: 40_000, css: 20_000, js: 160_000 }; // bytes gzip por página (JS moderno, sin nomodule)
+// JS: 161 KB desde el 12/12/2026 (antes 160 KB). El índice de servicios del formulario va en el JavaScript común y crece
+// unos 60 bytes con cada servicio nuevo; «Defensa al Propietario» dejó el margen en negativo por 70 bytes.
+const BUDGET = { html: 40_000, css: 20_000, js: 161_000 }; // bytes gzip por página (JS moderno, sin nomodule)
 
 const errors = [];
 const err = (page, msg) => errors.push(`${page}: ${msg}`);

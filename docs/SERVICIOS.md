@@ -6,7 +6,7 @@ Un servicio es algo concreto que el despacho hace, con un siguiente paso. Las p�
 
 **Texto ampliado** (qué revisamos, proceso, documentación, preguntas y normas citadas): lo redacta la web a partir de lo ya publicado y de fuentes oficiales, y queda *pendiente de revisión* hasta que el despacho lo valide (`revision: 'revisado'`).
 
-Total: 57 servicios.
+Total: 58 servicios.
 
 ## Transporte y logística (10)
 
@@ -56,7 +56,7 @@ Total: 57 servicios.
 | Acoso y vulneración de derechos | `laboral-acoso` | — | [Consultar sobre esto](/contacto/?servicio=laboral-acoso) | revisado |
 | Modificaciones de condiciones y conflictos laborales | `laboral-condiciones` | [Baja laboral de larga duración: cómo dejar tu empresa con indemnización y derecho a paro](/baja-laboral-de-larga-duracion-como-dejar-tu-empresa-con-indemnizacion-y-derecho-a-paro/) | [Consultar sobre esto](/contacto/?servicio=laboral-condiciones) | revisado |
 
-## Civil, herencias y vivienda (8)
+## Civil, herencias y vivienda (9)
 
 | Servicio | id | Artículos relacionados | Siguiente paso | Texto ampliado |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,8 @@ Total: 57 servicios.
 | Responsabilidad civil | `civil-responsabilidad` | — | [Consultar sobre esto](/contacto/?servicio=civil-responsabilidad) | — |
 | Contratos civiles y privados | `civil-contratos` | — | [Consultar sobre esto](/contacto/?servicio=civil-contratos) | — |
 | Herencias, testamentos y sucesiones ([página](/abogado-herencias-valencia/)) | `civil-herencias` | [Herencia: qué hacer paso a paso](/herencia-que-hacer/) | [Consultar mi herencia](/contacto/?servicio=civil-herencias) | revisado |
-| Desahucio por impago de alquiler ([página](/abogado-desahucio-impago-valencia/)) | `civil-desahucio-impago` | [Problemas de ocupación y alquiler en Valencia: qué puede hacer el propietario paso a paso](/ocupacion-alquiler-valencia/)<br>[Nuevo decreto desahucio 2026: cuándo ya no se suspende y qué pueden hacer los propietarios](/nuevo-decreto-2026-desahucio/) | [Consultar un impago de alquiler](/contacto/?servicio=civil-desahucio-impago) | revisado |
+| Desahucio por impago de alquiler ([página](/abogado-desahucio-impago-valencia/)) | `civil-desahucio-impago` | [Mi inquilino no paga el alquiler: qué hacer desde el primer impago](/inquilino-no-paga-alquiler-que-hacer-primer-impago/)<br>[MASC y desahucio por impago: cómo funciona la negociación previa](/masc-desahucio-impago-negociacion-previa/)<br>[Problemas de ocupación y alquiler en Valencia: qué puede hacer el propietario paso a paso](/ocupacion-alquiler-valencia/)<br>[Nuevo decreto desahucio 2026: cuándo ya no se suspende y qué pueden hacer los propietarios](/nuevo-decreto-2026-desahucio/) | [Consultar un impago de alquiler](/contacto/?servicio=civil-desahucio-impago) | revisado |
+| Defensa al Propietario (plan anual) ([página](/defensa-al-propietario/)) | `civil-defensa-propietario` | [Qué revisar antes de firmar un contrato de alquiler de vivienda](/que-revisar-antes-de-firmar-contrato-alquiler-vivienda/)<br>[MASC y desahucio por impago: cómo funciona la negociación previa](/masc-desahucio-impago-negociacion-previa/) | [Ver el plan y el precio](/defensa-al-propietario/) | — |
 | Vivienda, alquileres, desahucios y conflictos vecinales | `civil-vivienda` | [Demanda por alquiler: qué hacer paso a paso si te han demandado (guía clara)](/demanda-contrato-alquiler-que-hacer/)<br>[Problemas de ocupación y alquiler en Valencia: qué puede hacer el propietario paso a paso](/ocupacion-alquiler-valencia/)<br>[Nuevo decreto desahucio 2026: cuándo ya no se suspende y qué pueden hacer los propietarios](/nuevo-decreto-2026-desahucio/)<br>[Registro de alquiler turístico en 2026: qué queda en pie tras las sentencias del Supremo](/registro-alquiler-turistico-2026/)<br>[¿Tienes un apartamento turístico? Qué cambia con el IVA en diciembre y qué trámites debes tener en regla](/apartamentos-turisticos-iva-licencias-obligaciones/) | [Consultar un problema de vivienda](/contacto/?servicio=civil-vivienda) | — |
 | Recursos ante el Tribunal Supremo | `civil-casacion` | [Cómo abordar un recurso de casación civil (y no fracasar en el intento)](/como-abordar-un-recurso-de-casacion-civil-y-no-fracasar-en-el-intento/) | [Consultar sobre esto](/contacto/?servicio=civil-casacion) | — |
 

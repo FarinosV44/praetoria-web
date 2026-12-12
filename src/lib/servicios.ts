@@ -582,7 +582,7 @@ export const servicios: Servicio[] = [
     cta: 'Consultar un impago de alquiler',
     pagina: '/abogado-desahucio-impago-valencia/',
     revision: 'revisado',
-    articulos: ['ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio'],
+    articulos: ['inquilino-no-paga-alquiler-que-hacer-primer-impago', 'masc-desahucio-impago-negociacion-previa', 'ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio'],
     preguntaMinima: { label: '¿Cuántos meses debe?', opciones: ['Uno', 'Dos o tres', 'Más de tres', 'Ya no vive allí'] },
     seo: {
       title: 'Abogado de desahucio por impago en Valencia',
@@ -622,12 +622,26 @@ export const servicios: Servicio[] = [
       { q: '¿Qué necesito para que un abogado revise el caso?', a: 'El contrato, una lista de los meses que no ha pagado y las comunicaciones que hayas tenido con el inquilino. Con eso ya se puede valorar el caso y decirte qué pasos dar. Si te falta algo, consulta igualmente.' },
       { q: '¿Cuánto cuesta un desahucio por impago?', a: 'Depende de si el inquilino se opone, de si hay que llegar al lanzamiento y de si se aplican los requisitos de vulnerabilidad. En el desahucio intervienen abogado y procurador. Te damos un presupuesto por fases antes de empezar.' },
     ],
+    relacionados: ['civil-defensa-propietario'],
     fuentes: [
       { label: 'Ley de Enjuiciamiento Civil, arts. 22.4, 220.2, 437.4, 439 y 440 (desahucio por falta de pago)', href: BOE_LEC },
       { label: 'Ley de Arrendamientos Urbanos, art. 27 (resolución por impago)', href: BOE_LAU },
     ],
   },
-  { id: 'civil-vivienda', area: 'civil', nombre: 'Vivienda, alquileres, desahucios y conflictos vecinales', preguntaMinima: { label: '¿Cuál es tu posición?', opciones: ['Propietario o arrendador', 'Inquilino', 'Comprador o vendedor', 'Vecino o comunidad de propietarios'] }, articulos: ['demanda-contrato-alquiler-que-hacer', 'ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio', 'registro-alquiler-turistico-2026', 'apartamentos-turisticos-iva-licencias-obligaciones'], cta: 'Consultar un problema de vivienda', relacionados: ['civil-desahucio-impago'] },
+  // Plan anual para propietarios (12/12/2026). Página propia con su contratación: src/app/(web)/defensa-al-propietario/
+  // y la oferta en src/lib/defensa-propietario.ts. Aquí solo lo que necesitan el catálogo, el formulario y los listados.
+  {
+    id: 'civil-defensa-propietario',
+    area: 'civil',
+    nombre: 'Defensa al Propietario (plan anual)',
+    resumen: 'Plan anual para propietarios que alquilan su vivienda: contrato preparado o revisado por un abogado y reclamación extrajudicial si hay un impago posterior al alta.',
+    pagina: '/defensa-al-propietario/',
+    siguientePaso: { label: 'Ver el plan y el precio', href: '/defensa-al-propietario/' },
+    cta: 'Contratar Defensa al Propietario',
+    articulos: ['que-revisar-antes-de-firmar-contrato-alquiler-vivienda', 'masc-desahucio-impago-negociacion-previa'],
+    relacionados: ['civil-desahucio-impago'],
+  },
+  { id: 'civil-vivienda', area: 'civil', nombre: 'Vivienda, alquileres, desahucios y conflictos vecinales', preguntaMinima: { label: '¿Cuál es tu posición?', opciones: ['Propietario o arrendador', 'Inquilino', 'Comprador o vendedor', 'Vecino o comunidad de propietarios'] }, articulos: ['demanda-contrato-alquiler-que-hacer', 'ocupacion-alquiler-valencia', 'nuevo-decreto-2026-desahucio', 'registro-alquiler-turistico-2026', 'apartamentos-turisticos-iva-licencias-obligaciones'], cta: 'Consultar un problema de vivienda', relacionados: ['civil-desahucio-impago', 'civil-defensa-propietario'] },
   { id: 'civil-casacion', area: 'civil', nombre: 'Recursos ante el Tribunal Supremo', articulos: ['como-abordar-un-recurso-de-casacion-civil-y-no-fracasar-en-el-intento'] },
 
   // Familia y divorcio ---------------------------------------------------------------------------

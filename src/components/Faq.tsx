@@ -1,8 +1,11 @@
+import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { JsonLd } from './JsonLd';
 
 // Preguntas frecuentes con marcado FAQPage
-export function Faq({ items, title = 'Preguntas frecuentes', children }: { items: { q: string; a: string }[]; title?: string; children?: ReactNode }) {
+export type PreguntaFaq = { q: string; a: string; /** Enlace opcional tras la respuesta (p. ej. a la guía que la amplía) */ enlace?: { href: string; label: string } };
+
+export function Faq({ items, title = 'Preguntas frecuentes', children }: { items: PreguntaFaq[]; title?: string; children?: ReactNode }) {
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -16,6 +19,11 @@ export function Faq({ items, title = 'Preguntas frecuentes', children }: { items
         <details key={i.q}>
           <summary>{i.q}</summary>
           <p>{i.a}</p>
+          {i.enlace && (
+            <p>
+              <Link href={i.enlace.href}>{i.enlace.label}</Link>
+            </p>
+          )}
         </details>
       ))}
       <JsonLd data={ld} />
