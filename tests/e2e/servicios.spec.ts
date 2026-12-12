@@ -47,10 +47,10 @@ test('la portada: objetivos y estrategia, áreas y método; sin retratos ni bloq
   await expect(page.locator('.metodo li')).toHaveCount(4);
   await expect(page.getByText('Quién lleva tu asunto')).toHaveCount(0);
   expect(await page.locator('img[src*="juan-jose"]').count()).toBe(0);
-  // El Puig solo puede aparecer en la dirección real (tarjeta de contacto), no en los mensajes de la portada
+  // El Puig solo puede aparecer en la dirección real (tarjeta de contacto) o en el titular de un artículo del blog, no en los mensajes de la portada
   const mensajes = await page.evaluate(() => {
     const m = document.querySelector('main')!.cloneNode(true) as HTMLElement;
-    m.querySelectorAll('.contactos').forEach((n) => n.remove());
+    m.querySelectorAll('.contactos, .posts-root').forEach((n) => n.remove());
     return m.textContent ?? '';
   });
   expect(mensajes).not.toContain('El Puig');
