@@ -37,7 +37,7 @@ export function BlogIndex({ category }: { category?: CategoryKey }) {
           <p className="lede">
             {cat
               ? area
-                ? <>Artículos prácticos sobre {cat.name.toLowerCase()}. Si necesitas ayuda con un caso, consulta el área de <Link href={`/${area.slug}/`}>{area.name.toLowerCase()}</Link>.</>
+                ? <>Artículos prácticos sobre {cat.name.toLowerCase()}. Si necesitas ayuda con un caso, consulta a nuestros <Link href={`/${area.slug}/`}>{area.ancla ?? area.name.toLowerCase()}</Link>.</>
                 : <>Artículos prácticos sobre {cat.name.toLowerCase()}.</>
               : 'Explicaciones claras sobre los problemas jurídicos que más nos consultan, ordenadas por tema.'}
           </p>

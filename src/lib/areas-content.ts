@@ -73,7 +73,7 @@ export const areaContent: AreaContent[] = [
         'Gerencia y departamentos de tráfico o administración',
       ],
     },
-    servicesTitle: 'Qué hacemos en transporte',
+    servicesTitle: 'Servicios de abogado de transporte y logística en Valencia',
     closing:
       'Una orden de carga bien redactada no elimina todas las responsabilidades, pero permite acreditar cómo se contrató el servicio, exigir el cumplimiento al proveedor y reclamar los perjuicios de una declaración falsa o de una subcontratación irregular.',
     imagen: 'transporte',
@@ -138,7 +138,7 @@ export const areaContent: AreaContent[] = [
       'Conocemos el funcionamiento interno de las empresas, desde pymes familiares hasta estructuras más complejas, y tenemos experiencia real en gestión y en la toma de decisiones. No hablamos desde fuera: hemos estado ahí.',
       'Ofrecemos un acompañamiento completo, ágil y proactivo, tanto para negocios consolidados como para quienes empiezan, combinando el conocimiento legal con la experiencia en logística, relaciones contractuales, estructura societaria y gestión patrimonial.',
     ],
-    servicesTitle: 'Qué hacemos en mercantil',
+    servicesTitle: 'Servicios de abogado mercantil en Valencia',
     closing:
       'Si buscas un abogado que entienda tu empresa como un sistema vivo, que sepa cómo se toman decisiones reales y que te acompañe con visión estratégica, hablemos.',
     imagen: 'mercantil',
@@ -212,7 +212,7 @@ export const areaContent: AreaContent[] = [
       'Como abogado laboralista en Valencia, el despacho asesora a trabajadores y empresas en despidos, reclamaciones salariales, incapacidad permanente, altas médicas, accidentes laborales y cambios en las condiciones de trabajo: desde la primera consulta hasta el acto de conciliación y, si no hay acuerdo, el juicio.',
       'El área laboral del despacho tiene su propio teléfono y su propio WhatsApp, y la atiende una experta en Derecho Laboral. Te explicamos qué se puede hacer, el trabajo que supone y los honorarios antes de empezar, y no prometemos resultados ni indemnizaciones: dependen de los hechos y de las pruebas de cada caso.',
     ],
-    servicesTitle: 'Qué hacemos en laboral',
+    servicesTitle: 'Servicios de abogado laboralista en Valencia',
     closing:
       'No envíes informes médicos ni documentos por el formulario: si hacen falta, te los pediremos por un canal seguro. Si tu asunto es una deuda, una cotización o un embargo de la Seguridad Social, corresponde al área de Hacienda y Seguridad Social.',
     nota: 'Si consultas en nombre de una empresa, indícalo en el formulario. Antes de aceptar cualquier encargo revisamos que no exista un conflicto de intereses con otros clientes del despacho.',
@@ -290,7 +290,7 @@ export const areaContent: AreaContent[] = [
       'En el ámbito civil se resuelven muchas de las situaciones más comunes, y también más delicadas, de la vida: herencias, reclamaciones, contratos, problemas con propiedades, deudas y desacuerdos entre particulares o con la administración.',
       'No ofrecemos soluciones estándar. Analizamos tu caso en profundidad, valoramos las opciones legales y proponemos el camino más eficaz y realista para proteger tus intereses, ya sea mediante negociación, acuerdo o procedimiento judicial.',
     ],
-    servicesTitle: 'Asuntos que llevamos con más frecuencia',
+    servicesTitle: 'Asuntos de derecho civil que más llevamos en Valencia',
     closing:
       'Queremos que tomes decisiones con toda la información, sabiendo que cuentas con un respaldo legal sólido. En derecho civil, como en casi todo, lo importante no es solo tener razón, sino saber cómo defenderla.',
     imagen: 'civil',
@@ -351,7 +351,7 @@ export const areaContent: AreaContent[] = [
       'Abordamos cada asunto de familia con sensibilidad, discreción y una visión práctica orientada a soluciones estables.',
       'Asistimos en divorcios y separaciones, custodia de menores, régimen de visitas, pensión alimenticia y compensatoria, modificación de medidas y patrimonio familiar. Buscamos acuerdos equilibrados que eviten conflictos innecesarios y, cuando no es posible, defendemos con firmeza tus intereses ante los tribunales.',
     ],
-    servicesTitle: 'Qué hacemos en familia',
+    servicesTitle: 'Servicios de abogado de familia en Valencia',
     closing:
       'Te ayudamos a entender tus derechos, poner orden y tomar decisiones seguras. Una separación es una etapa, no una condena, y puede resolverse de forma digna, eficaz y con futuro.',
     imagen: 'familia',
@@ -435,7 +435,7 @@ export const areaContent: AreaContent[] = [
       'Un asunto penal suele empezar de golpe: una detención, una citación del juzgado para dentro de unos días o una denuncia que no esperabas. Lo primero es saber qué derechos tienes y qué fechas hay, y después decidir con información qué conviene hacer.',
       'Atendemos tanto a la persona investigada o acusada como a la víctima que quiere denunciar o reclamar. Antes de aceptar un asunto revisamos que no exista un conflicto de intereses, te explicamos el trabajo que supone y los honorarios, y no prometemos resultados: dependen de los hechos y de las pruebas de cada caso.',
     ],
-    servicesTitle: 'Qué hacemos en penal',
+    servicesTitle: 'Servicios de abogado penalista en Valencia',
     closing:
       'Si estás en peligro o presencias un delito que se está cometiendo, llama al 112. Para todo lo demás, cuéntanos qué ha pasado y qué fechas tienes: la solicitud de llamada no suspende ninguna citación ni ningún plazo.',
     nota: 'No envíes atestados, informes médicos ni otros documentos por el formulario: si hacen falta, te los pediremos por un canal seguro. Atendemos según disponibilidad; no ofrecemos un servicio de guardia permanente.',

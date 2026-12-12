@@ -36,6 +36,10 @@ export function AreaPage({ area }: { area: AreaContent }) {
   const siblings = areasDe(area.group).filter((a) => a.slug !== area.slug);
   const all = area.category ? getPosts().filter((p) => p.category === area.category) : [];
   const isTransport = area.category === 'transporte';
+  // Sin preguntas propias del área, las primeras de sus servicios ya revisados (auditoría DinoRANK: penal no tenía ninguna)
+  const faqs = area.faqs?.length
+    ? area.faqs
+    : serviciosDe(area.id).filter((sv) => sv.revision === 'revisado').flatMap((sv) => sv.faqs?.slice(0, 1) ?? []).slice(0, 6);
   const decaGuides = all.filter((p) => p.deca === 'guia');
   const decaTools = all.filter((p) => p.deca === 'herramienta');
   const others = all.filter((p) => !p.deca);
@@ -173,7 +177,7 @@ export function AreaPage({ area }: { area: AreaContent }) {
           <ServiceList services={serviciosDe(area.id)} defaultCta={area.ctaServicios} />
           <p className="closing">{area.closing}</p>
           {area.nota && <p className="area-note">{area.nota}</p>}
-          {area.faqs && area.faqs.length > 0 && <Faq items={area.faqs} />}
+          {faqs.length > 0 && <Faq items={faqs} />}
 
         </div>
       </section>
