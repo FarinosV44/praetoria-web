@@ -2545,3 +2545,12 @@
 .deca-dudas h3 { margin: 0 0 10px; font-size: 1.05rem; }
 .deca-dudas ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px 24px; }
 @media (min-width: 900px) { .deca-dudas ul { grid-template-columns: repeat(2, 1fr); } }
+
+/* Fotografías dentro de un artículo (verticales) y galería de vistas adicionales */
+.prose .figura-foto { margin: 1.5rem auto; max-width: 620px; }
+.prose .figura-foto img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.prose .figura-foto figcaption,
+.prose .galeria-fotos figcaption { margin-top: 6px; font-size: 0.8rem; color: var(--muted); }
+.prose .galeria-fotos { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 1.5rem 0; }
+.prose .galeria-fotos figure { margin: 0; }
+.prose .galeria-fotos img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin: 0; border-radius: var(--radius); }

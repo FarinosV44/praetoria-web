@@ -101,7 +101,7 @@ export function PostPage({ post }: { post: Post }) {
         {foto && (
           <figure className={`wrap post-figura${foto.origen.tipo === 'deca' ? ' post-figura--captura' : ''}`}>
             <Foto img={foto} sizes="(min-width: 1040px) 960px, 100vw" prioridad ancho={1200} />
-            <figcaption>{creditoDe(foto)}</figcaption>
+            <figcaption>{post.pieImagen ? `${post.pieImagen}. ${creditoDe(foto)}` : creditoDe(foto)}</figcaption>
           </figure>
         )}
 

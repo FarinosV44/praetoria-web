@@ -3214,6 +3214,32 @@
         1600
       ],
       "avif": true
+    },
+    {
+      "id": "monasterio-el-puig",
+      "estado": "publicada",
+      "escena": "Real Monasterio de Santa María de El Puig, fachada con sus torres, para identificar el municipio",
+      "archivo": "ed/real-monasterio-santa-maria-el-puig",
+      "alt": "Fachada del Real Monasterio de Santa María de El Puig, con sus torres de piedra bajo un cielo azul",
+      "foco": "50% 45%",
+      "origen": {
+        "tipo": "commons",
+        "id": "real-monasterio-el-puig-commons",
+        "autor": "Juan Emilio Prades Bel",
+        "url": "https://commons.wikimedia.org/wiki/File:Real_Monasterio_de_Santa_Mar%C3%ADa_del_Puig_o_Real_Monasterio_de_los_Padres_Mercedarios_del_Puig_de_Santa_Mar%C3%ADa,_Valencia.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+        "modificada": "recortada"
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
     }
   ]
 }

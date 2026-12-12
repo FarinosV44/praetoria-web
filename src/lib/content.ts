@@ -38,6 +38,8 @@ const postSchema = z.object({
   intencion: z.string().min(12),
   /** Imagen destacada: id en src/content/imagenes.json. */
   imagen: z.string().optional(),
+  /** Pie propio de la imagen destacada (qué se ve); el crédito se añade detrás. */
+  pieImagen: z.string().min(5).optional(),
   /** Si aún no hay imagen pertinente: qué escena hace falta. Es una tarea editorial, nunca se rellena con otra cualquiera. */
   imagenPendiente: z.string().min(12).optional(),
   /** Revisión jurídica/editorial (#34). «pendiente»: se genera para la previsualización con aviso, noindex y fuera de listados, sitemap y RSS. */
