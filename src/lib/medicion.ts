@@ -10,7 +10,10 @@ export const EVENTOS = [
   // Ampliación: errores de formulario, más clics, tiempo de lectura, rendimiento real y señales de interés
   'form_error', 'email_click', 'file_download', 'internal_click', 'time_on_page', 'text_copy', 'page_print', 'web_vitals', 'not_found', 'consent_granted',
 ] as const;
-export type Evento = (typeof EVENTOS)[number];
+/** Defensa al Propietario: clic en contratar, inicio del pago, alta confirmada y solicitud de colaboración de agencias.
+ *  Solo como tipo, para no añadir nada al JavaScript común de todas las páginas. */
+export type EventoDefensa = 'contratar_click' | 'begin_checkout' | 'alta_confirmada' | 'colaboracion_success';
+export type Evento = (typeof EVENTOS)[number] | EventoDefensa;
 
 const CLAVES = ['area', 'servicio', 'tipo_pagina', 'ubicacion', 'destino', 'landing', 'origen', 'categoria', 'profundidad', 'herramienta', 'tipo', 'campo', 'tiempo', 'metrica', 'valoracion', 'formato'] as const;
 type Clave = (typeof CLAVES)[number];

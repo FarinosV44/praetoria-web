@@ -2506,3 +2506,36 @@
 .red-pae__texto p:last-child { margin-bottom: 0; }
 .red-pae .red-pae__sello { font-weight: 700; color: var(--ink); }
 .red-pae--seccion { margin: 20px 0 0; }
+
+/* Defensa al Propietario: tarjeta de precio, pasos, contratación y avisos */
+.plan-card { padding: clamp(20px, 3vw, 32px); background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--red); border-radius: var(--radius); box-shadow: 0 10px 30px rgb(34 38 42 / 0.08); }
+.plan-card__titulo { margin: 0 0 12px; font-family: var(--serif); font-size: var(--step-1); color: var(--ink); }
+.plan-card .checks { margin: 0 0 12px; }
+.plan-card__no-es { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--ink-2); }
+.plan-precio__importe { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.plan-precio__importe strong { font-family: var(--serif); font-size: clamp(2.4rem, 1.8rem + 2.4vw, 3.4rem); line-height: 1; color: var(--red-dark); }
+.plan-precio__importe span { color: var(--ink-2); }
+.plan-precio__anual { margin: 8px 0 0; font-weight: 600; color: var(--ink); }
+.plan-precio .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.plan-precio__nota { margin: 10px 0 0; }
+@media (min-width: 900px) { .defensa-pasos { grid-template-columns: repeat(3, 1fr); } }
+.defensa-no-es { margin: clamp(20px, 3vw, 32px) 0 0; padding: 16px 20px; background: var(--paper); border-left: 4px solid var(--ink); max-width: none; }
+.defensa .area-seccion { margin-bottom: clamp(32px, 5vw, 48px); }
+.defensa .faq { margin-bottom: clamp(32px, 5vw, 48px); }
+.aviso-pendiente { margin: 12px 0; padding: 12px 16px; background: var(--red-tint); border-left: 4px solid var(--red); color: var(--ink); }
+.contratar-grid { display: grid; gap: clamp(24px, 4vw, 48px); align-items: start; }
+@media (min-width: 1000px) { .contratar-grid { grid-template-columns: 0.95fr 1.05fr; } }
+.contratar-resumen { padding: clamp(20px, 3vw, 28px); background: var(--stone); border-radius: var(--radius); }
+.contratar-resumen h2 { margin-top: 0; }
+.contratar-resumen h3 { margin: 22px 0 8px; font-size: 1.05rem; }
+.contratar-datos { display: grid; gap: 10px; margin: 0; }
+@media (min-width: 560px) { .contratar-datos { grid-template-columns: repeat(2, 1fr); } }
+.contratar-datos div { padding: 12px 14px; background: var(--paper); }
+.contratar-datos dt { font-size: var(--step--1); color: var(--muted); }
+.contratar-datos dd { margin: 2px 0 0; font-weight: 600; }
+.contratar-form h2 { margin-top: 0; }
+.contratar-casillas { display: grid; gap: 14px; margin: 18px 0; }
+.contratar-final { margin-top: 18px; padding: 18px 20px; border: 2px solid var(--ink); border-radius: var(--radius); background: var(--paper); }
+.contratar-final__importe { margin: 0 0 12px; }
+.contratar-final .btn { width: 100%; justify-content: center; }
+.contratar-resumen h2, .contratar-form h2 { font-size: var(--step-2); }

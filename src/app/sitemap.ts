@@ -19,6 +19,8 @@ const STATIC = [
   '/abogado-hacienda-y-seguridad-social-en-valencia/',
   '/abogado-divorcio-horta-nord-valencia/',
   '/calculadora-indemnizacion-despido/',
+  '/defensa-al-propietario/inmobiliarias/',
+  '/defensa-al-propietario/condiciones/',
   '/aviso-legal/',
   '/politica-de-privacidad/',
   '/politica-de-cookies/',

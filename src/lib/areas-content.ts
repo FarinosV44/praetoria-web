@@ -265,6 +265,14 @@ export const areaContent: AreaContent[] = [
   },
   {
     slug: 'derecho-civil',
+    // Plan anual para propietarios (12/12/2026): enlace destacado a su página propia
+    seccion: {
+      id: 'defensa-al-propietario',
+      titulo: 'Defensa al Propietario: tu contrato de alquiler y un abogado si el inquilino deja de pagar',
+      texto: 'Plan anual para propietarios que van a alquilar o ya alquilan su vivienda: un abogado prepara o revisa el contrato y reclama si hay un impago después del alta. 9,90 € al mes, IVA incluido (118,80 € el primer año).',
+      boton: 'Ver el plan y el precio',
+      href: '/defensa-al-propietario/',
+    },
     faqs: [
       { q: "¿Qué plazo hay para aceptar una herencia?", a: "No hay un plazo general para aceptarla, pero cualquier interesado puede pedir al notario que requiera al heredero para que acepte o renuncie en 30 días naturales. Lo que sí corre es el plazo del Impuesto sobre Sucesiones: seis meses desde el fallecimiento, prorrogables si se pide a tiempo." },
       { q: "¿Puedo renunciar a una herencia con deudas?", a: "Sí. La renuncia se hace ante notario y es total: no se puede renunciar solo a las deudas. Otra opción es aceptar a beneficio de inventario, de modo que las deudas solo se pagan con los bienes de la herencia y no con tu patrimonio." },

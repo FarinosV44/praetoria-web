@@ -10,7 +10,7 @@ import { createServer } from 'node:http';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { MAX_CONSULTA, MAX_LLAMADA, recibirConsulta, recibirLlamada } from '../../src/lib/recepcion.ts';
+import { MAX_COLABORACION, MAX_CONSULTA, MAX_LLAMADA, recibirColaboracion, recibirConsulta, recibirLlamada } from '../../src/lib/recepcion.ts';
 
 const [dir = 'out', port = '4400'] = process.argv.slice(2);
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon' };
@@ -56,16 +56,22 @@ createServer(async (req, res) => {
     return res.end('ok');
   }
 
-  if (path === '/api/consulta' || path === '/api/llamada') {
+  const RECEPCION = {
+    '/api/consulta': [MAX_CONSULTA, recibirConsulta],
+    '/api/llamada': [MAX_LLAMADA, recibirLlamada],
+    '/api/colaboracion': [MAX_COLABORACION, recibirColaboracion],
+  };
+  const ruta = path.replace(/\/$/, '');
+  if (RECEPCION[ruta]) {
     if (req.method !== 'POST') {
       res.writeHead(405);
       return res.end();
     }
     const body = await readBody(req);
-    const consulta = path === '/api/consulta';
-    const r = body.length > (consulta ? MAX_CONSULTA : MAX_LLAMADA)
+    const [max, recibir] = RECEPCION[ruta];
+    const r = body.length > max
       ? { status: 413, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ok: false, error: 'tamano' }) }
-      : await (consulta ? recibirConsulta : recibirLlamada)(req.headers['content-type'] ?? '', body.toString());
+      : await recibir(req.headers['content-type'] ?? '', body.toString());
     res.writeHead(r.status, r.headers);
     return res.end(r.body);
   }

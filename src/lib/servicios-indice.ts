@@ -275,6 +275,12 @@ export const indiceServicios: ServicioIndice[] = [
     }
   },
   {
+    "id": "civil-defensa-propietario",
+    "area": "civil",
+    "nombre": "Defensa al Propietario (plan anual)",
+    "pagina": "/defensa-al-propietario/"
+  },
+  {
     "id": "civil-vivienda",
     "area": "civil",
     "nombre": "Vivienda, alquileres, desahucios y conflictos vecinales",

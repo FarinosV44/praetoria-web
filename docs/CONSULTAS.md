@@ -109,3 +109,10 @@ un solo envío a la vez con el mismo id en los reintentos, y confirmación en pa
 aceptado el envío. Aviso fijo: «Solicitud de contacto prioritario, sujeta a disponibilidad. El envío no confirma
 asistencia ni suspende plazos». Nunca se promete atención inmediata ni un plazo de respuesta; para un peligro, 112.
 Pruebas: `scripts/formularios/php.test.mjs` y `tests/e2e/penal.spec.ts`.
+
+## Colaboración de inmobiliarias y administradores de fincas (12/12/2026)
+
+`/defensa-al-propietario/inmobiliarias/` envía a `POST /api/colaboracion` (`recibirColaboracion` en `src/lib/recepcion.ts`, reglas en
+`src/lib/colaboracion.ts`). Se distingue de las consultas de particulares: formulario `colaboracion-inmobiliaria`, asunto
+«COLABORACIÓN · …» y `tipo: colaboracion` en la copia de `~/consultas-web/`. Campos: nombre, agencia, actividad, provincia,
+correo profesional (sin buzones gratuitos), volumen aproximado y privacidad. Mismo antispam y misma confirmación solo tras la entrega.

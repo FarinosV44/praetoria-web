@@ -40,6 +40,10 @@ Se usa la integración existente: el aviso de cookies y `NEXT_PUBLIC_GA_ID`, con
 | `web_vitals` | Rendimiento real: LCP, CLS, INP, FCP y TTFB | `metrica`, `valoracion` (`good`, `needs-improvement`, `poor`), `value` (ms; CLS × 1000), `landing` |
 | `not_found` | Página 404 | `destino` (ruta pedida), `landing` |
 | `consent_granted` | Al aceptar las cookies | `landing` |
+| `contratar_click` | Clic en «Contratar Defensa al Propietario» (docs/DEFENSA-PROPIETARIO.md) | `servicio`, `destino`, `ubicacion`, `landing` |
+| `begin_checkout` | Se abre el pago de Stripe tras guardar la contratación | `servicio` |
+| `alta_confirmada` | Alta confirmada por el aviso firmado de Stripe, una vez por contratación | `servicio` |
+| `colaboracion_success` | Solicitud de colaboración de una agencia aceptada por el servidor | `tipo` |
 
 **Activación.** La propiedad GA4 `G-P31RCWQVVC` está fijada en `src/lib/consentimiento.ts`. `NEXT_PUBLIC_GA_ID` en el build la sustituye y `NEXT_PUBLIC_GA_ID=` (vacía) desactiva el aviso y la medición. gtag se carga solo tras «Aceptar», con el modo de consentimiento v2 (analítica concedida, publicidad denegada); al rechazar después, se retira el permiso en la misma visita. Las páginas vistas (también al navegar sin recargar) y la medición mejorada las añade GA4 por su cuenta. Para ver en los informes de GA4 los parámetros propios, hay que registrarlos como dimensiones personalizadas.
 
