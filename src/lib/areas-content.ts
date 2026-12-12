@@ -344,7 +344,7 @@ export const areaContent: AreaContent[] = [
     group: 'particulares',
     title: 'Abogado de familia en Valencia: custodia y pensiones',
     description:
-      'Abogados de familia en Valencia: divorcio de mutuo acuerdo por 399 € en total, divorcios contenciosos, custodia, pensiones y modificación de medidas. Acuerdos duraderos y defensa firme en juicio.',
+      'Abogados de familia en Valencia: divorcio de mutuo acuerdo por 399 € en total, divorcios contenciosos, custodia, pensiones y modificación de medidas.',
     h1: 'Abogados de familia en Valencia',
     lede: 'Detrás de cada caso hay vínculos personales y decisiones que marcan años. Combinamos rigor técnico con un trato cercano y discreto.',
     intro: [

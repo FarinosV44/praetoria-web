@@ -1,6 +1,6 @@
 ---
 title: "Sanciones del DeCA: guía legal para transportistas y cargadores"
-seoTitle: "Multas del DeCA: cuánto son, quién paga y cómo evitarlas"
+seoTitle: "Multa por no llevar el DECA: cuánto es y quién la paga"
 description: "No llevar el DeCA o llevarlo mal es infracción grave, con multas desde 401 €. Quién responde (cargador, agencia o transportista), qué errores se sancionan y cómo recurrir."
 date: 2026-09-06
 updated: 2026-10-30

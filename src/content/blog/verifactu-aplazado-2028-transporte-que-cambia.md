@@ -1,7 +1,7 @@
 ---
 title: "VeriFactu aplazado al 6 de octubre de 2028: qué cambia para las empresas de transporte"
 seoTitle: "VeriFactu aplazado a 2028: qué cambia en transporte"
-description: "El Real Decreto-ley 43/2026 traslada VeriFactu al 6 de octubre de 2028 para sociedades y autónomos. Qué significa para un transportista o una agencia que factura con TMS y por qué conviene hacerlo junto con la factura electrónica."
+description: "El Real Decreto-ley 43/2026 aplaza VeriFactu al 6 de octubre de 2028. Qué cambia si facturas con TMS y por qué hacerlo junto con la factura electrónica."
 date: 2026-11-28
 category: hacienda
 tags: ["VeriFactu aplazamiento", "Real Decreto-ley 43/2026", "VeriFactu transporte", "TMS facturación", "sistemas informáticos de facturación"]

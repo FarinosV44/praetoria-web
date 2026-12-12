@@ -1,7 +1,7 @@
 ---
 title: "Baja laboral de larga duración: cómo dejar tu empresa con indemnización y derecho a paro"
-seoTitle: "Baja laboral larga duración: indemnización"
-description: "¿Estás de baja laboral de larga duración? Descubre cómo dejar tu empresa con indemnización y sin perder el derecho al paro."
+seoTitle: "Baja de larga duración: cómo salir con indemnización y paro"
+description: "Si llevas tiempo de baja y no puedes volver a tu puesto, irte por tu cuenta te deja sin paro. Cuál es la vía legal para salir con indemnización y cómo negociarla."
 date: 2026-04-22
 updated: 2026-08-20
 category: laboral

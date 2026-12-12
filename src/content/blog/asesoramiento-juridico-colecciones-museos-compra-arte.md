@@ -1,7 +1,7 @@
 ---
 title: "Antes de una gran compra de arte: por qué colecciones y museos necesitan un equipo jurídico"
 seoTitle: "Asesoramiento jurídico en compras de arte para colecciones y museos"
-description: "Patrimonio histórico, exportación e importación, procedencia, blanqueo, derechos de autor y fiscalidad: lo que hay que revisar antes de una compra importante de arte y cómo asesoramos a colecciones y museos."
+description: "Patrimonio histórico, exportación, procedencia, blanqueo, derechos de autor y fiscalidad: qué revisar antes de una compra importante de arte, para colecciones y museos."
 date: 2026-11-09
 category: arte
 tags: ["asesoramiento jurídico arte", "abogado arte Valencia", "compra de arte", "colecciones de arte", "museos", "patrimonio histórico", "due diligence arte", "Praetoria Fine Art"]

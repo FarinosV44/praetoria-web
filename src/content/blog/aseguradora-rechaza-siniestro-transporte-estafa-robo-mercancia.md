@@ -1,7 +1,7 @@
 ---
 title: "La aseguradora rechaza el siniestro de transporte por estafa o robo: cómo reclamar"
 seoTitle: "Aseguradora rechaza el siniestro de transporte: cómo reclamar"
-description: "Suplantaciones de transportistas, cargas desviadas y robos en ruta: por qué las aseguradoras envían cartas de rehúse, cómo se rebaten, qué plazos corren y cómo se reclama cuando el siniestro afecta a varios países."
+description: "Suplantaciones, cargas desviadas y robos en ruta: por qué las aseguradoras rehúsan el siniestro, cómo se rebate la carta de rehúse y qué plazos corren para reclamar."
 date: 2026-10-27
 category: transporte
 deca: guia

@@ -1,7 +1,7 @@
 ---
 title: "Cómo revisar los contratos de alquiler de tus clientes si eres una inmobiliaria"
 seoTitle: "Contratos de alquiler para inmobiliarias: qué revisar"
-description: "Guía para inmobiliarias y administradores de fincas: qué datos y documentos pedir al propietario y al inquilino, qué cláusulas conviene derivar a un abogado y cómo ofrecer la revisión al propietario."
+description: "Para inmobiliarias y administradores de fincas: qué pedir al propietario y al inquilino, qué cláusulas derivar a un abogado y cómo ofrecer la revisión del contrato."
 date: 2026-12-12
 category: civil-vivienda
 intencion: "Saber cómo revisar y preparar contratos de alquiler de vivienda desde una inmobiliaria o una administración de fincas"

@@ -1,7 +1,7 @@
 ---
 title: "Ana Mendieta y Santiago Sierra: el cuerpo, el poder y el mercado, leídos con Foucault, Adorno y Benjamin"
 seoTitle: "Ana Mendieta y Santiago Sierra: arte, cuerpo y poder"
-description: "Dos artistas que recomendamos conocer y coleccionar: Ana Mendieta y Santiago Sierra. Su lugar en las últimas vanguardias, su lectura desde Foucault, Adorno y Benjamin, y qué se compra realmente cuando se compra una performance."
+description: "Ana Mendieta y Santiago Sierra, leídos desde Foucault, Adorno y Benjamin: su lugar en las últimas vanguardias y qué se compra realmente cuando se compra una performance."
 date: 2026-11-10
 category: arte
 tags: ["Ana Mendieta", "Santiago Sierra", "performance", "arte contemporáneo", "Foucault", "Escuela de Frankfurt", "Adorno", "Walter Benjamin", "comprar arte contemporáneo", "Praetoria Fine Art"]

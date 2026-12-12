@@ -1,7 +1,7 @@
 ---
 title: "Cuánto cuesta cumplir la RAP de envases en España"
 seoTitle: "Cuánto cuesta cumplir la RAP de envases en España"
-description: "Cumplir la responsabilidad ampliada del productor de envases tiene tres costes distintos: el servicio de representación o gestión, las contribuciones al sistema colectivo y los gastos de alta. Cómo se calcula cada uno."
+description: "Cumplir la responsabilidad ampliada del productor de envases tiene tres costes: representación, contribuciones al sistema colectivo y alta. Cómo se calcula cada uno."
 date: 2026-11-28
 category: mercantil
 tags: ["coste RAP envases", "precio representante autorizado envases", "Ecoembes tarifas", "sistema colectivo envases", "impuesto envases plástico"]

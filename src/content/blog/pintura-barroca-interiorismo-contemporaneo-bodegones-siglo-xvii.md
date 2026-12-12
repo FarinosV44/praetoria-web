@@ -1,7 +1,7 @@
 ---
 title: "El regreso del barroco: cuando una pintura del siglo XVII transforma un interior contemporáneo"
 seoTitle: "Pintura barroca en interiores contemporáneos: bodegones del XVII"
-description: "Un bodegón de Juan de Arellano, Tomás Yepes o Josefa de Óbidos puede ser la pieza más sorprendente de una casa contemporánea. Cómo integrarlo y qué revisar antes de comprar pintura antigua."
+description: "Un bodegón de Arellano, Yepes o Josefa de Óbidos puede ser la pieza más sorprendente de una casa actual. Cómo integrarlo y qué revisar antes de comprar pintura antigua."
 date: 2026-11-09
 category: arte
 tags: ["pintura barroca", "bodegón siglo XVII", "interiorismo", "arte antiguo", "Juan de Arellano", "Tomás Yepes", "Josefa de Óbidos", "comprar pintura antigua", "Praetoria Fine Art"]

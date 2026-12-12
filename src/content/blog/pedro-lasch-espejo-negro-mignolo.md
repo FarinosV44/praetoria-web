@@ -1,7 +1,7 @@
 ---
 title: "Pedro Lasch y el «Espejo negro»: mirar el arte europeo a través de la colonialidad, con Walter Mignolo"
 seoTitle: "Pedro Lasch, Espejo Negro y Walter Mignolo: arte y colonialidad"
-description: "Arte presente: Pedro Lasch enfrenta esculturas precolombinas a espejos negros donde aparecen pinturas del barroco español y el rostro del espectador. Lo leemos con la teoría descolonial de Walter Mignolo y te contamos qué mirar si quieres coleccionar su obra."
+description: "Pedro Lasch enfrenta esculturas precolombinas a espejos negros con pinturas del barroco español. Lo leemos con Walter Mignolo y te contamos qué mirar para coleccionarlo."
 date: 2026-11-12
 category: arte
 tags: ["Arte presente", "Pedro Lasch", "Espejo Negro", "Black Mirror", "Walter Mignolo", "arte decolonial", "estética decolonial", "colonialidad", "arte contemporáneo mexicano", "Praetoria Fine Art"]

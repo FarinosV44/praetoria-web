@@ -1,7 +1,7 @@
 ---
 title: "Qué salario hay que poner en una oferta de empleo y quién debe informar de la brecha en 2027"
 seoTitle: "Qué salario poner en una oferta de empleo y brecha 2027"
-description: "Desde el 19 de noviembre de 2026 toda oferta de empleo indica la retribución inicial y el convenio. Qué cifra poner, qué no se puede preguntar y qué empresas presentan el informe de brecha antes del 8 de junio de 2027."
+description: "Desde el 19 de noviembre de 2026 las ofertas de empleo indican el salario inicial y el convenio. Qué cifra poner, qué no preguntar y quién presenta el informe de brecha."
 date: 2026-11-28
 category: laboral
 tags: ["salario oferta de empleo", "informe brecha retributiva 2027", "Real Decreto-ley 39/2026", "transparencia retributiva empresas", "registro retributivo"]

@@ -1,7 +1,7 @@
 ---
 title: "Huelga general del 11 de noviembre: ¿cuánto te descuentan del sueldo si la haces? (asalariados y funcionarios)"
 seoTitle: "Huelga general 11N: cuánto te descuentan del sueldo"
-description: "Cuánto se descuenta de la nómina por un día de huelga si trabajas en una empresa privada o eres funcionario, con ejemplos, qué pasa con la paga extra, las vacaciones y la cotización, y qué hacer si te descuentan de más o te sancionan."
+description: "Cuánto te descuentan por un día de huelga en una empresa privada o como funcionario, con ejemplos: paga extra, vacaciones, cotización y qué hacer si te quitan de más."
 date: 2026-11-10
 category: laboral
 tags: ["huelga general 11 noviembre", "cuánto me descuentan por hacer huelga", "descuento nómina huelga", "huelga funcionarios descuento", "huelga general 2026", "derecho de huelga", "abogado laboralista valencia"]

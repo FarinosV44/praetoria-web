@@ -1,7 +1,7 @@
 ---
 title: "Si el DeCA falla o te multan, ¿a quién acudes? Por qué el soporte de tu plataforma importa"
 seoTitle: "Problemas con el DeCA: qué hacer si falla y a quién acudir"
-description: "El QR no abre en una inspección, cambia la matrícula a última hora o llega una sanción. Qué hacer en cada caso y por qué conviene una plataforma DeCA con soporte inmediato de abogados de transporte."
+description: "El QR no abre en una inspección, cambia la matrícula a última hora o llega una sanción: qué hacer en cada caso y por qué conviene una plataforma DeCA con soporte."
 date: 2026-10-27
 category: transporte
 deca: herramienta

@@ -1,7 +1,7 @@
 ---
 title: "¿Necesita mi empresa un representante autorizado de envases en España?"
 seoTitle: "¿Necesito representante autorizado de envases en España?"
-description: "Si tu empresa no está establecida en España y vende aquí productos envasados, necesita representante autorizado para el registro y las declaraciones. Cuándo sí, cuándo no y qué cambió en agosto de 2026."
+description: "Si tu empresa no está en España y vende aquí productos envasados, necesita representante autorizado para el registro y las declaraciones. Cuándo sí, cuándo no y qué cambió."
 date: 2026-11-28
 category: mercantil
 lang: es

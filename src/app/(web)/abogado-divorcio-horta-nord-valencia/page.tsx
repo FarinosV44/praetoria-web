@@ -9,7 +9,7 @@ import { DivorceQuiz } from '@/components/DivorceQuiz';
 export const metadata = buildMetadata({
   title: 'Abogado de divorcio en Valencia: mutuo acuerdo por 399 €',
   description:
-    "Divorcio de mutuo acuerdo en Valencia y l'Horta Nord por 399 € en total (199,50 € por cónyuge), con abogado, procurador e IVA. Pasos, documentos, custodia y modificación de medidas.",
+    "Divorcio de mutuo acuerdo en Valencia y l'Horta Nord por 399 € en total (199,50 € por cónyuge), con abogado, procurador e IVA. Pasos, documentos y custodia.",
   path: '/abogado-divorcio-horta-nord-valencia/',
 });
 

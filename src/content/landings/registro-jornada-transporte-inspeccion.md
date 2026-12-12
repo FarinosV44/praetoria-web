@@ -1,7 +1,7 @@
 ---
 title: "Registro de jornada en empresas de transporte ante una inspección"
 seoTitle: "Registro de jornada en transporte: prepárate para Inspección"
-description: "El tacógrafo no siempre basta como registro de jornada. Revisamos el registro de conductores y del resto de la plantilla antes de una inspección, o la preparamos si ya hay requerimiento."
+description: "El tacógrafo no siempre basta como registro de jornada. Revisamos el registro de conductores y del resto de la plantilla antes de una inspección o con requerimiento."
 h1: "Registro de jornada en vuestra empresa de transporte, antes de que llegue la Inspección"
 lede: "Para empresas de transporte por carretera con conductores asalariados y personal de almacén u oficina. Comparamos el tacógrafo con vuestro registro, cerramos los huecos y, si ya hay requerimiento, preparamos la respuesta."
 antetitulo: "Transporte y laboral"

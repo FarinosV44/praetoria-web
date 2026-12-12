@@ -1,7 +1,7 @@
 ---
 title: "Does my company need a packaging authorised representative in Spain?"
 seoTitle: "Packaging authorised representative in Spain: do you need one?"
-description: "If your company is not established in Spain and places packaged goods on the Spanish market, it needs an authorised representative for registration and annual reports. When it does, when it does not, and what changed in August 2026."
+description: "A company not established in Spain that sells packaged goods here needs an authorised representative. When it does, when not, and what changed in 2026."
 date: 2026-11-28
 category: mercantil
 lang: en

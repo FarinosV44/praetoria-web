@@ -1,7 +1,7 @@
 ---
 title: "Vendo en España mediante un distribuidor: ¿quién declara los envases?"
 seoTitle: "Vendo mediante distribuidor: ¿quién declara los envases?"
-description: "Si un distribuidor o importador español compra y revende tu producto, puede ser él quien tenga que declarar los envases. Cómo se decide, qué cambió en agosto de 2026 y qué poner en el contrato."
+description: "Si un distribuidor o importador español revende tu producto, puede ser él quien declare los envases. Cómo se decide, qué cambió en agosto de 2026 y qué pactar."
 date: 2026-11-28
 category: mercantil
 tags: ["quién declara envases", "distribuidor envases", "productor del producto", "RAP envases", "importador envases"]

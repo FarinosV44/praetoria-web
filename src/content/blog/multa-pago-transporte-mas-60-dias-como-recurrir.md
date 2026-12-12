@@ -1,7 +1,7 @@
 ---
 title: "Multas por pagar el transporte a más de 60 días: cómo se calculan y cómo se recurren"
 seoTitle: "Multa por pagar el transporte a más de 60 días: cómo recurrirla"
-description: "Transportes está sancionando a cargadores, agencias e intermediarios que pagan los portes fuera de plazo. Desde cuándo se cuentan los 60 días, cuánto son las multas y cómo se recurren cuando el retraso no es culpa de quien paga."
+description: "Transportes multa a quien paga los portes después de 60 días. Desde cuándo se cuenta el plazo, cuánto son las multas y cómo se recurren si el retraso no es culpa tuya."
 date: 2026-10-27
 category: transporte
 deca: guia

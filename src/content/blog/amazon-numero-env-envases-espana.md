@@ -1,7 +1,7 @@
 ---
 title: "Amazon España me pide el número ENV de envases: qué es y cómo conseguirlo"
 seoTitle: "Amazon me pide el número ENV de envases: qué hacer"
-description: "El número ENV es tu inscripción en el Registro de Productores de Producto de envases. Por qué lo pide Amazon, qué pasa si no lo tienes y cómo se obtiene si tu empresa no está en España."
+description: "El número ENV es tu inscripción como productor de envases en España. Por qué lo pide Amazon, qué pasa sin él y cómo se obtiene si tu empresa no está en España."
 date: 2026-11-28
 category: mercantil
 lang: es

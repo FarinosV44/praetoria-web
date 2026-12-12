@@ -1,7 +1,7 @@
 ---
 title: "Registro de alquiler turístico en 2026: qué queda en pie tras las sentencias del Supremo"
 seoTitle: "Registro alquiler turístico 2026 tras el Supremo"
-description: "El Supremo anuló en 2026 el Registro Único de Arrendamientos y el número del Registro de la Propiedad. Qué obligaciones siguen vigentes para viviendas turísticas en la Comunitat Valenciana."
+description: "El Supremo anuló en 2026 el Registro Único de Arrendamientos. Qué obligaciones siguen vigentes para viviendas turísticas en la Comunitat Valenciana."
 date: 2026-02-27
 updated: 2026-11-17
 category: civil-vivienda

@@ -1,7 +1,7 @@
 ---
 title: "Un comercial en Francia sin filial: cómo contratarlo y qué riesgo fiscal evitar"
 seoTitle: "Contratar un comercial en Francia sin filial"
-description: "Una empresa española puede contratar en Francia sin crear sociedad, inscribiéndose en la Urssaf como empleador extranjero. Cómo funciona, en qué se diferencia de desplazar y cuándo aparece el establecimiento permanente."
+description: "Una empresa española puede contratar en Francia sin filial, inscrita en la Urssaf como empleador extranjero. Cómo funciona y cuándo aparece el establecimiento permanente."
 date: 2026-11-28
 category: laboral
 tags: ["contratar en Francia sin filial", "Urssaf empresa extranjera", "establecimiento permanente Francia", "comercial en Francia", "Titre Firmes Étrangères"]

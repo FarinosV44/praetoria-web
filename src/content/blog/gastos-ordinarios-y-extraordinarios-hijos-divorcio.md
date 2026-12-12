@@ -1,7 +1,7 @@
 ---
 title: "Gastos ordinarios y extraordinarios de los hijos tras el divorcio: lista con ejemplos"
 seoTitle: "Gastos ordinarios y extraordinarios de los hijos: lista y ejemplos"
-description: "Qué gastos de los hijos entran en la pensión de alimentos y cuáles se pagan aparte: libros, comedor, excursiones, viaje de fin de curso, extraescolares, ortodoncia o carné de conducir. Con lo que dicen los tribunales y cómo evitar el juzgado."
+description: "Qué gastos de los hijos cubre la pensión y cuáles se pagan aparte: excursiones, libros, comedor, extraescolares, ortodoncia o carné. Con ejemplos de los tribunales."
 date: 2026-10-27
 category: familia
 tags: ["pensión de alimentos", "gastos extraordinarios", "divorcio", "custodia", "mediación"]
