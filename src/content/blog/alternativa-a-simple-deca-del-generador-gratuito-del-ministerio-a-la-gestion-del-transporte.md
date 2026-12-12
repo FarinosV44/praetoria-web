@@ -1,7 +1,7 @@
 ---
 title: "Alternativa a SIMPLE DeCA: del generador gratuito del Ministerio a la gestión del transporte"
-seoTitle: "SIMPLE DeCA (SimpleDECA): límites de la app gratis y alternativa"
-description: "SIMPLE DeCA es la app gratuita del Ministerio para el DECA. Qué hace, qué le falta para una empresa de transporte y cuándo compensa pasar a DeCA Profesional."
+seoTitle: "SIMPLE DeCA gratis: límites de la app y la alternativa"
+description: "SIMPLE DeCA (SimpleDECA) es la app gratis del Ministerio para el DECA. Qué hace bien, qué le falta a una empresa de transporte y cuándo compensa otra opción."
 date: 2026-10-12
 updated: 2026-10-23
 category: transporte

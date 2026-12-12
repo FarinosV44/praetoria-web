@@ -7,7 +7,7 @@ import { ColaboracionForm } from '@/components/ColaboracionForm';
 import { LineIcon } from '@/components/Icon';
 
 // Captación de inmobiliarias y administradores de fincas. Sin comisiones ni condiciones comerciales: no están aprobadas.
-const TITULO = 'Inmobiliarias y administradores de fincas: contratos de alquiler revisados por un abogado';
+const TITULO = 'Contratos de alquiler revisados para inmobiliarias y fincas';
 const DESCRIPCION = 'Ofrece a tus propietarios un contrato de alquiler revisado por un abogado y una reclamación si el inquilino deja de pagar. El propietario contrata directamente con Praetoria.';
 
 export const metadata = buildMetadata({ title: TITULO, description: DESCRIPCION, path: DEFENSA.rutas.inmobiliarias });

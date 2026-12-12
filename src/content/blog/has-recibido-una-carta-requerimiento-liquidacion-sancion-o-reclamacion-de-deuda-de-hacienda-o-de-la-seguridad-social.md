@@ -1,5 +1,6 @@
 ---
 title: "¿Has recibido una carta, requerimiento, liquidación, sanción o reclamación de deuda de Hacienda o de la Seguridad Social?"
+seoTitle: "Carta de Hacienda o de la Seguridad Social: qué hacer"
 description: "Recibir una notificación de la Agencia Tributaria (AEAT), de la Tesorería General de la Seguridad Social (TGSS) o del Instituto Nacional de la Seguridad…"
 date: 2026-09-05
 updated: 2026-10-23

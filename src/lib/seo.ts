@@ -26,9 +26,14 @@ type MetaInput = {
   languages?: Partial<Record<'es' | 'en' | 'fr', string>>;
 };
 
+/** Longitud a partir de la cual Google suele cortar el título en el resultado */
+export const TITULO_MAX = 60;
+
 export function pageTitle(title: string) {
-  // Sufijo de marca corto: deja sitio en el resultado de Google al título de cada página
-  return title.includes('Praetoria') ? title : `${title} | Praetoria Abogados`;
+  // Sufijo de marca corto, solo si cabe: un título cortado con «…» pierde clics (auditoría DinoRANK, 12/12/2026)
+  if (title.includes('Praetoria')) return title;
+  const conMarca = `${title} | Praetoria Abogados`;
+  return conMarca.length <= TITULO_MAX ? conMarca : title;
 }
 
 export function buildMetadata({ title, description, path, image: imagenOg,  type = 'website', noindex, revisionPendiente, published, modified, locale = 'es_ES', languages }: MetaInput): Metadata {
