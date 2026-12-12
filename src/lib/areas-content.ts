@@ -426,7 +426,7 @@ export const areaContent: AreaContent[] = [
     slug: 'abogado-penalista-valencia',
     id: 'penal',
     group: 'particulares',
-    title: 'Abogados penalistas en Valencia | Detenciones, citaciones y juicios rápidos',
+    title: 'Abogado penalista en Valencia: detenciones y juicios rápidos',
     description:
       'Asistencia al detenido, citaciones y juicios rápidos, alcoholemias, lesiones, hurtos y estafas. Revisamos tu situación y te explicamos tus derechos y opciones antes de actuar.',
     h1: 'Abogados penalistas en Valencia',

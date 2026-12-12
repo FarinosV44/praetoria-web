@@ -523,7 +523,7 @@ export const servicios: Servicio[] = [
     area: 'civil',
     nombre: 'Herencias, testamentos y sucesiones',
     resumen: 'Aceptación y reparto de herencias, declaración de herederos, conflictos entre herederos e impuestos.',
-    articulos: ['herencia-que-hacer'],
+    articulos: ['herencia-que-hacer', 'herencia-vivienda-hipoteca-pendiente-valencia'],
     cta: 'Consultar mi herencia',
     pagina: '/abogado-herencias-valencia/',
     revision: 'revisado',
@@ -723,7 +723,7 @@ export const servicios: Servicio[] = [
     revision: 'revisado',
     indexable: true,
     seo: {
-      title: 'Citación del juzgado o juicio rápido: qué hacer y cómo preparar la defensa',
+      title: 'Citación del juzgado o juicio rápido: qué hacer',
       h1: 'Me han citado al juzgado: citaciones y juicios rápidos',
       description: 'Has recibido una citación como investigado o para un juicio rápido o por delito leve. Revisamos la citación, la fecha y las opciones de defensa antes de que comparezcas.',
     },

@@ -1,7 +1,7 @@
 ---
 title: "DeCA Profesional supera las 1.000 empresas usuarias y sigue impulsando la digitalización del transporte"
 seoTitle: "DeCA Profesional supera las 1.000 empresas usuarias"
-description: "DeCA Profesional supera las 1.000 empresas usuarias y sigue mejorando su plataforma para impulsar la digitalización documental del transporte."
+description: "DeCA Profesional (decaprofesional.es) supera las 1.000 empresas usuarias. Qué ofrece la plataforma para generar el DECA y cómo probarla con 3 DeCA gratis."
 date: 2026-10-15
 updated: 2026-10-23
 category: transporte

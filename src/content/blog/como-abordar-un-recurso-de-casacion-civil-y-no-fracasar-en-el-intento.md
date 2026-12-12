@@ -1,5 +1,6 @@
 ---
 title: "Cómo abordar un recurso de casación civil (y no fracasar en el intento)"
+seoTitle: "Recurso de casación civil: cómo abordarlo sin fracasar"
 description: "El recurso de casación civil es, probablemente, una de las fases más exigentes del proceso judicial."
 date: 2026-04-15
 updated: 2026-09-08

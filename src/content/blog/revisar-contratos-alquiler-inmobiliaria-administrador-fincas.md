@@ -1,6 +1,6 @@
 ---
 title: "Cómo revisar los contratos de alquiler de tus clientes si eres una inmobiliaria"
-seoTitle: "Contratos de alquiler para inmobiliarias: qué revisar y cuándo derivar"
+seoTitle: "Contratos de alquiler para inmobiliarias: qué revisar"
 description: "Guía para inmobiliarias y administradores de fincas: qué datos y documentos pedir al propietario y al inquilino, qué cláusulas conviene derivar a un abogado y cómo ofrecer la revisión al propietario."
 date: 2026-12-12
 category: civil-vivienda
