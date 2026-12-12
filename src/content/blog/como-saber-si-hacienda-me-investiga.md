@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo saber si Hacienda me está investigando? Las pistas que puedes consultar tú mismo"
 seoTitle: "Cómo saber si Hacienda me investiga: Carpeta Ciudadana y otras pistas"
-description: "Paso a paso para comprobar en Mi Carpeta Ciudadana qué organismos han consultado tus datos, cómo buscarte en el BOE y qué hacer si Hacienda o la Seguridad Social te investigan. Consejos de abogados expertos."
+description: "Cómo saber si Hacienda te está investigando: qué ver en Mi Carpeta Ciudadana, cómo buscarte en el BOE y qué hacer si Hacienda o la Seguridad Social te investigan."
 date: 2026-11-06
 category: hacienda
 tags: ["cómo saber si hacienda me investiga", "hacienda me investiga", "mi carpeta ciudadana", "intercambios entre administraciones", "inspección de hacienda", "comprobación tributaria", "notificación hacienda boe", "abogado hacienda valencia"]

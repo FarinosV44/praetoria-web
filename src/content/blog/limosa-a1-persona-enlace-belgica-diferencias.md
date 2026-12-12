@@ -1,7 +1,7 @@
 ---
 title: "Limosa, A1 y persona de enlace: qué es cada cosa al desplazar trabajadores a Bélgica"
 seoTitle: "Limosa, A1 y persona de enlace en Bélgica: diferencias"
-description: "Para trabajar en Bélgica hacen falta la declaración Limosa, una persona de enlace y el certificado A1, y en obras grandes Checkinatwork. Qué es cada trámite, quién lo pide y qué exenciones hay."
+description: "Para trabajar en Bélgica hacen falta Limosa, una persona de enlace y el A1, y en obras grandes Checkinatwork. Qué es cada trámite, quién lo pide y qué exenciones hay."
 date: 2026-11-28
 category: laboral
 tags: ["Limosa Bélgica", "certificado A1", "persona de enlace Bélgica", "Checkinatwork", "desplazamiento trabajadores Bélgica"]

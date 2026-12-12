@@ -1,7 +1,7 @@
 ---
 title: "¿Tienes un apartamento turístico? Qué cambia con el IVA en diciembre y qué trámites debes tener en regla"
 seoTitle: "IVA apartamentos turísticos diciembre 2026"
-description: "Desde el 1 de diciembre de 2026 el alquiler turístico de hasta 30 noches tributa al 10 % de IVA. Facturas, modelo 303, licencia en la Comunitat Valenciana, SES.HOSPEDAJES y quién puede gestionarlo por ti."
+description: "Desde el 1 de diciembre de 2026 el alquiler turístico de hasta 30 noches tributa al 10 % de IVA. Facturas, modelo 303, licencia en la Comunitat Valenciana y SES.HOSPEDAJES."
 date: 2026-11-17
 category: civil-vivienda
 tags: ["IVA apartamentos turísticos", "nuevo IVA alquiler turístico 2026", "licencia apartamento turístico Valencia", "SES.HOSPEDAJES", "registro de viajeros", "gestión apartamentos turísticos", "abogado apartamentos turísticos Valencia"]

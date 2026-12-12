@@ -1,7 +1,7 @@
 ---
 title: "MASC y desahucio por impago: cómo funciona la negociación previa"
 seoTitle: "MASC en el desahucio por impago: la negociación previa explicada"
-description: "Qué exige la Ley Orgánica 1/2025 antes de demandar un desahucio por impago: cuándo procede el MASC, qué se negocia, cómo se acredita y en qué se diferencia del requerimiento de pago."
+description: "Qué exige la LO 1/2025 antes de demandar un desahucio por impago: cuándo procede el MASC, qué se negocia, cómo se acredita y en qué se diferencia del requerimiento."
 date: 2026-12-12
 category: civil-vivienda
 intencion: "Entender qué es el MASC y cómo cumplir la negociación previa antes de demandar un desahucio por impago"

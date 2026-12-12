@@ -1,7 +1,7 @@
 ---
 title: "Plan de movilidad sostenible al trabajo para centros logísticos e industriales en Valencia"
 seoTitle: "Plan de movilidad sostenible al trabajo en Valencia"
-description: "Centros con más de 200 personas o 100 por turno necesitan un plan de movilidad sostenible al trabajo negociado con la plantilla. Lo preparamos para centros logísticos e industriales de Valencia, también si el plazo ya ha pasado."
+description: "Centros con más de 200 personas o 100 por turno necesitan un plan de movilidad sostenible negociado con la plantilla. Lo preparamos para centros logísticos de Valencia."
 h1: "Plan de movilidad sostenible al trabajo para vuestro centro"
 lede: "Para centros logísticos e industriales de la provincia de Valencia con más de 200 personas o 100 por turno. Preparamos el plan, lo negociamos con la representación de la plantilla y os ayudamos a cumplir aunque la fecha ya haya pasado."
 antetitulo: "Laboral para empresas"

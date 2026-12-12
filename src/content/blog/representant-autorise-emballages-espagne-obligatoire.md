@@ -1,7 +1,7 @@
 ---
 title: "Mon entreprise doit-elle désigner un représentant autorisé pour ses emballages en Espagne ?"
 seoTitle: "Mandataire emballages en Espagne : est-il obligatoire ?"
-description: "Une entreprise non établie en Espagne qui y met des produits emballés sur le marché doit désigner un représentant autorisé pour l'inscription et les déclarations. Quand oui, quand non, et ce qui a changé en août 2026."
+description: "Une entreprise non établie en Espagne qui y vend des produits emballés doit désigner un représentant autorisé. Quand oui, quand non, et ce qui a changé en août 2026."
 date: 2026-11-28
 category: mercantil
 lang: fr

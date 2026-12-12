@@ -2539,3 +2539,9 @@
 .contratar-final__importe { margin: 0 0 12px; }
 .contratar-final .btn { width: 100%; justify-content: center; }
 .contratar-resumen h2, .contratar-form h2 { font-size: var(--step-2); }
+
+/* Transporte: dudas más buscadas sobre el DECA */
+.deca-dudas { margin: 0 0 clamp(24px, 4vw, 36px); padding: 18px 20px; background: var(--paper); border-left: 4px solid var(--red); }
+.deca-dudas h3 { margin: 0 0 10px; font-size: 1.05rem; }
+.deca-dudas ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px 24px; }
+@media (min-width: 900px) { .deca-dudas ul { grid-template-columns: repeat(2, 1fr); } }

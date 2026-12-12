@@ -1,7 +1,7 @@
 ---
 title: "Desplazar trabajadores a Italia: cómo organizar el proyecto y su documentación"
 seoTitle: "Desplazar trabajadores a Italia: guía para empresas"
-description: "Cómo preparar el desplazamiento de trabajadores a Italia: comunicación UNI_DISTACCO_UE y sus plazos, certificado A1, documentación en italiano, referentes en Italia y coordinación con el cliente."
+description: "Desplazar trabajadores a Italia: comunicación UNI_DISTACCO_UE y sus plazos, certificado A1, documentación en italiano y referentes en Italia."
 date: 2026-11-17
 category: laboral
 tags: ["desplazar trabajadores a Italia", "UNI_DISTACCO_UE", "distacco transnazionale", "certificado A1", "referente en Italia", "desplazamiento de trabajadores", "empresas españolas en Italia"]

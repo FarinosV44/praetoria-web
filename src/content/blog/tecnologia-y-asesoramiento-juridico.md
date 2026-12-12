@@ -1,7 +1,7 @@
 ---
 title: "Tecnología y asesoramiento jurídico para hacer crecer tu negocio"
 seoTitle: "Tecnología y asesoramiento jurídico para hacer crecer tu negocio"
-description: "Cómo combinamos Praetoria Jurídica y Praetoria Tecnológica para que tu negocio dedique menos tiempo a tareas manuales: web y SEO local, gestión de clientes, firma electrónica, cobros y contratos adaptados."
+description: "Praetoria Jurídica y Praetoria Tecnológica juntas: web y SEO local, gestión de clientes, firma electrónica, cobros y contratos para que tu negocio pierda menos tiempo."
 date: 2026-11-11
 category: mercantil
 tags: ["tecnología para empresas", "automatizar tareas negocio", "asesoramiento jurídico empresas valencia", "contratos para empresas", "firma electrónica", "whatsapp con ia para empresas", "praetoria tecnológica"]

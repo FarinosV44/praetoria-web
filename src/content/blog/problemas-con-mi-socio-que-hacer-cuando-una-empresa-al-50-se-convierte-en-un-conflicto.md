@@ -1,6 +1,6 @@
 ---
 title: "Problemas con mi socio: qué hacer cuando una empresa al 50% se convierte en un conflicto"
-seoTitle: "Problemas con mi socio al 50 %: qué hacer"
+seoTitle: "Socio conflictivo al 50 %: qué hacer si bloquea la empresa"
 description: "Qué hacer cuando un socio al 50 % bloquea la empresa: las opciones para salir del conflicto, explicadas por un despacho de Valencia."
 date: 2026-08-20
 updated: 2026-10-23

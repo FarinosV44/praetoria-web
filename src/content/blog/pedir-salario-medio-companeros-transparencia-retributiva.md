@@ -1,7 +1,7 @@
 ---
 title: "Ya puedes pedir a tu empresa cuánto cobran de media quienes hacen tu mismo trabajo"
 seoTitle: "Pedir el salario medio de tus compañeros: cómo"
-description: "Desde el 19 de noviembre de 2026 puedes pedir por escrito el sueldo medio, por sexo, de quienes hacen tu mismo trabajo. Plazos, qué datos te deben dar, modelo de solicitud y qué hacer si descubres una diferencia."
+description: "Desde el 19 de noviembre de 2026 puedes pedir el sueldo medio, por sexo, de quienes hacen tu trabajo. Plazos, qué datos te deben dar, modelo de solicitud y qué hacer después."
 date: 2026-11-22
 category: laboral
 tags: ["transparencia retributiva", "Real Decreto-ley 39/2026", "salario medio mismo trabajo", "brecha salarial", "igualdad retributiva", "derecho de información salarial", "abogado laboralista Valencia"]

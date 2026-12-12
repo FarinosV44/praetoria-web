@@ -1,7 +1,7 @@
 ---
 title: "Qué es un Punto de Atención al Emprendimiento (PAE) y qué puede hacer por tu empresa"
 seoTitle: "Punto de Atención al Emprendimiento (PAE): qué es y qué hace"
-description: "Un PAE tramita por CIRCE la creación de tu empresa o tu alta de autónomo en un solo documento, y esa tramitación es gratuita. Qué hace y cuándo te conviene uno que sea despacho de abogados."
+description: "Un PAE tramita por CIRCE la creación de tu empresa o tu alta de autónomo en un solo documento y gratis. Qué hace y cuándo te conviene que sea un despacho."
 date: 2026-12-09
 category: mercantil
 intencion: "Entender qué es un PAE y qué trámites de creación o cierre de empresa puede hacer"

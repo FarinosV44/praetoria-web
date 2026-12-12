@@ -1,7 +1,7 @@
 ---
 title: "Factura electrónica obligatoria entre empresas para transportistas y agencias"
 seoTitle: "Factura electrónica obligatoria en transporte: fechas"
-description: "La factura electrónica entre empresas es obligatoria desde el 6 de octubre de 2027 con más de 8 millones de volumen de operaciones y desde el 6 de octubre de 2028 para el resto. Qué supone para un transportista o una agencia con TMS."
+description: "Factura electrónica obligatoria entre empresas: desde octubre de 2027 con más de 8 millones de facturación y desde octubre de 2028 el resto. Qué supone si facturas con TMS."
 h1: "Factura electrónica entre empresas en vuestra agencia o transporte"
 lede: "Para transportistas, agencias de transporte y operadores logísticos que facturan a cargadores y a otras empresas. Os decimos desde cuándo estáis obligados y qué tiene que cambiar en vuestro TMS y en los contratos."
 antetitulo: "Transporte y facturación"

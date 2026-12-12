@@ -1,7 +1,7 @@
 ---
 title: "Plan de movilidad sostenible al trabajo: el plazo acaba el 5 de diciembre de 2026. ¿Y después?"
 seoTitle: "Plan de movilidad sostenible: plazo 5 de diciembre de 2026"
-description: "Los centros con más de 200 personas o 100 por turno deben tener plan de movilidad sostenible al trabajo el 5 de diciembre de 2026. Qué pasa si no llegáis, cómo se negocia y qué medidas encajan en un centro logístico."
+description: "El plan de movilidad sostenible debía estar el 5 de diciembre de 2026 en centros de más de 200 personas. Qué pasa si no llegáis, cómo se negocia y qué medidas encajan."
 date: 2026-11-28
 category: laboral
 tags: ["plan de movilidad sostenible al trabajo", "Ley 9/2025", "plazo 5 diciembre 2026", "centro logístico Valencia", "Real Decreto-ley 7/2026"]

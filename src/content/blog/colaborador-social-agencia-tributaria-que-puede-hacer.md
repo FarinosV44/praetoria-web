@@ -1,7 +1,7 @@
 ---
 title: "Colaborador social de la Agencia Tributaria: qué puede hacer por ti un despacho autorizado"
 seoTitle: "Colaborador social de la Agencia Tributaria: qué puede hacer"
-description: "Un colaborador social puede presentar en tu nombre declaraciones, recursos y escritos ante Hacienda. En Praetoria contamos con profesionales adheridos al convenio y con fiscalistas."
+description: "Un colaborador social puede presentar en tu nombre declaraciones, recursos y escritos ante Hacienda. En Praetoria hay profesionales adheridos al convenio y fiscalistas."
 date: 2026-12-09
 category: hacienda
 intencion: "Saber qué es un colaborador social de la Agencia Tributaria y qué trámites puede hacer en tu nombre"

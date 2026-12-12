@@ -1,7 +1,7 @@
 ---
 title: "Autoliquidación de la TVA en obras y montajes en Francia: cuándo factura sin TVA una empresa española"
 seoTitle: "TVA en obras en Francia: autoliquidación o alta"
-description: "Una empresa española que hace una obra o un montaje en Francia para un cliente con número de TVA francés factura sin TVA: autoliquida el cliente. Cuándo hay que darse de alta y qué hace un mandatario."
+description: "Si haces una obra o un montaje en Francia para un cliente con TVA francés, facturas sin TVA y la autoliquida el cliente. Cuándo hay que darse de alta y qué hace un mandatario."
 date: 2026-11-28
 category: hacienda
 tags: ["TVA Francia obras", "autoliquidación TVA Francia", "empresa española Francia IVA", "representante fiscal Francia", "subcontratación obras Francia"]

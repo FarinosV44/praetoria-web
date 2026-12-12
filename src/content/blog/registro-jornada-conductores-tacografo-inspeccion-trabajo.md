@@ -1,7 +1,7 @@
 ---
 title: "Registro de jornada de conductores: por qué el tacógrafo no siempre basta ante la Inspección"
 seoTitle: "Registro de jornada de conductores y tacógrafo"
-description: "El tacógrafo registra la conducción, pero la Inspección de Trabajo puede pedir el registro de jornada completo. Qué hay que registrar en una empresa de transporte, cuánto se conserva y cómo prepararse."
+description: "El tacógrafo registra la conducción, pero la Inspección de Trabajo puede pedir el registro de jornada completo. Qué registrar en transporte y cuánto conservarlo."
 date: 2026-11-28
 category: transporte
 tags: ["registro de jornada transporte", "tacógrafo registro jornada", "inspección de trabajo transporte", "trabajadores móviles", "horas extraordinarias conductores"]

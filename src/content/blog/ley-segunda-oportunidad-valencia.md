@@ -1,7 +1,7 @@
 ---
 title: "Ley de la segunda oportunidad en Valencia: quién puede cancelar sus deudas y cómo hacerlo"
 seoTitle: "Ley de la segunda oportunidad en Valencia: requisitos y pasos (2026)"
-description: "Qué es la ley de la segunda oportunidad, quién puede pedirla, qué deudas se cancelan (también con Hacienda y la Seguridad Social), qué pasa con tu casa y cómo se tramita paso a paso en Valencia."
+description: "Ley de la segunda oportunidad en Valencia: requisitos, qué deudas se cancelan (también con Hacienda y la Seguridad Social), qué pasa con tu casa y los pasos."
 date: 2026-11-05
 category: civil-vivienda
 tags: ["ley de la segunda oportunidad", "ley segunda oportunidad valencia", "cancelar deudas", "exoneración del pasivo insatisfecho", "abogado segunda oportunidad valencia", "deudas hacienda seguridad social", "concurso persona física", "autónomos deudas"]

@@ -1,6 +1,6 @@
 ---
 title: "DECA para agencias de transporte: subcontratación, obligaciones y sanciones"
-seoTitle: "DECA en agencias: quién responde al subcontratar"
+seoTitle: "Subcontratación de transportistas y DECA: quién responde"
 description: "Si eres agencia y subcontratas, puedes ser el cargador contractual del DECA. De qué datos respondes, qué sanciones hay y cómo protegerte en la orden de carga."
 date: 2026-09-07
 updated: 2026-10-25

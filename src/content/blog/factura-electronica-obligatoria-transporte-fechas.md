@@ -1,7 +1,7 @@
 ---
 title: "Factura electrónica obligatoria en transporte: fechas reales y qué revisar en el TMS"
 seoTitle: "Factura electrónica obligatoria en transporte: fechas"
-description: "La factura electrónica entre empresas es obligatoria desde el 6 de octubre de 2027 con más de 8 millones de volumen de operaciones y desde el 6 de octubre de 2028 para el resto. Qué supone para transportistas y agencias."
+description: "Factura electrónica entre empresas: obligatoria desde octubre de 2027 con más de 8 millones de facturación y desde octubre de 2028 el resto. Qué supone en el transporte."
 date: 2026-11-28
 category: transporte
 tags: ["factura electrónica obligatoria transporte", "Ley Crea y Crece", "Real Decreto 238/2026", "Orden HAC/1028/2026", "TMS factura electrónica"]

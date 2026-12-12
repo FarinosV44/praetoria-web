@@ -1,7 +1,7 @@
 ---
 title: "Cómo proteger legalmente tu empresa de transporte: contratos, condiciones y claves para evitar problemas"
-seoTitle: "Proteger empresa transporte: guía legal"
-description: "Descubre cómo proteger tu empresa de transporte con contratos sólidos y condiciones claras que eviten impagos y conflictos legales."
+seoTitle: "Proteger tu empresa de transporte: contratos y condiciones"
+description: "Los contratos, órdenes de carga y condiciones generales que protegen a una empresa de transporte frente a impagos, daños en la mercancía y conflictos con clientes."
 date: 2026-04-15
 updated: 2026-10-23
 category: transporte

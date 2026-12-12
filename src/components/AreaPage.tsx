@@ -19,6 +19,18 @@ import { Faq } from './Faq';
 import { RedPaeBloque } from './RedPaeBloque';
 import { serviceLd } from '@/lib/seo';
 
+
+const DUDAS_DECA = [
+  { slug: 'alternativa-a-simple-deca-del-generador-gratuito-del-ministerio-a-la-gestion-del-transporte', label: 'SIMPLE DeCA, la app gratis del Ministerio: límites y alternativa' },
+  { slug: 'existe-una-plataforma-del-ministerio-para-crear-el-deca', label: '¿Hay un DECA gratis del Ministerio? Dónde está y cómo darte de alta' },
+  { slug: 'deca-para-empresas-cargadoras-obligaciones-del-departamento-de-logistica-y-como-cumplir-en-2026', label: 'Quién es el cargador contractual en el DECA' },
+  { slug: 'quien-debe-hacer-el-deca-el-cargador-o-el-transportista-que-ocurre-en-una-inspeccion-y-que-pasa-si-cada-parte-utiliza-una-plataforma-diferente', label: '¿Quién hace el DECA: el cargador o el transportista?' },
+  { slug: 'deca-obligatorio-en-2026-guia-legal-para-transportistas-y-cargadores', label: 'Multas por no llevar el DECA' },
+  { slug: 'deca-con-varios-lugares-de-carga-y-descarga-que-dice-la-ley-y-como-hacerlo-correctamente', label: 'DECA con varios lugares de carga y descarga' },
+  { slug: 'aplicacion-movil-para-generar-deca', label: 'App para hacer el DECA desde el móvil' },
+  { slug: 'software-deca-comparativa-programas-y-precios', label: 'Comparativa de programas para el DECA y sus precios' },
+] as const;
+
 export function AreaPage({ area }: { area: AreaContent }) {
   const group = groups[area.group];
   const siblings = areasDe(area.group).filter((a) => a.slug !== area.slug);
@@ -175,6 +187,17 @@ export function AreaPage({ area }: { area: AreaContent }) {
                 Desde el 5 de octubre de 2026 el documento de control del transporte de mercancías por carretera debe ser
                 digital. Estas guías explican quién debe hacerlo, qué riesgos asume cada parte y cómo organizarlo.
               </p>
+              {/* Las dudas con más búsquedas en Search Console, con anclajes descriptivos (auditoría DinoRANK, 12/12/2026) */}
+              <nav className="deca-dudas" aria-label="Dudas frecuentes sobre el DECA">
+                <h3>Las dudas más buscadas</h3>
+                <ul>
+                  {DUDAS_DECA.filter((d) => all.some((p) => p.slug === d.slug)).map((d) => (
+                    <li key={d.slug}>
+                      <Link href={`/${d.slug}/`}>{d.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
               <div className="deca-cols">
                 <div>
                   <h3>Guías legales</h3>

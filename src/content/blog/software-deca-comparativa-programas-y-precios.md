@@ -1,7 +1,7 @@
 ---
 title: "Software DeCA: comparativa de 11 programas y sus precios"
 seoTitle: "Software DeCA 2026: comparativa de 11 programas con precios"
-description: "Comparamos 11 programas para generar el DeCA, del gratuito del Ministerio a los módulos de ERP, con sus precios, el coste real según tu volumen y por qué DeCA Profesional es la herramienta más completa."
+description: "Comparamos 11 programas para el DeCA, del gratuito del Ministerio a los módulos de ERP: precios, coste real según tu volumen y cuál conviene a cada empresa."
 date: 2026-10-27
 category: transporte
 deca: guia

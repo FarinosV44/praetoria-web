@@ -1,7 +1,7 @@
 ---
 title: "EUDR y muebles de madera: qué tiene que hacer un importador antes del 30 de diciembre de 2026"
 seoTitle: "EUDR muebles de madera: qué hacer antes del 30 de diciembre"
-description: "Desde el 30 de diciembre de 2026, quien importa muebles de madera a la UE necesita la geolocalización de la madera, evaluar el riesgo y presentar una declaración de diligencia debida. Qué cambia para importadores y distribuidores."
+description: "Desde el 30 de diciembre de 2026, importar muebles de madera a la UE exige geolocalizar la madera, evaluar el riesgo y presentar la declaración de diligencia debida."
 date: 2026-11-28
 category: mercantil
 tags: ["EUDR muebles", "reglamento deforestación madera", "diligencia debida EUDR", "importador muebles", "Reglamento (UE) 2023/1115"]

@@ -1,7 +1,7 @@
 ---
 title: "Contratar a un comercial o técnico en Francia sin abrir filial"
 seoTitle: "Contratar en Francia sin filial: cómo hacerlo bien"
-description: "Una empresa española puede contratar a una persona que trabaja en Francia sin crear sociedad allí. Revisamos el alta como empleador extranjero, el contrato y el riesgo de establecimiento permanente."
+description: "Una empresa española puede contratar a alguien que trabaja en Francia sin crear sociedad. Revisamos el alta como empleador extranjero, el contrato y el riesgo fiscal."
 h1: "Queréis contratar a alguien en Francia sin abrir filial"
 lede: "Para empresas españolas que necesitan un comercial, un técnico o un equipo pequeño en Francia antes de montar una sociedad. Revisamos qué fórmula encaja y coordinamos el alta, el contrato y las cotizaciones."
 antetitulo: "Laboral internacional"

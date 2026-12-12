@@ -1,7 +1,7 @@
 ---
 title: "Declaración anual de envases: plazo, qué se declara y qué hacer con un ejercicio pendiente"
 seoTitle: "Declaración anual de envases: plazo y ejercicios pendientes"
-description: "Los envases de 2026 se declaran del 2 de enero al 31 de marzo de 2027, y este año con una particularidad: el cambio de definición de productor del 12 de agosto. Qué hacer si hay años sin declarar."
+description: "Los envases de 2026 se declaran del 2 de enero al 31 de marzo de 2027, con el cambio de definición de productor del 12 de agosto. Qué hacer si hay años sin declarar."
 date: 2026-11-28
 category: mercantil
 tags: ["declaración anual envases", "Registro de Productores de Producto", "31 de marzo envases", "regularización envases", "RAP envases"]

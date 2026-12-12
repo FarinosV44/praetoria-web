@@ -1,7 +1,7 @@
 ---
 title: "Amazon Espagne demande notre numéro ENV d'emballages : de quoi s'agit-il et comment l'obtenir"
 seoTitle: "Numéro ENV Amazon Espagne : que faire ?"
-description: "Le numéro ENV est votre inscription au registre espagnol des producteurs, section emballages. Pourquoi Amazon le demande, ce qui se passe sans lui et comment l'obtenir quand l'entreprise n'est pas établie en Espagne."
+description: "Le numéro ENV est votre inscription au registre espagnol des producteurs d'emballages. Pourquoi Amazon le demande et comment l'obtenir sans être établi en Espagne."
 date: 2026-11-28
 category: mercantil
 lang: fr

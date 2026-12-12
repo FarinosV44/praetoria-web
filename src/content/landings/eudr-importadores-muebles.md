@@ -1,7 +1,7 @@
 ---
 title: "Reglamento europeo de deforestación (EUDR) para importadores de muebles"
 seoTitle: "EUDR para importadores de muebles: qué hacer antes de 2027"
-description: "Si importáis muebles de madera a la UE, desde el 30 de diciembre de 2026 necesitáis diligencia debida y declaración antes de vender. Revisamos vuestra posición en la cadena y los contratos con proveedores."
+description: "Si importáis muebles de madera a la UE, desde el 30 de diciembre de 2026 necesitáis diligencia debida y declaración antes de vender. Revisamos vuestra posición y contratos."
 h1: "Importáis muebles: el reglamento de deforestación os afecta desde el 30 de diciembre"
 lede: "Para importadores y distribuidores de muebles de madera, también los de la Comunitat Valenciana. Revisamos qué papel tenéis en la cadena, qué datos tenéis que pedir a cada proveedor y qué cláusulas meter en los contratos."
 antetitulo: "Comercio internacional"

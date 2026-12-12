@@ -1,7 +1,7 @@
 ---
 title: "Separación de bienes: por qué al divorciarte puedes deberle dinero a tu pareja"
 seoTitle: "Separación de bienes: puedes deber dinero a tu pareja"
-description: "La separación de bienes no blinda tu patrimonio frente a tu pareja. Con ejemplos y sentencias del Supremo: compensación por trabajo en casa, hipoteca, cuentas comunes y dinero puesto en la casa del otro."
+description: "La separación de bienes no blinda tu patrimonio frente a tu pareja. Sentencias del Supremo sobre trabajo en casa, hipoteca, cuentas comunes y dinero puesto en su casa."
 date: 2026-11-21
 category: familia
 tags: ["separación de bienes", "separación de bienes divorcio", "compensación trabajo doméstico 1438", "hipoteca separación de bienes", "liquidación separación de bienes", "régimen económico matrimonial Valencia", "abogado divorcio Valencia"]

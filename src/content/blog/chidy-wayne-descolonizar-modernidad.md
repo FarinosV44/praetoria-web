@@ -1,7 +1,7 @@
 ---
 title: "Chidy Wayne: ¿descolonizar la modernidad o conquistar el mercado que la legitimó?"
 seoTitle: "Chidy Wayne: descolonizar la modernidad o conquistar el mercado"
-description: "¿Puede un artista recuperar sus raíces sin someterlas al sistema que las consideró inferiores? Leemos la obra del hispano-guineano Chidy Wayne entre África, las vanguardias europeas y el mercado del arte."
+description: "¿Puede un artista recuperar sus raíces sin someterlas al sistema que las despreció? La obra del hispano-guineano Chidy Wayne entre África, las vanguardias y el mercado."
 date: 2026-11-12
 category: arte
 tags: ["Arte presente", "Chidy Wayne", "arte contemporáneo", "pensamiento descolonial", "primitivismo", "arte africano", "coleccionismo", "comprar arte contemporáneo", "Praetoria Fine Art"]

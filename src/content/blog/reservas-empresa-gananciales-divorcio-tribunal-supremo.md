@@ -1,7 +1,7 @@
 ---
 title: "Reservas de la empresa en un divorcio: ¿son gananciales? Lo que dice el Supremo"
 seoTitle: "¿Son gananciales las reservas de la empresa? Sentencia del Supremo"
-description: "El Tribunal Supremo declaró que los beneficios que una sociedad destina a reservas no son gananciales aunque el matrimonio esté en gananciales. Qué sí se reparte, cuándo hay fraude y qué revisar antes de liquidar."
+description: "El Supremo dice que los beneficios que una sociedad lleva a reservas no son gananciales. Qué sí se reparte en el divorcio, cuándo hay fraude y qué revisar antes de liquidar."
 date: 2026-10-27
 category: familia
 tags: ["divorcio", "gananciales", "liquidación de gananciales", "reservas", "empresa familiar"]

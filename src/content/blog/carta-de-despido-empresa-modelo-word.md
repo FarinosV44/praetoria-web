@@ -1,7 +1,7 @@
 ---
 title: "Carta de despido para empresas: tipos de despido y cómo redactar una carta que se sostenga en juicio (modelos en Word)"
 seoTitle: "Carta de despido para empresas: modelos en Word (2026)"
-description: "Guía para empresas: tipos de despido, la audiencia previa obligatoria, cómo redactar una carta de despido disciplinario u objetivo sin defectos que la tumben en el juzgado y modelos en Word descargables."
+description: "Para empresas: tipos de despido, la audiencia previa, cómo redactar una carta de despido disciplinario u objetivo que se sostenga en juicio y modelos en Word."
 date: 2026-11-11
 category: laboral
 tags: ["carta de despido", "modelo carta de despido word", "carta de despido disciplinario", "carta de despido objetivo", "tipos de despido", "audiencia previa despido", "despido procedente", "abogado laboralista empresas valencia"]
