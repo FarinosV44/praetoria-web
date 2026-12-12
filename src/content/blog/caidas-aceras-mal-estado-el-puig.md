@@ -6,6 +6,7 @@ date: 2026-12-12
 category: civil-vivienda
 intencion: "Saber cómo avisar al Ayuntamiento de El Puig de una acera en mal estado y qué hacer para reclamar tras una caída en la vía pública"
 imagen: monasterio-el-puig
+pieImagen: "Real Monasterio de Santa María de El Puig"
 tags: ["El Puig", "responsabilidad patrimonial", "caídas en la vía pública"]
 revision: pendiente
 ---

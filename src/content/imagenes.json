@@ -3217,7 +3217,7 @@
     },
     {
       "id": "monasterio-el-puig",
-      "estado": "pendiente",
+      "estado": "publicada",
       "escena": "Real Monasterio de Santa María de El Puig, fachada con sus torres, para identificar el municipio",
       "archivo": "ed/real-monasterio-santa-maria-el-puig",
       "alt": "Fachada del Real Monasterio de Santa María de El Puig, con sus torres de piedra bajo un cielo azul",
@@ -3230,7 +3230,16 @@
         "licencia": "CC BY-SA 4.0",
         "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
         "modificada": "recortada"
-      }
+      },
+      "ancho": 1600,
+      "alto": 1000,
+      "variantes": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true
     }
   ]
 }
